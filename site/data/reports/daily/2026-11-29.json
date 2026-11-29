@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:36:27.891356Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bangladesh offers 1.25% incentive for new FDI",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/bangladesh-offers-1-25-incentive-for-new-fdi-315414-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 417,
+    "dup_title": 97,
+    "too_old": 253,
+    "gate1_blocked": 27,
+    "gate2_blocked": 36,
+    "passed": 4,
+    "pass_rate": "1.2%",
+    "gate2_block_rate": "11.2%",
+    "gate2_samples": [
+      "VF Brands Holiday Gift Guides",
+      "Lenzing resets textiles but keeps TreeToTextile - Sporting Goods Intelligence Europe",
+      "Formosa Taffeta Co., Ltd. (1434) Stock News Today - TipRanks",
+      "adidas AG (ADI.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "adidas AG listed in Dow Jones Sustainability Indices for 17th consecutive year - adidas Group"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為供應鏈轉移相關動態：「Bangladesh offers 1.25% incentive for new FDI」。主要關注主題為供應鏈轉移，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Bangladesh offers 1.25% incentive for new FDI（供應鏈轉移）",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

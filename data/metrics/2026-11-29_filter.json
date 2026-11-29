@@ -1,0 +1,16 @@
+{
+  "total_raw": 417,
+  "dup_title": 97,
+  "no_date": 0,
+  "too_old": 253,
+  "gate1_fail": 27,
+  "gate2_fail": 36,
+  "passed": 4,
+  "gate2_samples": [
+    "VF Brands Holiday Gift Guides",
+    "Lenzing resets textiles but keeps TreeToTextile - Sporting Goods Intelligence Europe",
+    "Formosa Taffeta Co., Ltd. (1434) Stock News Today - TipRanks",
+    "adidas AG (ADI.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "adidas AG listed in Dow Jones Sustainability Indices for 17th consecutive year - adidas Group"
+  ]
+}

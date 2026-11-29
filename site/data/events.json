@@ -1,5 +1,23 @@
 [
   {
+    "id": "unknown-2026-11-29-001",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Bangladesh offers 1.25% incentive for new FDI",
+    "summary": "Bangladesh has introduced a 1.25 per cent incentive for eligible lead generators that bring in at least $1 million in new equity-based foreign direct investment. \nExpatriate Bangladeshis, citizens and",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/bangladesh-offers-1-25-incentive-for-new-fdi-315414-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tapestry-2026-11-28-001",
     "date": "2026-11-28",
     "companies": [
@@ -67,6 +85,26 @@
       {
         "name": "fibre2fashion_textile",
         "url": "https://www.fibre2fashion.com/news/textile-news/indonesia-needs-stronger-productivity-to-meet-2045-income-target-oecd-315352-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-11-28-005",
+    "date": "2026-11-28",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Chipotle Is Growing Revenue 4 Times Faster Than Lululemon. But Which Stock Is the Better Buy for 2027? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWpLN0dzdEpkTXFDRExFM0Y3YkMzV2tBNkNBZllnZ1YxMGstSjM1a1dxZWc2TmZTamNyT3dNblNHMFpUTVRVUk96TzhoQjY0cUw2SHlwTzZ3Vk83STllTE1ROG1yT3cybmJ5SlFTNj",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWpLN0dzdEpkTXFDRExFM0Y3YkMzV2tBNkNBZllnZ1YxMGstSjM1a1dxZWc2TmZTamNyT3dNblNHMFpUTVRVUk96TzhoQjY0cUw2SHlwTzZ3Vk83STllTE1ROG1yT3cybmJ5SlFTNjc4d2Z1RWNvYk1CWklHZzR6b1J1a3FsZkVSUGwyUXhONGtjeFZ0VkNUMjRKWDNzWHR0b1pSWEN1X1dxNEFSQkFncFJMSVZCQlcwTHZFRHB1c1JDdndhUWFCR281OFY5cmk5VzFaSEhfWHRDb0NjaVBKZEN1eEFOaFRR?oc=5",
         "type": "rss"
       }
     ]
@@ -471,6 +509,26 @@
       {
         "name": "tapestry",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdFlESGdiTEp4Q2QxdmZ1X1g3eU8wZnVGRVl5Z1hJQ3pPVzYxU1R2QVhVOHQyaWhIWFRuT0RwMkozZkZBWkFtbnMzbVhfWXdqMTJabGN5RUlzaWh3TlNCVzd6MjdoOGc3ZExIZG1TeFhiT1dfdWZ3T21Lb0RTZnRqVks5WGRjbS1oR0VCeEFVem5HeHgxZi00eXFNNVlUeWhiMVlFNTQtOXM1VGZheFBOT1UtT2todw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adidas-2026-11-26-011",
+    "date": "2026-11-26",
+    "companies": [
+      "adidas"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Moody's Ratings affirms adidas at A3; outlook changed to positive - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFAyNnRPWEphWHJOd1RHX191REpEQlpWNzNvVTNuT0p2b3NUa01wMXpKbEYwRjJGeVZMNjltR3VoeF8xTUlDd0xjOTJRcWY5aE9qdzBtLTIwUEJzbUhTTV9nOVRlR1NNcWtscVA0c0",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFAyNnRPWEphWHJOd1RHX191REpEQlpWNzNvVTNuT0p2b3NUa01wMXpKbEYwRjJGeVZMNjltR3VoeF8xTUlDd0xjOTJRcWY5aE9qdzBtLTIwUEJzbUhTTV9nOVRlR1NNcWtscVA0c0Q4QjRraGY3MVUtTTN5cnVSRHh0ZVR4WlRMN0s0LWRLaEVwUkdUemJYOHpOWEpDNjJxODVQc0doU1NZc1FYQUhZNzBQdlVibmtfUDBZeWhB?oc=5",
         "type": "rss"
       }
     ]
@@ -1525,6 +1583,24 @@
       {
         "name": "lululemon",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12bFEzdDlKS1RfNmdmMzViTWxMVlU0bXQ4MmpxSXNvVno4NmtzajU0djhVRzJvd2txa3dLeEYtMHB3NTcxSGN6VThqZWk1MTdQTU5DVU9JT19pQmdJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adidas-2026-11-24-034",
+    "date": "2026-11-24",
+    "companies": [
+      "adidas"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "adidas AG in talks with a potential successor to CEO Kasper Rorsted - adidas Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3FobFF3cXpreF9tTWRXVURDVVM0ZTRpQ3JFc0NFWnRuc2l1N2s2YUJUT0llcndEMVVTOV9rLTUzSksyTXRfU1NxNUlodUtaUGZzVFdWZDRDQi1mR3RIZ3JmR2U1VEZwQ2tvbEpFcW",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3FobFF3cXpreF9tTWRXVURDVVM0ZTRpQ3JFc0NFWnRuc2l1N2s2YUJUT0llcndEMVVTOV9rLTUzSksyTXRfU1NxNUlodUtaUGZzVFdWZDRDQi1mR3RIZ3JmR2U1VEZwQ2tvbEpFcWpnQV85Mm90VFd4d3RyMWVEc0dtTTY5V2FqdDdSWWs0bVpyMDhTMU9uQkh6X1dIVDI2YnRzR3RnbVdkakNYNUNsQm1rT1dUbmctWkE?oc=5",
         "type": "rss"
       }
     ]
