@@ -1,0 +1,16 @@
+{
+  "total_raw": 422,
+  "dup_title": 98,
+  "no_date": 0,
+  "too_old": 250,
+  "gate1_fail": 21,
+  "gate2_fail": 36,
+  "passed": 17,
+  "gate2_samples": [
+    "VF Brands Holiday Gift Guides",
+    "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance UK",
+    "Lenzing AG: Mathias Breuer, buy - TradingView",
+    "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView",
+    "Lenzing resets textiles but keeps TreeToTextile - Sporting Goods Intelligence Europe"
+  ]
+}

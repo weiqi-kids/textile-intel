@@ -1,5 +1,240 @@
 [
   {
+    "id": "unknown-2026-12-01-001",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "India’s GDP grows 7.9% in Q2 FY27, buoyed by manufacturing",
+    "summary": "India's real GDP grew 7.9 per cent in Q2 FY27, while nominal GDP rose 12.5 per cent, as per the Statistics Ministry. \nSecondary and tertiary sectors led growth, with real GVA up 9.6 per cent and 8.8 p",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-gdp-grows-7-9-in-q2-fy27-buoyed-by-manufacturing-315455-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-002",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Sanko enters Bangladesh: Can its $300 mn mill change denim sourcing?",
+    "summary": "Turkiye’s Sanko Holding has reaffirmed a proposed $300 million integrated denim mill in Bangladesh with DBL Group, to be developed by ISKO at Sreehatta Economic Zone.\nThe export-oriented facility is t",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/sanko-enters-bangladesh-can-its-300-mn-mill-change-denim-sourcing--315448-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-003",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "cotton_price",
+      "supply_chain_shift"
+    ],
+    "impact": "negative",
+    "title": "North India cotton yarn prices rise in Ludhiana, hold steady in Delhi",
+    "summary": "North India’s cotton yarn market showed mixed trends as Ludhiana prices rose by ₹5 (~$0.05) per kg on improving demand for summer garment production, while Delhi stayed unchanged amid weak export dema",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/north-india-cotton-yarn-prices-rise-in-ludhiana-hold-steady-in-delhi-315446-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-004",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Marzoli to showcase advanced spinning tech at India ITME 2026",
+    "summary": "Marzoli will present its latest spinning technologies at India ITME 2026, held from December 4 to 9 at India Expo Centre & Mart, India.\nThe showcase includes the FT6D PRO roving frame, MARTE automated",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/marzoli-to-showcase-advanced-spinning-tech-at-india-itme-2026-315435-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-005",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "WaterNext to showcase advanced water recovery solutions at ITME India",
+    "summary": "WaterNext will showcase advanced wastewater treatment, water recovery and ZLD solutions at ITME India, Hall 10, Booth G19.\nIts membrane-based technologies can achieve 97–98 per cent water recovery whi",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/waternext-to-showcase-advanced-water-recovery-solutions-at-itme-india-315432-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-006",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "BTMA CEO Jason Kent to speak at Textile Horizons 2026 in India",
+    "summary": "BTMA CEO Jason Kent will speak at Textile Horizons 2026 on 5–6 December in Greater Noida, to be held alongside India ITME 2026.\nThe conference will explore textile innovation, increasing manufacturing",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/btma-ceo-jason-kent-to-speak-at-textile-horizons-2026-in-india-315431-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-007",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "UK’s Roaches to showcase textile testing innovations at ITME India",
+    "summary": "Roaches will showcase 6 textile laboratory testing machines at ITME India 2026, alongside Indian partner Ramp Impex.\nThe display will feature Martindale AXYZ, Sentire and laundering equipment, with li",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/uk-s-roaches-to-showcase-textile-testing-innovations-at-itme-india-315427-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-008",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "China's industrial profits rise 16% in Jan-Oct 2026",
+    "summary": "Profits at China’s industrial firms above designated size rose 16 per cent year on year in the first 10 months of 2026, National Bureau of Statistics data showed. \nThe pace was 0.5 percentage points f",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/china-s-industrial-profits-rise-16-in-jan-oct-2026-315433-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-009",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "negative",
+    "title": "Who should share the cost of Bangladesh’s garment wage rise?",
+    "summary": "BGBA has urged international buyers, garment makers and buying houses to share the added cost of Bangladesh’s new minimum wage for ready-made garment workers. \nIt says buying houses should lead price ",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/who-should-share-the-cost-of-bangladesh-s-garment-wage-rise--315443-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-010",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "$537 mn apparel import surge: Who is winning in Brazil and Colombia?",
+    "summary": "Brazil and Colombia spent $536.9 million more on imported apparel in January-August 2026, even as factory output and jobs fell.\nTexPro shows Brazil’s HS 61-62 imports rose 29.4 per cent to $2.071 bill",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/-537-mn-apparel-import-surge-who-is-winning-in-brazil-and-colombia--315436-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-001",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: JPMorgan downgrade and Moody’s positive outlook - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0dKSGdBX0RJeS1WNEZQU0Y4OVp5bDhGaU5fTUJWMzVBRjBUcFpJbnViblQwblRSSHZOd3p1YmR5WjR4NnR5ejVHQ2VKRnpka2hoemo2QzQtanZSc1pneE5xeThPbF96eFNicV91QU",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0dKSGdBX0RJeS1WNEZQU0Y4OVp5bDhGaU5fTUJWMzVBRjBUcFpJbnViblQwblRSSHZOd3p1YmR5WjR4NnR5ejVHQ2VKRnpka2hoemo2QzQtanZSc1pneE5xeThPbF96eFNicV91QU16aWdRZ2h5MmJ6X29jRG9XY2RlY0ZGc2NGZmZ4SndRNDhVb05kQzQzQXV0QlR1NTM3b1FmNTNaX3hyOUdoX3hsSUkzclZiczR3T2NMN2FMSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-11-30-002",
+    "date": "2026-11-30",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "The Lan Kwai Fong, Tapestry Collection by Hilton Opens in Hong Kong - Breaking Travel News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2xOWUpaMTViS09aU1N1OEY0VkJVbjJLOGpKTmRwcWZJZXdNU29RLUZHd0pJU1R1NndJUFNVQktzTTRWbDN2Rnd0QnIyaDQ4aTNhN0NsYURHUlJVcGNOb3lyVERyTFlqMVlkRmNPSU",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2xOWUpaMTViS09aU1N1OEY0VkJVbjJLOGpKTmRwcWZJZXdNU29RLUZHd0pJU1R1NndJUFNVQktzTTRWbDN2Rnd0QnIyaDQ4aTNhN0NsYURHUlJVcGNOb3lyVERyTFlqMVlkRmNPSUJmb3lEbTRTelJyajZaY2d0TjhiNWo5VVZQMDF1aDl0TVRpaGNJMFk2OFYzcW01SFpiX3NUMWNUbjNveHVHY2JCemNydHpOdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-11-30-003",
+    "date": "2026-11-30",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Nike Stock Is Down 79% From Its Peak. Is It the Best High-Yield Dividend Stock to Buy Before the End of the Year? - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnZMXzUyM0JnMGFTRHN1NGxGR3BvRnRtYm93Z1Q0OVVuSHUtNzhRaUxCdVNVUGNCUWpKSHlqeVJDSHhRZEt5LUo0ZHlsSEZhS3NDSEVrbExwYTdNTVI0ejRqWHhKTVB4VlZKcUxOaG",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnZMXzUyM0JnMGFTRHN1NGxGR3BvRnRtYm93Z1Q0OVVuSHUtNzhRaUxCdVNVUGNCUWpKSHlqeVJDSHhRZEt5LUo0ZHlsSEZhS3NDSEVrbExwYTdNTVI0ejRqWHhKTVB4VlZKcUxOaGJ3MVRHVXQxZF9sMExvdU1ZXzluWlhHUm5XR2s3dmNkcm9BekZia2c1UjNMUEF3Y3RrS25rYW5uOG1sMmpHQWo1Vzc1RjlQcTVwVDJ5b3YybzV0RTYyUkN3V0N0a2RJeEZjQmlMWGtYM2pBZlFaVV9FLUhsWUtIZ2VIRHpUbkp1UUZoZm1vV3ZqaWpIZzFnRzNoM2NKTUpjd3pkSS10SWRaVjBMcmxSckRNWFM1YkdzRkxxUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [],
@@ -330,6 +565,44 @@
     ]
   },
   {
+    "id": "lululemon-2026-11-27-013",
+    "date": "2026-11-27",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "How Investors May Respond To Lululemon Stock Founder Targets Board - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NcUE2MHhwalllTWtadHZtUVJyQjVNR0I4bHFvMVZLS29KNFFyUTJYcHMtV1k1NjFncG5NM2NBQnBfSTNBR0ZmalhsRXlpWVZINjNGUlhnTi0?oc=5\" target=\"_blank\">How Inve",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NcUE2MHhwalllTWtadHZtUVJyQjVNR0I4bHFvMVZLS29KNFFyUTJYcHMtV1k1NjFncG5NM2NBQnBfSTNBR0ZmalhsRXlpWVZINjNGUlhnTi0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pvh-2026-11-27-014",
+    "date": "2026-11-27",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "PVH Corp's Q3 Earnings Coming Up: Key Insights for Investors - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDl6WDA5OGZ4bkhJRVZDUUtPMHlzYjdiMnZocjdESVh6M0JiaGtEbDQ1ME5ScDFxclA3bGV4TjZhQ0laRXNQaW5CT0dyc2lsTDUzZUNSdEYzeVdpQUk5dlJnN1lVZDh3RFNRSXdRY0",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDl6WDA5OGZ4bkhJRVZDUUtPMHlzYjdiMnZocjdESVh6M0JiaGtEbDQ1ME5ScDFxclA3bGV4TjZhQ0laRXNQaW5CT0dyc2lsTDUzZUNSdEYzeVdpQUk5dlJnN1lVZDh3RFNRSXdRY01RRU5ZUkpMX0tpNjlBNDZoUTFnT1Y3aThoVjlQOF9CSHlCOE5EZEVzdg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tapestry-2026-11-26-001",
     "date": "2026-11-26",
     "companies": [
@@ -529,6 +802,45 @@
       {
         "name": "adidas",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFAyNnRPWEphWHJOd1RHX191REpEQlpWNzNvVTNuT0p2b3NUa01wMXpKbEYwRjJGeVZMNjltR3VoeF8xTUlDd0xjOTJRcWY5aE9qdzBtLTIwUEJzbUhTTV9nOVRlR1NNcWtscVA0c0Q4QjRraGY3MVUtTTN5cnVSRHh0ZVR4WlRMN0s0LWRLaEVwUkdUemJYOHpOWEpDNjJxODVQc0doU1NZc1FYQUhZNzBQdlVibmtfUDBZeWhB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pvh-2026-11-26-012",
+    "date": "2026-11-26",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [
+      "fast_fashion",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "PVH Q3'26 Earnings: revenue estimate is 2.26B USD - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPN24zUGRsbmpfM2JEbl9zT1h5NDZobnRiaVBGSl9MZ2llZ2ZZRlkzTlYwTENmdEFlVnBrWGQ1YkVOR1dKRjVzY0lLNmlHOVQzVUpHV0tKYW1FVmN2bU9XYXJrT284Ui13cml1YzFoT3",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN24zUGRsbmpfM2JEbl9zT1h5NDZobnRiaVBGSl9MZ2llZ2ZZRlkzTlYwTENmdEFlVnBrWGQ1YkVOR1dKRjVzY0lLNmlHOVQzVUpHV0tKYW1FVmN2bU9XYXJrT284Ui13cml1YzFoT3dVZEtiUTZUb212MGFBV2N5bGhhOTM2akdqM3ZOVkZOb3NHWTRiWC1NOVJGanBBaXdTc0NmNnNhSzRSOUc1RTFN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-11-26-013",
+    "date": "2026-11-26",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Bayeux Tapestry not damaged in move to England: experts confirm - Yahoo News Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRG1qR3VRSkM2Z1BLZ2tUYVI4Mk5jczNnX29NTjNPQzFrRUM3eG9JZ1AxXzJvVDllLXphaVRfQ0tqZ0NvQm8yOWl2Ty1xRExPeEh0M3pUUk9PQ2hwMjU3VW9DUk8yazZTZFdaRjNLR0",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRG1qR3VRSkM2Z1BLZ2tUYVI4Mk5jczNnX29NTjNPQzFrRUM3eG9JZ1AxXzJvVDllLXphaVRfQ0tqZ0NvQm8yOWl2Ty1xRExPeEh0M3pUUk9PQ2hwMjU3VW9DUk8yazZTZFdaRjNLR0t2dE9XbWtlZ1RuOUhRQQ?oc=5",
         "type": "rss"
       }
     ]

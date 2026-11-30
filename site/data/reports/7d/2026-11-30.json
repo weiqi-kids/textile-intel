@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-11-30"
+  },
+  "generated_at": "2026-11-30T20:37:45.854659Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "lululemon-2026-11-24-013",
+      "date": "2026-11-24",
+      "title": "lululemon athletica inc. announces third quarter fiscal 2026 earnings conference call - The Joplin Globe",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "supply_chain_shift": {
+      "this_week": 45,
+      "last_week": 33,
+      "week_over_week_change": "+36%",
+      "sentiment_this_week": -0.01
+    },
+    "earnings": {
+      "this_week": 11,
+      "last_week": 27,
+      "week_over_week_change": "-59%",
+      "sentiment_this_week": -0.05
+    },
+    "sustainable_textile": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "cotton_price": {
+      "this_week": 3,
+      "last_week": 7,
+      "week_over_week_change": "-57%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "shenzhou": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "lululemon": {
+      "event_count": 3,
+      "sentiment_avg": 0.17,
+      "rank": 3
+    },
+    "tapestry": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "nike": {
+      "event_count": 8,
+      "sentiment_avg": 0.06,
+      "rank": 2
+    },
+    "far_eastern": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "formosa_taffeta": {
+      "event_count": 1,
+      "sentiment_avg": -0.25,
+      "rank": 7
+    },
+    "toray": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "adidas": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 9
+    },
+    "lealea": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 94,
+        "last": 150,
+        "change_pct": -37.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-24",
+      "event_count": 34,
+      "sentiment_avg": -0.06
+    },
+    {
+      "date": "2026-11-25",
+      "event_count": 24,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-11-26",
+      "event_count": 13,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-11-27",
+      "event_count": 14,
+      "sentiment_avg": -0.07
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 5,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 1,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 3,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-24 ~ 2026-11-30）共 94 則事件，重點為「lululemon athletica inc. announces third quarte...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "Formosa Taffeta",
+        "reason": "本週情緒偏負面（-0.2），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Lululemon",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Coach",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

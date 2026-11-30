@@ -1,110 +1,110 @@
 {
   "toray": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-27",
-    "count": 6710,
+    "latest": "2026-11-30",
+    "count": 6711,
     "history_complete": true
   },
   "lenzing": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-27",
-    "count": 6805,
+    "latest": "2026-11-30",
+    "count": 6806,
     "history_complete": true
   },
   "far_eastern": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-27",
-    "count": 6690,
+    "latest": "2026-11-30",
+    "count": 6691,
     "history_complete": true
   },
   "formosa_taffeta": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-27",
-    "count": 6690,
+    "latest": "2026-11-30",
+    "count": 6691,
     "history_complete": true
   },
   "lealea": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-27",
-    "count": 6690,
+    "latest": "2026-11-30",
+    "count": 6691,
     "history_complete": true
   },
   "shenzhou": {
     "earliest": "2005-11-24",
-    "latest": "2026-11-27",
-    "count": 5180,
+    "latest": "2026-11-30",
+    "count": 5181,
     "history_complete": true
   },
   "eclat": {
     "earliest": "2001-04-18",
-    "latest": "2026-11-27",
-    "count": 6354,
+    "latest": "2026-11-30",
+    "count": 6355,
     "history_complete": true
   },
   "makalot": {
     "earliest": "2003-01-22",
-    "latest": "2026-11-27",
-    "count": 5894,
+    "latest": "2026-11-30",
+    "count": 5895,
     "history_complete": true
   },
   "nike": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-27",
-    "count": 6767,
+    "latest": "2026-11-30",
+    "count": 6768,
     "history_complete": true
   },
   "adidas": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-27",
-    "count": 6877,
+    "latest": "2026-11-30",
+    "count": 6878,
     "history_complete": true
   },
   "inditex": {
     "earliest": "2001-05-24",
-    "latest": "2026-11-27",
-    "count": 6546,
+    "latest": "2026-11-30",
+    "count": 6547,
     "history_complete": true
   },
   "hm": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-27",
-    "count": 6828,
+    "latest": "2026-11-30",
+    "count": 6829,
     "history_complete": true
   },
   "lululemon": {
     "earliest": "2007-07-27",
-    "latest": "2026-11-27",
-    "count": 4866,
+    "latest": "2026-11-30",
+    "count": 4867,
     "history_complete": true
   },
   "vf_corp": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-27",
-    "count": 6767,
+    "latest": "2026-11-30",
+    "count": 6768,
     "history_complete": true
   },
   "fast_retailing": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-27",
-    "count": 6710,
+    "latest": "2026-11-30",
+    "count": 6711,
     "history_complete": true
   },
   "pvh": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-27",
-    "count": 6767,
+    "latest": "2026-11-30",
+    "count": 6768,
     "history_complete": true
   },
   "tapestry": {
     "earliest": "2000-10-06",
-    "latest": "2026-11-27",
-    "count": 6574,
+    "latest": "2026-11-30",
+    "count": 6575,
     "history_complete": true
   },
   "etf_xrt": {
     "earliest": "2006-06-22",
-    "latest": "2026-11-27",
-    "count": 5141,
+    "latest": "2026-11-30",
+    "count": 5142,
     "history_complete": true
   }
 }

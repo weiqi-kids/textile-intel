@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:37:45.722042Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Weekly Recap: JPMorgan downgrade and Moody’s positive outlook - TradingView",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0dKSGdBX0RJeS1WNEZQU0Y4OVp5bDhGaU5fTUJWMzVBRjBUcFpJbnViblQwblRSSHZOd3p1YmR5WjR4NnR5ejVHQ2VKRnpka2hoemo2QzQtanZSc1pneE5xeThPbF96eFNicV91QU16aWdRZ2h5MmJ6X29jRG9XY2RlY0ZGc2NGZmZ4SndRNDhVb05kQzQzQXV0QlR1NTM3b1FmNTNaX3hyOUdoX3hsSUkzclZiczR3T2NMN2FMSQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tapestry-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "The Lan Kwai Fong, Tapestry Collection by Hilton Opens in Hong Kong - Breaking Travel News",
+      "companies": [
+        "tapestry"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2xOWUpaMTViS09aU1N1OEY0VkJVbjJLOGpKTmRwcWZJZXdNU29RLUZHd0pJU1R1NndJUFNVQktzTTRWbDN2Rnd0QnIyaDQ4aTNhN0NsYURHUlJVcGNOb3lyVERyTFlqMVlkRmNPSUJmb3lEbTRTelJyajZaY2d0TjhiNWo5VVZQMDF1aDl0TVRpaGNJMFk2OFYzcW01SFpiX3NUMWNUbjNveHVHY2JCemNydHpOdw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nike-2026-11-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nike Stock Is Down 79% From Its Peak. Is It the Best High-Yield Dividend Stock to Buy Before the End of the Year? - The Globe and Mail",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnZMXzUyM0JnMGFTRHN1NGxGR3BvRnRtYm93Z1Q0OVVuSHUtNzhRaUxCdVNVUGNCUWpKSHlqeVJDSHhRZEt5LUo0ZHlsSEZhS3NDSEVrbExwYTdNTVI0ejRqWHhKTVB4VlZKcUxOaGJ3MVRHVXQxZF9sMExvdU1ZXzluWlhHUm5XR2s3dmNkcm9BekZia2c1UjNMUEF3Y3RrS25rYW5uOG1sMmpHQWo1Vzc1RjlQcTVwVDJ5b3YybzV0RTYyUkN3V0N0a2RJeEZjQmlMWGtYM2pBZlFaVV9FLUhsWUtIZ2VIRHpUbkp1UUZoZm1vV3ZqaWpIZzFnRzNoM2NKTUpjd3pkSS10SWRaVjBMcmxSckRNWFM1YkdzRkxxUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tapestry",
+        "count": 1
+      },
+      {
+        "id": "nike",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 422,
+    "dup_title": 98,
+    "too_old": 250,
+    "gate1_blocked": 21,
+    "gate2_blocked": 36,
+    "passed": 17,
+    "pass_rate": "5.2%",
+    "gate2_block_rate": "11.1%",
+    "gate2_samples": [
+      "VF Brands Holiday Gift Guides",
+      "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance UK",
+      "Lenzing AG: Mathias Breuer, buy - TradingView",
+      "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView",
+      "Lenzing resets textiles but keeps TreeToTextile - Sporting Goods Intelligence Europe"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為Coach、耐吉相關動態：「Weekly Recap: JPMorgan downgrade and Moody’s positive out...」。主要關注主題為法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Weekly Recap: JPMorgan downgrade and Moody’s positive outlook - TradingView（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "The Lan Kwai Fong, Tapestry Collection by Hilton Opens in Hong Kong - Breakin...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
