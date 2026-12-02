@@ -1,5 +1,114 @@
 [
   {
+    "id": "far_eastern-2026-12-02-001",
+    "date": "2026-12-02",
+    "companies": [
+      "far_eastern"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "FENC Earns CDP Climate Change A List Recognition for Third Consecutive Year Driving Low-Carbon Transition Through Innovation - Far Eastern Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISng2NlVVWXhQdkxQYnp2SllpSXgxQVYyS0lTM0pPQjgzYUZMcnM0YmRPOGpmNm5wSUJnc3hycHhyaTcxOTBMYnp1WWl3YVJkYUxUSjVHZzd3akVHcjlLY2R3TDUyd0U?oc=5\" targ",
+    "sources": [
+      {
+        "name": "far_eastern",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISng2NlVVWXhQdkxQYnp2SllpSXgxQVYyS0lTM0pPQjgzYUZMcnM0YmRPOGpmNm5wSUJnc3hycHhyaTcxOTBMYnp1WWl3YVJkYUxUSjVHZzd3akVHcjlLY2R3TDUyd0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-002",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "India's industrial output grows 13.2% in October 2026",
+    "summary": "India's IIP grew 13.2 per cent in October 2026, as manufacturing output rose 14.3 per cent, against September's 6.7 per cent Quick Estimate. \nAll 23 manufacturing industry groups expanded; top contrib",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-industrial-output-grows-13-2-in-october-2026-315494-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-003",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "UK's manufacturing recovers but broader business outlook weakens: CBI",
+    "summary": "UK private sector activity is expected to decline over the next three months, with weakening services sector expectations driving the pessimistic outlook, according to the CBI. \nConsumer services conf",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/uk-s-manufacturing-recovers-but-broader-business-outlook-weakens-cbi-315488-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Is flat dissolving pulp shielding lyocell from deeper cuts?",
+    "summary": "Lyocell fibre prices paused in the week to November 30, 2026, with Chinese offers flat and Indian quotes moving only within a narrow band.\nIn China, 1.4D lyocell held at $2.122/kg from November 24 to ",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/is-flat-dissolving-pulp-shielding-lyocell-from-deeper-cuts--315489-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-005",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "cotton_price",
+      "supply_chain_shift"
+    ],
+    "impact": "negative",
+    "title": "Mumbai cotton yarn prices firm up; South India sees mixed trend",
+    "summary": "South India’s cotton yarn market is mixed, with Mumbai up ₹3–7 (~$0.03–0.08) per kg on panic buying while Tiruppur stays stable on weak demand.\nSouthern mill price hikes and supply fears support Mumba",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/mumbai-cotton-yarn-prices-firm-up-south-india-sees-mixed-trend-315483-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-006",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Could new US tariff plans trigger a $1.84 bn apparel cost shock?",
+    "summary": "USTR proposed Section 301 tariff ceilings of 35 per cent for Vietnam, 25 per cent for India and 18 per cent for Bangladesh on a TexPro import basket worth $11.44 billion.\nUS imports across five select",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/could-new-us-tariff-plans-trigger-a-1-84-bn-apparel-cost-shock--315478-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-01-001",
     "date": "2026-12-01",
     "companies": [],
@@ -181,6 +290,176 @@
     ]
   },
   {
+    "id": "lululemon-2026-12-01-011",
+    "date": "2026-12-01",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Lululemon faces subdued Q3 outlook as UBS warns of further US sales weakness - Proactive financial news",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQUVmZXBQTnlEam1veW8wR2VyX2xyWjZvT0o4ZmtLcUZ6YTBiVUZuV21QQUxWanhnbVJLeHRUMGV5R3lSOXU5ekYzcjhrTGU0dVQ2TDhHSEJ2Zjh2UmZPcDQzbGpkZ1pES3pVQ1QzeX",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQUVmZXBQTnlEam1veW8wR2VyX2xyWjZvT0o4ZmtLcUZ6YTBiVUZuV21QQUxWanhnbVJLeHRUMGV5R3lSOXU5ekYzcjhrTGU0dVQ2TDhHSEJ2Zjh2UmZPcDQzbGpkZ1pES3pVQ1QzeXlvMUdFclFFZ3FWTzVJd3MyeG85dUIybi00VVhEYmRDMXgxaHFtbEUwN1pZcWtoSG1Ga0toVUtsT1FqOG9zSXdfS1BtM0NfNHR0V1I2Y1Jsejc5YW5sR2dwT1NnVDVHaEN1ZXN1TmdGbHpQUkM3MTBQbA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-01-012",
+    "date": "2026-12-01",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon: A Turnaround Worth Buying, Cautiously (NASDAQ:LULU) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkxTX0wtaEd3RDB1Z2pzdWpieDVyaE55ekFLNXNyc1ZKYlZiU21zREJFamxmSTQ2S1hWMXFYMlVybllGbnFmMDdnRThETUlNOHk3dzFBUjVmMUpqdWY3MzkxUEVNUS1UdnZtcTgtaz",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkxTX0wtaEd3RDB1Z2pzdWpieDVyaE55ekFLNXNyc1ZKYlZiU21zREJFamxmSTQ2S1hWMXFYMlVybllGbnFmMDdnRThETUlNOHk3dzFBUjVmMUpqdWY3MzkxUEVNUS1UdnZtcTgtazVqa3lhbTNKdVlENlJxVE1tUzBmdGsxUDJGRDJnSlZKWjBXYi03T0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-01-013",
+    "date": "2026-12-01",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon's First Report Under Heidi O'Neill Tests Whether Three Guidance Cuts Were Enough - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUFRdVZSY255TGRsajVlTTJwTFlWcU5temJOZXJLckllOW1Xc3FhclZoUGIwSVZCTnRmUEVFUU1IdG9QSGNaenlDNUdad3NCVGt4T1JOcElxaUZxaTNQanFRbmFRWFNlT0RnYmwxRE",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUFRdVZSY255TGRsajVlTTJwTFlWcU5temJOZXJLckllOW1Xc3FhclZoUGIwSVZCTnRmUEVFUU1IdG9QSGNaenlDNUdad3NCVGt4T1JOcElxaUZxaTNQanFRbmFRWFNlT0RnYmwxRE4yUnp4b3gtUFVPMlFrQktWdmVMR05ZNDVvMS1GRU1oaElQQ2tMSjVMbWFJR29HOEpjZjFjd1dHLXUtYXRHSE55TDU1U1pYeWM2cHpn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-01-014",
+    "date": "2026-12-01",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Lululemon Athletica Inc. (NASDAQ: LULU) — Investors Who Suffered Losses Are Encouraged to Contact the Firm - Carroll County Mirror-Democrat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQMk5IalU4WXRvUVRvVW5nYjY3NEl3V29SN2JLT2xaWTliaS1famdNdjhPTWZjVlNYdmFfaTJoYkZCbFR3QjRxeTNkQ3JaNk95STBqcGFoZE85ZktkN21KSHVVTnByNENDNkdKRjRyMX",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMk5IalU4WXRvUVRvVW5nYjY3NEl3V29SN2JLT2xaWTliaS1famdNdjhPTWZjVlNYdmFfaTJoYkZCbFR3QjRxeTNkQ3JaNk95STBqcGFoZE85ZktkN21KSHVVTnByNENDNkdKRjRyMXk3RktmQTBzX2ZPRzRsYkRycFczWkR4TlFWS3RVSG1yYnlCN2JOUmxiNFA0bGZ3MHZWQ1dTQlNNY254eFAyaXZtODJXTmRKcmM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-01-015",
+    "date": "2026-12-01",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Was the S&P 500’s Worst Stock Monday. Buy the Dip Before Dec. 8 Earnings? - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOOG5LUUJoMXdmekctX25YTDczbWJ4cjNlZDE5SmZ3eHh5d2RsQ09lcHpHOG9PRmFKQTlpUFc5aDNqT285VEhpZlBuTm1NOV9US3g1SFhCUXZ4WGhDNHNKN0I5Z1NvRlREQWdQR2JTbH",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOG5LUUJoMXdmekctX25YTDczbWJ4cjNlZDE5SmZ3eHh5d2RsQ09lcHpHOG9PRmFKQTlpUFc5aDNqT285VEhpZlBuTm1NOV9US3g1SFhCUXZ4WGhDNHNKN0I5Z1NvRlREQWdQR2JTbHZCTWg4MmxpSTRRWi11Ty1KRjJIeDl1UVVLY2NXUHQxaWlDZXQ5cThJVFFXbGlQaWtWZFVSa1RCcjdMN2VGYzNNbDc3d1ZXZUVkaUNyZUNlaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-01-016",
+    "date": "2026-12-01",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQWU1yVjhoUU1SMXVrejBKdFNYb05PV05MY3NDa0l4ME8zaW56NlhBYWU5OVhrOXVGazlvUVFpbzFTdHJEcExBTXUzYlBDRFZVc2kyQWRZd09Rc1l4ZmtCejU3QlBSdGp5blB3SHZ1dX",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWU1yVjhoUU1SMXVrejBKdFNYb05PV05MY3NDa0l4ME8zaW56NlhBYWU5OVhrOXVGazlvUVFpbzFTdHJEcExBTXUzYlBDRFZVc2kyQWRZd09Rc1l4ZmtCejU3QlBSdGp5blB3SHZ1dXNpeWprd3JoNlZqV015NWp1R0pfcXU3NUFvS2FUVHRDd05wVWlxWWtSSjg5eFVnYVZTYnNZUU4taW5IUFdfNnFVRlZLUzJiSzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-01-017",
+    "date": "2026-12-01",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike Ends 24-Year Dividend Growth Streak Amid Earnings Pressure - SGB Media Online",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOZEMtQ2Y1Z3FRTFlNUC1qRG5PQVlHVWo3Y1F6cUhJQmNDZkl2RnNwMDAtaFZPLTVCU0hzV3ItRURURGpUdmszYWo1a0gtUjJ3UWRpVU8wR21scUkxRWE3anE3Ny1xOEhtXzNwNlhaaz",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZEMtQ2Y1Z3FRTFlNUC1qRG5PQVlHVWo3Y1F6cUhJQmNDZkl2RnNwMDAtaFZPLTVCU0hzV3ItRURURGpUdmszYWo1a0gtUjJ3UWRpVU8wR21scUkxRWE3anE3Ny1xOEhtXzNwNlhaazVGM1lkT1M0T2xsc3VuRnRLVTdfREtiQVQ2YVdKQUc2cw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-018",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Lectra: Holiday Season — Five Pricing Challenges Threatening Fashion Brands’ Profitability",
+    "summary": "PARIS — December 1, 2026 — With Black Friday and holiday shopping, fashion brands are entering their most strategic sales period in a particularly complex environment. With volatile demand, pressure o",
+    "sources": [
+      {
+        "name": "textile_world",
+        "url": "https://www.textileworld.com/textile-world/knitting-apparel/2026/12/lectra-holiday-season-five-pricing-challenges-threatening-fashion-brands-profitability/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-019",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Birla Carbon Inaugurates Rayong Plant In Thailand",
+    "summary": "MUMBAI, India and MARIETTA, Ga. — November 19, 2026 — Birla Carbon today inaugurated its new 120 kMT carbon black manufacturing plant in Rayong, Thailand. The facility establishes Birla Carbon Thailan",
+    "sources": [
+      {
+        "name": "textile_world",
+        "url": "https://www.textileworld.com/textile-world/fiber-world/2026/12/birla-carbon-inaugurates-rayong-plant-in-thailand/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [],
@@ -230,6 +509,24 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnZMXzUyM0JnMGFTRHN1NGxGR3BvRnRtYm93Z1Q0OVVuSHUtNzhRaUxCdVNVUGNCUWpKSHlqeVJDSHhRZEt5LUo0ZHlsSEZhS3NDSEVrbExwYTdNTVI0ejRqWHhKTVB4VlZKcUxOaGJ3MVRHVXQxZF9sMExvdU1ZXzluWlhHUm5XR2s3dmNkcm9BekZia2c1UjNMUEF3Y3RrS25rYW5uOG1sMmpHQWo1Vzc1RjlQcTVwVDJ5b3YybzV0RTYyUkN3V0N0a2RJeEZjQmlMWGtYM2pBZlFaVV9FLUhsWUtIZ2VIRHpUbkp1UUZoZm1vV3ZqaWpIZzFnRzNoM2NKTUpjd3pkSS10SWRaVjBMcmxSckRNWFM1YkdzRkxxUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-11-30-004",
+    "date": "2026-11-30",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon faces boycott over founder’s quip about Canadians importing Thai mail-order brides: reports - New York Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWRUUmpnTDFHVlE1Nlc0VXZVYkRjM28zTlNwcjQ3UnJ0Z1NmUEJORGE3ZG1WX09ISGxqSVNwUDFyalNxMnNWbFlseWFfbEVfSEhEYk5jSF9jUkkxZ1NkVzdnN3M1MHBXWVM1aXRmZm",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWRUUmpnTDFHVlE1Nlc0VXZVYkRjM28zTlNwcjQ3UnJ0Z1NmUEJORGE3ZG1WX09ISGxqSVNwUDFyalNxMnNWbFlseWFfbEVfSEhEYk5jSF9jUkkxZ1NkVzdnN3M1MHBXWVM1aXRmZm5BY2pGejV4enhKckdTZEtRQjk4eTREbDJzNzVWOEJfWEVBVFlWUXFDYW9JRWNwYTgyS25HSms0OE92eFlPb2pNbG9YclN6QWhCbVVsQlJLdDlHTXhYMW1JVw?oc=5",
         "type": "rss"
       }
     ]

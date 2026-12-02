@@ -1,0 +1,16 @@
+{
+  "total_raw": 415,
+  "dup_title": 77,
+  "no_date": 0,
+  "too_old": 268,
+  "gate1_fail": 24,
+  "gate2_fail": 30,
+  "passed": 16,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Lenzing AG: Mathias Breuer, buy - TradingView",
+    "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView",
+    "Lenzing resets textiles but keeps TreeToTextile - Sporting Goods Intelligence Europe",
+    "adidas AG (ADDYY) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+  ]
+}

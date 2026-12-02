@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:09:49.370227Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "UK's manufacturing recovers but broader business outlook weakens: CBI",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.38
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/uk-s-manufacturing-recovers-but-broader-business-outlook-weakens-cbi-315488-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "far_eastern-2026-12-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "FENC Earns CDP Climate Change A List Recognition for Third Consecutive Year Driving Low-Carbon Transition Through Innovation - Far Eastern Group",
+      "companies": [
+        "far_eastern"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISng2NlVVWXhQdkxQYnp2SllpSXgxQVYyS0lTM0pPQjgzYUZMcnM0YmRPOGpmNm5wSUJnc3hycHhyaTcxOTBMYnp1WWl3YVJkYUxUSjVHZzd3akVHcjlLY2R3TDUyd0U?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India's industrial output grows 13.2% in October 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-industrial-output-grows-13-2-in-october-2026-315494-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Is flat dissolving pulp shielding lyocell from deeper cuts?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/is-flat-dissolving-pulp-shielding-lyocell-from-deeper-cuts--315489-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-02-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mumbai cotton yarn prices firm up; South India sees mixed trend",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cotton_price",
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/mumbai-cotton-yarn-prices-firm-up-south-india-sees-mixed-trend-315483-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.38,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "far_eastern",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 4
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 415,
+    "dup_title": 77,
+    "too_old": 268,
+    "gate1_blocked": 24,
+    "gate2_blocked": 30,
+    "passed": 16,
+    "pass_rate": "4.7%",
+    "gate2_block_rate": "8.9%",
+    "gate2_samples": [
+      "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+      "Lenzing AG: Mathias Breuer, buy - TradingView",
+      "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView",
+      "Lenzing resets textiles but keeps TreeToTextile - Sporting Goods Intelligence Europe",
+      "adidas AG (ADDYY) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為Far Eastern New Century相關動態：「UK's manufacturing recovers but broader business outlook ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "UK's manufacturing recovers but broader business outlook weakens: CBI（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "FENC Earns CDP Climate Change A List Recognition for Third Consecutive Year D...",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 4 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
