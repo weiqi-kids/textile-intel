@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:34:37.815690Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "adidas-2026-12-03-012",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs - Yahoo Finance",
+      "companies": [
+        "adidas",
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVU5QWTFrdTlwcWMwNWpxZVJMQTg1SlFoOEJIbnplS3lpTlBHVDVEVFlBWVk2VHFoN3hoV2dhanVTZDE1UHZjYUxOel9uM0hwWW1hQkxjZUs0akY2aW12QTV2X3VTVC0xcUpaLWRqMjZNdEl0UVRTc2FUM3dkYThRM3BWZVF0T2ZHaWRIQTltVy1wUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "adidas-2026-12-03-013",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs - WWD",
+      "companies": [
+        "adidas",
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQmJLel9JdUlUYVBVZ1B6Tk92WjEteUtXYkRWVDN2SEdVN0pUcjRjcEZlMEFQUmdjS3hXeXN6eFE1aVVhQXQ3WlM3VHpiVmVoSEVjbjBpbVc4NktsNzRheXpTZkx6M2hWUEppdnlJbUhLUG1jRWhfVm9MNUVLNXV2aFVDV3lTTHpJZkVycmc2MVl1b1dTUmZzdW0teTJKOTNXZWthSE0tV0RmaXM1RGZPdVBn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "makalot-2026-12-03-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Taiwan's Makalot November Revenue Tops NT$3 Billion, a Record for the Month; Shares Jump More Than 6% Intraday - BigGo Finance",
+      "companies": [
+        "makalot"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDYUUxb21KWHAwbGg4d0IxN2VoVlBEYlJCNTFfZWRHTG1idHd5TmNZTVpsTFpLbnZrekVfaGFxdk1vNlMwSVVSeFpITW0wQ2FuLWRvcWR0Vm83OXdPb195SGZTMC1uV21Wa21ZMlgzZHZnbVRfd2c?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-03-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Elis' €150 mn Blycolin deal: Could Europe's linen supply chain change?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/elis-150-mn-blycolin-deal-could-europe-s-linen-supply-chain-change--315552-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-03-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Fermat raises $8 mn: Can AI tech packs transform fashion",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/fermat-raises-8-mn-can-ai-tech-packs-transform-fashion-315540-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "supply_chain_shift": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "adidas",
+      "to": "nike",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 11,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "adidas",
+        "count": 2
+      },
+      {
+        "id": "nike",
+        "count": 2
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "lenzing",
+        "count": 1
+      },
+      {
+        "id": "makalot",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 5
+      },
+      {
+        "id": "supply_chain_shift",
+        "count": 4
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 418,
+    "dup_title": 92,
+    "too_old": 243,
+    "gate1_blocked": 21,
+    "gate2_blocked": 37,
+    "passed": 25,
+    "pass_rate": "7.7%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+      "Toray Industries, Inc. (TRYIY) stock price, news, quote and history - Yahoo Finance UK",
+      "Goldman Sachs Reaffirms Their Buy Rating on Toray Industries (TRYIF) - The Globe and Mail",
+      "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance UK",
+      "Shenzhou International Group Holdings Limited (SZHIF) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為愛迪達、耐吉、東麗相關動態：「Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Commen...」。主要關注主題為法說會、供應鏈轉移、棉花價格，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs - Y...（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs - WWD（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "供應鏈轉移話題出現 4 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

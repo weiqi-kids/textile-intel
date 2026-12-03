@@ -1,0 +1,16 @@
+{
+  "total_raw": 418,
+  "dup_title": 92,
+  "no_date": 0,
+  "too_old": 243,
+  "gate1_fail": 21,
+  "gate2_fail": 37,
+  "passed": 25,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Toray Industries, Inc. (TRYIY) stock price, news, quote and history - Yahoo Finance UK",
+    "Goldman Sachs Reaffirms Their Buy Rating on Toray Industries (TRYIF) - The Globe and Mail",
+    "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance UK",
+    "Shenzhou International Group Holdings Limited (SZHIF) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
