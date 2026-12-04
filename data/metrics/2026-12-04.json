@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-04",
+  "total_events": 9,
+  "by_company": {},
+  "by_topic": {
+    "supply_chain_shift": {
+      "count": 8,
+      "sentiment_avg": 0.19
+    },
+    "earnings": {
+      "count": 2,
+      "sentiment_avg": 0.75
+    },
+    "cotton_price": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

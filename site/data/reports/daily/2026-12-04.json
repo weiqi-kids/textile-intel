@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:31:35.727059Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-04-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "India’s CAD hits eight-quarter high of $19.2 bn in Q2 FY2026-27: ICRA",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-cad-hits-eight-quarter-high-of-19-2-bn-in-q2-fy2026-27-icra-315630-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-04-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "US' Caleres expects full-year sales growth as brand portfolio gains",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/us-caleres-expects-full-year-sales-growth-as-brand-portfolio-gains-315621-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-04-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "‘Trusted from India’ key to India’s $350 bn textile ambition",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/-trusted-from-india-key-to-india-s-350-bn-textile-ambition-315625-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-04-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "South Indian cotton yarn prices rise as fabric demand improves",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cotton_price",
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/south-indian-cotton-yarn-prices-rise-as-fabric-demand-improves-315615-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US Upland cotton export sales fall 29%, Pima shipments surge: USDA",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/us-upland-cotton-export-sales-fall-29-pima-shipments-surge-usda-315608-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.19,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 9,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 8
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 178,
+    "dup_title": 27,
+    "too_old": 118,
+    "gate1_blocked": 17,
+    "gate2_blocked": 7,
+    "passed": 9,
+    "pass_rate": "6.0%",
+    "gate2_block_rate": "4.6%",
+    "gate2_samples": [
+      "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+      "Eclat Textile Co., Ltd. (1476.TW) Seasonal returns chart - Yahoo Finance UK",
+      "H&M Group receives A scores for climate change and water security in CDP 2026",
+      "$149 mn slump in US apparel basics: Is cotton losing its edge?",
+      "Sweden's H&M Group earns top CDP scores for climate, water in 2026"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 9 則事件，焦點為供應鏈轉移、法說會、棉花價格相關動態：「India’s CAD hits eight-quarter high of $19.2 bn in Q2 FY2...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "India’s CAD hits eight-quarter high of $19.2 bn in Q2 FY2026-27: ICRA（供應鏈轉移、法說會）",
+        "level": "red"
+      },
+      {
+        "text": "US' Caleres expects full-year sales growth as brand portfolio gains（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 8 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,5 +1,169 @@
 [
   {
+    "id": "unknown-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift",
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "India’s CAD hits eight-quarter high of $19.2 bn in Q2 FY2026-27: ICRA",
+    "summary": "India’s current account deficit (CAD) widened to an eight-quarter high of $19.2 billion (2 per cent of GDP) in Q2 FY2026-27, from $6.2 billion in Q1, due to lower net invisible earnings and higher pri",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-cad-hits-eight-quarter-high-of-19-2-bn-in-q2-fy2026-27-icra-315630-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "‘Trusted from India’ key to India’s $350 bn textile ambition",
+    "summary": "India’s textile sector needs at least $60 billion in investment to build a $350 billion economy and reach $100 billion exports by 2030, ASSOCHAM’s Updeep Singh Chatrath said.\nHe urged industry to beco",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/-trusted-from-india-key-to-india-s-350-bn-textile-ambition-315625-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "cotton_price",
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "South Indian cotton yarn prices rise as fabric demand improves",
+    "summary": "South India’s cotton yarn prices rose further in Mumbai and Tiruppur as fabric demand improved and downstream buying strengthened, with Mumbai gaining ₹3–5 (~$0.03–0.05) per kg and carded varieties up",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/south-indian-cotton-yarn-prices-rise-as-fabric-demand-improves-315615-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "US Upland cotton export sales fall 29%, Pima shipments surge: USDA",
+    "summary": "US Upland cotton export sales for 2026–27 fell 29 per cent week on week to 234,400 RB, though they stayed 6 per cent above the prior four-week average, USDA data showed.\nPakistan led purchases with 59",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/us-upland-cotton-export-sales-fall-29-pima-shipments-surge-usda-315608-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "WTT brings large-scale wastewater solutions to India ITME 2026",
+    "summary": "WTT Technology is showcasing its vision of zero liquid discharge at zero cost at India ITME 2026, aimed at lowering textile manufacturers’ operating costs through resource recovery.\nIts patented Rewol",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/wtt-brings-large-scale-wastewater-solutions-to-india-itme-2026-315620-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India ITME 2026 kicks off with focus on textile modernisation",
+    "summary": "India ITME 2026 has opened at IEML, Greater Noida, bringing textile machinery makers, technology providers and industry stakeholders together until December 9.\nThe exhibition aligns with Make in India",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-itme-2026-kicks-off-with-focus-on-textile-modernisation-315610-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "US' Caleres expects full-year sales growth as brand portfolio gains",
+    "summary": "Caleres posted third-quarter net sales of $792.2 million, up 0.3 per cent year on year, as Brand Portfolio revenue grew 3 per cent. \nGAAP net earnings rose to $15.4 million and adjusted diluted EPS in",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/us-caleres-expects-full-year-sales-growth-as-brand-portfolio-gains-315621-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Spectre's 4th Vietnam plant: Is apparel manufacturing going high-tech?",
+    "summary": "Spectre opened a $30 million fourth Vietnam factory in Hung Yen, but disclosed automation covers warehousing and transport; robotic sewing is unconfirmed.\nJob estimates range from 2,000 to 3,000 as Vi",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/spectre-s-4th-vietnam-plant-is-apparel-manufacturing-going-high-tech--315628-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "$102 bn EU apparel market: Can Indonesia win with zero tariffs?",
+    "summary": "Indonesia’s CEPA with the EU could revive its $1 billion European apparel business, but strict origin rules may favour textile mills over garment factories.\nGSP eligibility ends on January 1, 2027, ri",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/-102-bn-eu-apparel-market-can-indonesia-win-with-zero-tariffs--315570-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "toray-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [

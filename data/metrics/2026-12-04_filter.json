@@ -1,0 +1,16 @@
+{
+  "total_raw": 178,
+  "dup_title": 27,
+  "no_date": 0,
+  "too_old": 118,
+  "gate1_fail": 17,
+  "gate2_fail": 7,
+  "passed": 9,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Eclat Textile Co., Ltd. (1476.TW) Seasonal returns chart - Yahoo Finance UK",
+    "H&M Group receives A scores for climate change and water security in CDP 2026",
+    "$149 mn slump in US apparel basics: Is cotton losing its edge?",
+    "Sweden's H&M Group earns top CDP scores for climate, water in 2026"
+  ]
+}
