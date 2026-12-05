@@ -1,0 +1,16 @@
+{
+  "total_raw": 388,
+  "dup_title": 82,
+  "no_date": 0,
+  "too_old": 211,
+  "gate1_fail": 18,
+  "gate2_fail": 39,
+  "passed": 38,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView",
+    "Shenzhou International Group Holdings Ltd (S6L.SG) Seasonal Returns Chart - Yahoo Finance - Yahoo! F",
+    "Wrapped Shenzhou International Tokenized Stock (xStock): Funding, Investors, Team and Key Events - C",
+    "Eclat Textile Co., Ltd. (1476.TW) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

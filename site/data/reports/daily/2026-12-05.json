@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:41:35.815773Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nike-2026-12-05-012",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While Nike (NYSE: NKE) And Lululemon (NASDAQ: LULU) Struggle To Find Bottom - Foreign Policy Journal",
+      "companies": [
+        "nike",
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYi1qZFhoMEZQRS1vb3F3dm03Y1F6amltRExJSFZFM3VsdWUyVnlOREJiYUoyVzBzeTJTUkd3SC1mTHVUaEg4LXhSY01NRHozTkdMY3VnZTRTOWNRV1Znei11WXRvenV0bV9oYVc0R216bVB2X1BrV21EQmpHZkFCUXYzaVVDblpNU3VZQkhzdGoyaE1BZUtJQjlFMjk3dUN3cUJpVjlFM3hIbFVCOXVlckV0elcyaFg2TmpiT29ORTBmUS16aDJXR1p1dGx6VXBsWTJ1eTZ0Y0xTd2gxejlab1M5MnlWaDJYM1doVk54UUNBYWI0NWtCWg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tapestry-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "East Brunswick Lap Tapestry Project Plus Makes a Difference One Stitch at a Time - TAPinto",
+      "companies": [
+        "tapestry"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZnBCcWFLc3ZBWkhMc0ViZjFhZXlzVTdWbW41dkZnZmlIQjVPWVNRcmJIeWI2cURVYXB5Si1vM2s3VEVHOVVTNjg1c00xQXh1Uk5UekNhRXNaWXl1UnFwOEJrdDlaaE5EbmxORk1wWFhBdEwzNl9WRnZVWGxNUDVJS19uZEFXTklrSVFQR3VYcmNjWml5eU40UlJIQzJVUW5EZG5JUlZPNmM5dVhzeWhtYUwyVW9BeEFsZnZxUFpfYzdEWWp4eXozR3Qya1Mzbi1rV01tNUx1dUpESVdkVFJiYzJ6ZHFROFZCQUlj?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Gruppo Fassi eyes India growth with Ramallumin indigo dyeing machine",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/gruppo-fassi-eyes-india-growth-with-ramallumin-indigo-dyeing-machine-315643-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-05-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Italy’s A. Piovan sees growth potential in India’s textile market",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/italy-s-a-piovan-sees-growth-potential-in-india-s-textile-market-315642-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-05-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ABB sees 30% energy saving potential for Indian textile mills",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/abb-sees-30-energy-saving-potential-for-indian-textile-mills-315641-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 13,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 5,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 2
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      },
+      {
+        "id": "lululemon",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 10
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 388,
+    "dup_title": 82,
+    "too_old": 211,
+    "gate1_blocked": 18,
+    "gate2_blocked": 39,
+    "passed": 38,
+    "pass_rate": "12.4%",
+    "gate2_block_rate": "12.7%",
+    "gate2_samples": [
+      "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+      "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView",
+      "Shenzhou International Group Holdings Ltd (S6L.SG) Seasonal Returns Chart - Yahoo Finance - Yahoo! F",
+      "Wrapped Shenzhou International Tokenized Stock (xStock): Funding, Investors, Team and Key Events - C",
+      "Eclat Textile Co., Ltd. (1476.TW) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 13 則事件，焦點為耐吉、Coach、Lululemon相關動態：「TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "TJX Companies (NYSE: TJX) Posts 9% Earnings Growth While Nike (NYSE: NKE) And...（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "East Brunswick Lap Tapestry Project Plus Makes a Difference One Stitch at a T...",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 10 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
