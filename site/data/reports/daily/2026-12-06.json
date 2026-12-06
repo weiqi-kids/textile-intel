@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:41:56.623311Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tapestry-2026-12-06-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spade is her next test - Fortune",
+      "companies": [
+        "tapestry"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HaDBGdHpIS1p6YkJoU2dtNTBBd2tkX0dCNTZXY3BPVlRhNmZtay1DU3JJTmdLWktxa2tfNjhsczBWZWVLVXdMM0s3QW1ZZ1hBd3pzU05RQlRQQ0h4TjYtc2RhNWpBUldIbkRnMzVNWGVlVlhkYkE0Z2J5Z2Y?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-06-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Opdi-tex brings AI-powered real-time defect detection to knitting",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/opdi-tex-brings-ai-powered-real-time-defect-detection-to-knitting-315661-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-06-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mario Crosta sees rising machinery demand from Indian processors",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/mario-crosta-sees-rising-machinery-demand-from-indian-processors-315660-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-06-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India must become self-reliant in textile machinery: Giriraj Singh",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-must-become-self-reliant-in-textile-machinery-giriraj-singh-315659-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-06-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Menzel-Niyara debut automated fabric finishing tech at India ITME",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/menzel-niyara-debut-automated-fabric-finishing-tech-at-india-itme-315658-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 6,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 10
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 419,
+    "dup_title": 106,
+    "too_old": 236,
+    "gate1_blocked": 10,
+    "gate2_blocked": 45,
+    "passed": 22,
+    "pass_rate": "7.0%",
+    "gate2_block_rate": "14.4%",
+    "gate2_samples": [
+      "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+      "Toray Industries, Inc. (TRYIY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Toray Industries(3402) Stock Price Today | Quotes & News - Moomoo",
+      "Lenzing AG (LEN.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為Coach相關動態：「Tapestry CEO Joanne Crevoiserat turned Coach into a $7 bi...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Tapestry CEO Joanne Crevoiserat turned Coach into a $7 billion hit. Kate Spad...",
+        "level": "green"
+      },
+      {
+        "text": "Opdi-tex brings AI-powered real-time defect detection to knitting（供應鏈轉移）",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 10 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

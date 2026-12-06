@@ -1,0 +1,16 @@
+{
+  "total_raw": 419,
+  "dup_title": 106,
+  "no_date": 0,
+  "too_old": 236,
+  "gate1_fail": 10,
+  "gate2_fail": 45,
+  "passed": 22,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Toray Industries, Inc. (TRYIY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Toray Industries(3402) Stock Price Today | Quotes & News - Moomoo",
+    "Lenzing AG (LEN.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "Lenzing AG (LNZ) Reports Managerial-Person Transaction - TradingView"
+  ]
+}
