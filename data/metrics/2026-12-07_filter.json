@@ -1,0 +1,16 @@
+{
+  "total_raw": 428,
+  "dup_title": 102,
+  "no_date": 0,
+  "too_old": 232,
+  "gate1_fail": 19,
+  "gate2_fail": 44,
+  "passed": 31,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Toray Industries, Inc. (3402.T) stock price, news, quote and history - Yahoo Finance UK",
+    "Japan's Toray develops high-strength, flexible carbon fibre rope - Fibre2Fashion",
+    "Toray develops flexible carbon fiber rope stronger than conventional carbon fiber-reinforced plastic",
+    "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}

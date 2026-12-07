@@ -1,5 +1,526 @@
 [
   {
+    "id": "unknown-2026-12-08-001",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Sweden–India textile forum puts sustainability at heart of sourcing",
+    "summary": "Indian textile manufacturers are being pushed to treat sustainability and transparency as competitive advantages for global sourcing, a Sweden–India forum at India ITME 2026 heard.\nLindex and IKEA hig",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/sweden-india-textile-forum-puts-sustainability-at-heart-of-sourcing-315705-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-002",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "order_visibility",
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Konica Minolta sees India emerging as premium digital printing hub",
+    "summary": "Konica Minolta says Indian textile manufacturers are shifting to industrial-scale digital printing to compete on quality, technology and global standards.\nIt cited shorter lead times, design flexibili",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/konica-minolta-sees-india-emerging-as-premium-digital-printing-hub-315704-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-003",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "Polytex sees India’s MMF growth shifting towards high-value products",
+    "summary": "India’s MMF industry is seeing rising demand for high-value and speciality products while conventional fibres remain important, Polytex Engineering Group's Tiger Li said.\nIndian polyester and chemical",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/polytex-sees-india-s-mmf-growth-shifting-towards-high-value-products-315703-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-004",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "Turkiye’s Eliar sees 2027–28 as era of textile process efficiency",
+    "summary": "Eliar expects textile manufacturers to prioritise process efficiency over new machinery in 2027 and 2028, lifting demand for automation, digitalisation and AI-driven solutions.\nAt India ITME 2026, Tur",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/turkiye-s-eliar-sees-2027-28-as-era-of-textile-process-efficiency-315702-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-005",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "60-70% import dependence: Can India become a textile machinery hub?",
+    "summary": "India has urged global textile machinery makers to invest in technology, research and domestic production at India ITME 2026.\nThe appeal precedes an expected India–EU trade agreement signing that coul",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/60-70-import-dependence-can-india-become-a-textile-machinery-hub--315700-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-006",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India's Qikink partners with Kornit to scale on-demand printing",
+    "summary": "India’s Qikink has partnered with Kornit Digital at India ITME 2026, adopting Atlas Matrix to strengthen its on-demand garment printing capabilities.\nThe technology supports cotton, polyester and blen",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-qikink-partners-with-kornit-to-scale-on-demand-printing-315699-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-007",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Staubli targets India’s denim weaving sector with new rotary dobby",
+    "summary": "Staubli has launched its S3292 rotary dobby at India ITME 2026 in Greater Noida, targeting productivity, lower maintenance and consistent quality for Indian denim manufacturers.\nThe system runs up to ",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/staubli-targets-india-s-denim-weaving-sector-with-new-rotary-dobby-315698-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-008",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "El Nino to hit India’s cotton crop; industry seeks duty-free imports",
+    "summary": "India’s cotton production is projected to fall 14.33 per cent to 24.866 million bales in 2026–27, widening the production-consumption gap by 77.34 per cent to 9.534 million bales.\nSIMA has urged an ex",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/el-nino-to-hit-india-s-cotton-crop-industry-seeks-duty-free-imports-315687-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-009",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Handa's $300 mn expansion: Can Bangladesh retain its textile edge?",
+    "summary": "Bangladesh has secured 36.7 acres in Keraniganj for Handa Industries’ second plant under a reported $300 million plan.\nThe Hong Kong-based group plans an $80 million Mirsarai garment unit and a $220 m",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/handa-s-300-mn-expansion-can-bangladesh-retain-its-textile-edge--315695-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-010",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "US' Lands' End sees Q4 profit on stronger holiday demand",
+    "summary": "Lands' End expects fourth-quarter revenue of $440 million to $470 million and adjusted EBITDA of $28.5 million to $32.5 million as early holiday demand strengthens. \nThird-quarter revenue fell 5.9 per",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/us-lands-end-sees-q4-profit-on-stronger-holiday-demand-315670-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toray-2026-12-07-001",
+    "date": "2026-12-07",
+    "companies": [
+      "toray"
+    ],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Toray develops flexible carbon fiber rope to target energy & infrastructure markets - Indian Chemical News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOckx5SG1ETkYxakZBZ2g3Nk9CeWgyVG5hMTI5M2ZzTlFMQW15MmlQQVdyWWI4cWlzS3RJQmlDSVYxQTJjckJiU1F0SFJVNHNPODFJaDFNRHdDTmlqRkZrN2s3YmthSHljdGtQOFVQcG",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOckx5SG1ETkYxakZBZ2g3Nk9CeWgyVG5hMTI5M2ZzTlFMQW15MmlQQVdyWWI4cWlzS3RJQmlDSVYxQTJjckJiU1F0SFJVNHNPODFJaDFNRHdDTmlqRkZrN2s3YmthSHljdGtQOFVQcGg4Z2t6SVB0UkFtb1BIM1llSTNfU3JCVURZbm1fUHZVZkM2aE9lSEtiYlROUDdjWWQ1VVo2M1Z4S1VaOEZVZ2ZCbDVTNWhFX3pTUkwtTGhEVWFYeWJhZUp2LVZoVGtLbDF5Q3BaV2FxYl_SAd8BQVVfeXFMTWFfS25YcGhjOGlJQktGeFRhblF0eGx6MjJpZ0dyQlFHa2NBTkVfT1FYdHg1TFdzVldiaHNyN1pJaGl4dGs1VHFSYm9wTVVTVHA0ZWtHQlRfazVqU003aXdUOUpPYzY4NnNuXzZFMktfcWxyQTVlclhaemU5bm8zMGYtTzE0UHhsY2tZWlgyZnUwenFwWWlDZmZ1NTdqRVdXTWJuY29HSElZcERzN3JNYlRRcm0zNTV3UC1mcmV3a256WmRrWURWNzFZRTlCR0NxM181OVVGNUlIUGR5RTMzNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toray-2026-12-07-002",
+    "date": "2026-12-07",
+    "companies": [
+      "toray"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Japan's Toyo, Toray partner to explore CO₂ separation technology - ALCHEMPro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOM081WW1SWEN0OHJqVnM2MTVIT3FSWEtLcXh3SndhelBnS29ob2NQZnlsLXhsR1N5dEpUYXk3ZW1jalhpdE9YT0hKZzFDZFZJNVhLWFhld0VUOU1Cd2lrSFNJMUpLOHdfX1d4MUN0OX",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM081WW1SWEN0OHJqVnM2MTVIT3FSWEtLcXh3SndhelBnS29ob2NQZnlsLXhsR1N5dEpUYXk3ZW1jalhpdE9YT0hKZzFDZFZJNVhLWFhld0VUOU1Cd2lrSFNJMUpLOHdfX1d4MUN0OXUtSmJBdEZYUkxXbzRDRjBBeTBUX0MtbjBfdFlvbG8tSlJKUlVEdEhXUjdOZmU2WkFsZ2JNeEQyNmYwWmNXTHVVTENVMlgyU21SNDFnR0ZVVlBTdVZBTmVSY2JuRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toray-2026-12-07-003",
+    "date": "2026-12-07",
+    "companies": [
+      "toray"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Toray Unveils A Resin-Free Carbon Fibre Rope Built For Flexible Load-Bearing Jobs - SMBtech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTMzZ2NzZWZaVEZRU083MTU3Ui00bF9zNFNtYUNUNEVOMDRLX0V3bmJSbDdCSEhROG95Yi1xRTlicTdqOGd2VFdDc0pGQkNIbU15S0diSzVmSlRhSUF0TnRhY3JtN2FFZVNaeWc2Yn",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTMzZ2NzZWZaVEZRU083MTU3Ui00bF9zNFNtYUNUNEVOMDRLX0V3bmJSbDdCSEhROG95Yi1xRTlicTdqOGd2VFdDc0pGQkNIbU15S0diSzVmSlRhSUF0TnRhY3JtN2FFZVNaeWc2YnFpaE1RUy11RkFkaVpPSjlfQndpUjI1V1ctZU1jV0RlQUk3dUxBbFhLTXBpR2I1bTlZdFlkcHFteXBjdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lenzing-2026-12-07-004",
+    "date": "2026-12-07",
+    "companies": [
+      "lenzing"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lenzing AG (LNZ) Reports Manager-Related Share Acquisition - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHRXVHc1QjhlcVZ1WGN0akxDUV9OWnhkOVAweEZrNlVLYnZLcjhmNHYxUDNtSlZqZF81aXhzemxtWUhtbThvLUtoTi1oTVdINm0xVXNPZjlCeDhVODhKNHNsdGE0endBNFNMaUR1ZU",
+    "sources": [
+      {
+        "name": "lenzing",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHRXVHc1QjhlcVZ1WGN0akxDUV9OWnhkOVAweEZrNlVLYnZLcjhmNHYxUDNtSlZqZF81aXhzemxtWUhtbThvLUtoTi1oTVdINm0xVXNPZjlCeDhVODhKNHNsdGE0endBNFNMaUR1ZUZZaklaQTlsR0J6VnJiODZsZThhOXZETENLbnV0OXRzbVBwS2pyTmh1dmI1cnJNTG9QZG9qcnljVklKSDRCd1ZBLTJHcmFDR3ZsWlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lenzing-2026-12-07-005",
+    "date": "2026-12-07",
+    "companies": [
+      "lenzing"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lenzing AG (LNZ) Reports Manager Acquisition - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0hSX1FFbUxoQjZEcFRVaW43VndJSGRHcEY3NWExQmNfNk8wclppb3ZkaVNsOEQtcm1ka1F4dGhUZXMyWUhpSTNGMnJXU0xZNzBJazZXdElFNGtXeGdjdmE0MlU1N2NkTXlBYUdHaV",
+    "sources": [
+      {
+        "name": "lenzing",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0hSX1FFbUxoQjZEcFRVaW43VndJSGRHcEY3NWExQmNfNk8wclppb3ZkaVNsOEQtcm1ka1F4dGhUZXMyWUhpSTNGMnJXU0xZNzBJazZXdElFNGtXeGdjdmE0MlU1N2NkTXlBYUdHaV9FQ2pyVmN6cmtXWk5JcGY0Tmx3ZFBvUnk5TTRNTGszdGdUMjA1UkxTVlJvT0NQaVZJUDlXWWVRNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lenzing-2026-12-07-006",
+    "date": "2026-12-07",
+    "companies": [
+      "lenzing"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lenzing AG (LNZ) Reports Managerial Acquisition; Price and Volume Unavailable - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVUFCc0hXZE1PSWVNQVl2TEVnRUg5RTc2YkpzNm9laHVUTEpMbVNiRTgzY3YxWjJoLVliN1FxNE56aUpudUt5NUJrVnIxM2w5YkJSVm1UOHQxN1Jiby1vQi04TGYydWVsRHp3WElQdG",
+    "sources": [
+      {
+        "name": "lenzing",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVUFCc0hXZE1PSWVNQVl2TEVnRUg5RTc2YkpzNm9laHVUTEpMbVNiRTgzY3YxWjJoLVliN1FxNE56aUpudUt5NUJrVnIxM2w5YkJSVm1UOHQxN1Jiby1vQi04TGYydWVsRHp3WElQdGx5RmNkbjJZQm85R2xWMTYtQkphdU5QekU0ZHB2X3BvLTFlNktXUVJRMkltNHFWejU2MGNzMU9leWpqYlhUZXhlaklOQ0tCVzY0OXJvNzlBTG14VmxEQm1rV1BtdWFPcnY3RXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adidas-2026-12-07-007",
+    "date": "2026-12-07",
+    "companies": [
+      "adidas"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "adidas AG (ADS) Reports BlackRock Voting Rights Threshold Crossing - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPOUE3UnVtaWdweEpNWnhzdm5pbjRwbWlTcDhnS0J3ekpDZVJlMVVCOUI1d05CbkZnclVOX1U3YmZucUJZNWc5dUtZVFU1d3c5XzVfVzJpbzRTQWxFQXJjQ0Jhd2xoTmJVUjhObWpfNn",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOUE3UnVtaWdweEpNWnhzdm5pbjRwbWlTcDhnS0J3ekpDZVJlMVVCOUI1d05CbkZnclVOX1U3YmZucUJZNWc5dUtZVFU1d3c5XzVfVzJpbzRTQWxFQXJjQ0Jhd2xoTmJVUjhObWpfNnY1QnN1T0ZNTm9lUUJ3dGlPZFR2MXdtTFNvXzFvcUhfZUh1YjEtYnA3VHZNV052bFVRMk1YSnZpdV9JbExvQ3pUY3dQSzNPaTFqWHRXZTJuRXdXZGFT?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adidas-2026-12-07-008",
+    "date": "2026-12-07",
+    "companies": [
+      "adidas"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "adidas AG (ADS) Receives BlackRock Major-Holdings Notification - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEhJT0RRSmNTYXhGa1hINlJVYjNKOEM2ZllVTW1wNW5PUW9IdzZLWFRXUUdYZVhJbWJ3bUktRVBuOF9JRmZwakM2NHN5UWdUYXdrbGtVYWR0Ul9fLW5rV3ZweV92QVpZOUZjZDBFd2",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEhJT0RRSmNTYXhGa1hINlJVYjNKOEM2ZllVTW1wNW5PUW9IdzZLWFRXUUdYZVhJbWJ3bUktRVBuOF9JRmZwakM2NHN5UWdUYXdrbGtVYWR0Ul9fLW5rV3ZweV92QVpZOUZjZDBFd29DY1psSGZpYnFIbFBQZ3RwLUd3STNfalZRek90QzU1cm1yaW9CUGpTaXRHeU5hVGNNWWNEd1dvUlg0Y0NWc3VBQ29tZE85dm5VRk5rQ0JsWQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-07-009",
+    "date": "2026-12-07",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Lululemon faces further earnings cuts as weak traffic and markdowns weigh on outlook - Proactive financial news",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRnZyQlRhQkVCTl9oc2xIYlhBbUFfWnJVN2ZGNHRvUnBVbjRDN1JIUVkwaUZLT2kyQ0VxeThRRkR1VWgyY2hEZHVSLVFCUFUxYzRZZG8zcHo5LU5GOFQ2OVM1REQ3NmkxeHBOV01pLX",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRnZyQlRhQkVCTl9oc2xIYlhBbUFfWnJVN2ZGNHRvUnBVbjRDN1JIUVkwaUZLT2kyQ0VxeThRRkR1VWgyY2hEZHVSLVFCUFUxYzRZZG8zcHo5LU5GOFQ2OVM1REQ3NmkxeHBOV01pLXpSb3hMWnZ3aTN6TUtxc2czLUowWTRnaHVjRmhoYk5CS190Z2dFWFlKUnFaX0M3OXRfNWRyYWJhQ1d3VDlJUDcwSlpRX2pzU1hiVDZpbERpUUFwcjNyQlJHXy1ZbmZKbkt4cXhCODNKWjgxX2QyZEF5RnVJTzd6d1RZdFpr?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-07-010",
+    "date": "2026-12-07",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Can Lululemon (LULU) Stock Rebound as Q3 Earnings Approach? - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN2dlY1lLMVU1TkwzVTItOW91VTR3MTA5Q3g3ZEllQjFpMHhMQmVBdGtRRGtxcnR0RXZ2S2JZeXpzZkN3NlVFQjdjWWxLQzVxQmRTUy12VU9YMm9sZFpWYkNpMHF3MXNJZy1ZZ1FZck",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN2dlY1lLMVU1TkwzVTItOW91VTR3MTA5Q3g3ZEllQjFpMHhMQmVBdGtRRGtxcnR0RXZ2S2JZeXpzZkN3NlVFQjdjWWxLQzVxQmRTUy12VU9YMm9sZFpWYkNpMHF3MXNJZy1ZZ1FZckE5WnQ5ZTRXc3ZhUW03dWd6MThzRDZmbzhTbDBGamd4djRrODVKLVA0SHRYa2hRZlg5RkVQQ25jOE54dDhhUjRPcHpZYVZ3aDZYNFNRcWZsQzJLaHMycG0tQTdNYzFNS05oVmpCWm45bw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-07-011",
+    "date": "2026-12-07",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon faces a harsh Wall Street reality check ahead of earnings - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0FtY3BzMUxCWDVXSlAtckdVRnY0eGQ0SGlWT2NmNVVGRUgwbXZaTDhkWTc2MGxFYUtPcDN1QnJGYjZnWVRLQmNMWWhYUlBsMlNBRE9KVm56V1ZxYmw2NmVfVnFPWmIzSFpCLWJ0VD",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0FtY3BzMUxCWDVXSlAtckdVRnY0eGQ0SGlWT2NmNVVGRUgwbXZaTDhkWTc2MGxFYUtPcDN1QnJGYjZnWVRLQmNMWWhYUlBsMlNBRE9KVm56V1ZxYmw2NmVfVnFPWmIzSFpCLWJ0VDl6bUs5dXctd1dsTVNSSm51UU1WRTBkWjlNNXlvZW80aUpGOS16aEliTUpnZ3Bkc0ZFYi1zTTBneXJQdFN0b3c4dmlBdmdTOFNJU204aXk4N2poQjVhaWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-07-012",
+    "date": "2026-12-07",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Q3 earnings preview on deck: What to expect (LULU:NASDAQ) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTXNUWHNVMEFVZmFJdmIyamdxMURseEJLd0FCa2xvbzJUV1V5aUJ1TkhRMzZfWXI2eXh5LWdraC1aZnc4eTdIczFYcHNhbXZwSzhsOWZRLS1GSzV2U2JIeEZJWnhveFNqT1RPOWJ2bT",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTXNUWHNVMEFVZmFJdmIyamdxMURseEJLd0FCa2xvbzJUV1V5aUJ1TkhRMzZfWXI2eXh5LWdraC1aZnc4eTdIczFYcHNhbXZwSzhsOWZRLS1GSzV2U2JIeEZJWnhveFNqT1RPOWJ2bTJOeUs4all4U3JYejFsRWpsbFdtb0txT0JLN2d2N1NTa2N2cm45Wl9QbVBkV3RKeWZxQV9rZ2M3MU1ac2JwSFR6bGFhdkhOd0YwdGROa0pHejlHLXpaNnhxOWxMczAzZVpqZzZLaDdFbE9CTERzZG83eUprOFd2ZDRSWTdF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pvh-2026-12-07-013",
+    "date": "2026-12-07",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: PVH revenue outlook and goodwill impairment, tariff refund - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxObUtDMUZzaWZCNURyNUtydS1raHN3dkE2TFlJTDJUang4ZUtGd3NYellwMzhXVEpjSElfY1NPYWtxaHUtZHU2Nng1MDhmV1NwNW10aHlJQmtkZmxiaG16bTY2dGtmWU41dkRZZ25LOF",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUtDMUZzaWZCNURyNUtydS1raHN3dkE2TFlJTDJUang4ZUtGd3NYellwMzhXVEpjSElfY1NPYWtxaHUtZHU2Nng1MDhmV1NwNW10aHlJQmtkZmxiaG16bTY2dGtmWU41dkRZZ25LOFZoZzZveHpDN0xScFlJdVI0R1RpUWRWcG5IZ0d3R2lzUUVQSXRsR1Q1MW94WnRKcHdoN0dNTnRUbFQ5TmF2V21vYXQyYmFpeEZ6Yk1KT3VSbkp0d3k5QUtZODZCRTY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pvh-2026-12-07-014",
+    "date": "2026-12-07",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "| PVH sharpens brand focus at Calvin Klein, Tommy Hilfiger - Fibre2Fashion",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQy1GY2NmTVk5MlQ3bU1mbWJ1ZXJZMVlsS3d2by12RWpWR3lsUnhTcmUtNGZjeWJING80N3VIXzlkRVQyWFFpOWlYTGx2MFF6ZmRoSTNZUnRpODgxQXJVNUF5RlFRbVRKbU8zTzJCRU",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQy1GY2NmTVk5MlQ3bU1mbWJ1ZXJZMVlsS3d2by12RWpWR3lsUnhTcmUtNGZjeWJING80N3VIXzlkRVQyWFFpOWlYTGx2MFF6ZmRoSTNZUnRpODgxQXJVNUF5RlFRbVRKbU8zTzJCRUNwbUwtbTJvV3RYVWQtNzNYNTh0RHJaMFZtb2I4NDVVc0ZOYkhacV9GUF9LTEYzRmJDenFJTm0waWpXRFN3UWhhcElIN2hGTEN5S2lOUmxCeDB2Tk9leXpDYlRucDRLeG0wNWUxMjBIY3lwcW8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-07-015",
+    "date": "2026-12-07",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tapestry Stock Rises 9.4% in a Year: Is There More Room to Run? - Zacks Investment Research",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0NiZV95c2RGekNsUkE4TzM3anA1eGRHNGtfSnJFNi1wSVlNdzFiRlBMMHZCWFNNUTRHRmk2WWNReE9XdjRKSlBGOWltYlNSTlF3ZjZXSjMtMkVuQ0tGQzlsWnl5RXd3RHVlcDNvLU",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0NiZV95c2RGekNsUkE4TzM3anA1eGRHNGtfSnJFNi1wSVlNdzFiRlBMMHZCWFNNUTRHRmk2WWNReE9XdjRKSlBGOWltYlNSTlF3ZjZXSjMtMkVuQ0tGQzlsWnl5RXd3RHVlcDNvLUhsa1pXM2lVYlQzWVYzWW93SDBLVkN4cHNxZkJXTUdBUUhodWxsdk55dzdDX2tIazJKbmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-07-016",
+    "date": "2026-12-07",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Weekly Recap: NIKE faces revenue declines and shares fall on weak visits - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOMlZPN2lNUUt0MG1mMl9jWFhxOE1NSkhEVVFoTTk1UVZJQ3o2WkdqOTYxbTRNdW50UFBPZDFpQ3ZsR3oxdms4YmhTeGluWEZRbk5zaG92OGVreXFTOTNhNGVIQTZGUGhVY3Y4cTlJZH",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMlZPN2lNUUt0MG1mMl9jWFhxOE1NSkhEVVFoTTk1UVZJQ3o2WkdqOTYxbTRNdW50UFBPZDFpQ3ZsR3oxdms4YmhTeGluWEZRbk5zaG92OGVreXFTOTNhNGVIQTZGUGhVY3Y4cTlJZHFVWXFIV2s4Qmt2eVVDcFZaTFBWc2hEcnpZRHdVZmdNaEE0Ny1vanhaTnNLMGdpWDd4N05vMnpQNU1KS1ZyVmg2YTB5U3FWY3Y2NFMzU2pjQnY1TzhiZUEyQTV1NzhZQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-07-017",
+    "date": "2026-12-07",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip? - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd3c1ekdwME1GNjV1QWlDaV9wUmpjM25wUDVDNjNTb01YT1llR0k0VWk4LUxIUVhpUFZfLXhEZTJPZGM0eEZwaXBha0RCM0RpeHNNbk52U09ZMGlSSjBNR3BmSTExRzIxQ2JZbFZRcF",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd3c1ekdwME1GNjV1QWlDaV9wUmpjM25wUDVDNjNTb01YT1llR0k0VWk4LUxIUVhpUFZfLXhEZTJPZGM0eEZwaXBha0RCM0RpeHNNbk52U09ZMGlSSjBNR3BmSTExRzIxQ2JZbFZRcFVoWEI4QjVpdTdlQjVJSkJVTWZDNXlodU9WdVJTNnBvTHJmR3FUcEVmTlljNGhVYm5naWh3aElGS0kzNzg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-07-018",
+    "date": "2026-12-07",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "NIKE (NKE) Looks Cheap After Earnings Warning And Dividend Freeze - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2tLa3JiUE1FbkprOGRJZnZBaHBmeXVsS3ZrLXMtc0dVeXB1WThRUDdzOWJrWXVKdWpvanJzYnRHc3JJcHhZZ2NNLTJiVll6STdyVXNOaHZNX0p5b0VmSTlPWUVSNVlkQUNfYWRnbV",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2tLa3JiUE1FbkprOGRJZnZBaHBmeXVsS3ZrLXMtc0dVeXB1WThRUDdzOWJrWXVKdWpvanJzYnRHc3JJcHhZZ2NNLTJiVll6STdyVXNOaHZNX0p5b0VmSTlPWUVSNVlkQUNfYWRnbVB3LTFrU3Z1Y2xVbmdtLXhfVElfSURBSFI2ZUYwX09XeTh5Sl82WS1jeG1sZEZ1anJ0STRLYUxwUXdvX3phSTBESU54bEtRX1NDdEZwZE83MzdVWDd0OHlwQ9IBzgFBVV95cUxQaE16M3FIdlNaeDc3YnVUWVI4OW1ocjlRdzVtS3VaRnRsc2FaQThIQkJHaUY2Yk1HUmgwY25lMHMyY2c5ckFUelNaeVRmV25nMmlVQmR2SENNR2lmRUZua0dPLVEtVl9XLUJlWVhlUHRuOHRQVGowUmZHTkFqQlEyMFlpRy1ROWRKRlVFYnMyX0duSnl0OUhXMG1KbmpKS1lrX1hSMW16N0pnWnoxR3Z6cnAwU2pJelc1bnZ4UnptUGRFTlB2c3pTNlVCRGxLZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tapestry-2026-12-06-001",
     "date": "2026-12-06",
     "companies": [
@@ -860,6 +1381,61 @@
       {
         "name": "pvh",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXZibWJLLVUzT3pIMFp1eHFCUDQ5ZUhiRTExMWhXZC1EMnNzLWI1ZDBGS3hpNHVLekdIN0VVZGpvbTBMa2NFZWpBWlc0QmN1QjItaGk0QnZRSDFDeDdsUXNMdjJjVGtSTzFRRkZnel9ZalROY3RmSHdpVmwxSU84V2lWT3JkaXgtY0Z4T0FqX01BRlVyTng0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toray-2026-12-04-020",
+    "date": "2026-12-04",
+    "companies": [
+      "toray"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Toray Industries(3402) Stock Price Today | Quotes & News - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gJBVV95cUxNZlRqalotaEw4dDZDUmtLbnU2UlBVN3ppNW5zVGc4Uy0yR0JBNUQxX1R2UzdZLUlZblFnWkFEVUo2cV81NWVHb3ZKRjBlZlJjNUgxWHVlWld6Y2EyNGxaTUNvQThJOURQTmFuUXpjVG",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNZlRqalotaEw4dDZDUmtLbnU2UlBVN3ppNW5zVGc4Uy0yR0JBNUQxX1R2UzdZLUlZblFnWkFEVUo2cV81NWVHb3ZKRjBlZlJjNUgxWHVlWld6Y2EyNGxaTUNvQThJOURQTmFuUXpjVGhSa191WGxLVFpwTk8wbEZNNWRTam52YkNhSHFmUkNwaERyR1p2T201aTFialBMOW8teEFkbUNqbHlIaTZkMkg1OEdrNi1ETWxVZVFTSTlpQ1JkYXI5NVNweDBrWm1aSUl5YTFVUlUzeXF2ZHJXc0IzOVV4TG9HYVc5MGc0ODhTUUNwNTdWdFUycHg3R2FHbG96Zm5wa1JYamxGTVVvZ3R1WWlBYm5zbzlhVHd6cEM2dms3T2lTcDM4VDd0bi1UUXR6ZFFBOVhGRDdHYkdrazFGY3QxV1NsM1ZHNFF0N2c3WUUySGJZTmN6Yjk5M3FwMmJEd0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-04-021",
+    "date": "2026-12-04",
+    "companies": [
+      "lululemon",
+      "hm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon Athletica Inc (33L.HM) company profile and facts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE02UjBNeDhjVm0zTE8tUFY4dEJtUzY3bUVGb21YS1pacjBNSjJYY19IVENoejZTY3hVVmFHUTRYa0lJYk14YU9xWm1GR1ZoNjBxN1Q3VnpLX3VWdGZMMGhj?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02UjBNeDhjVm0zTE8tUFY4dEJtUzY3bUVGb21YS1pacjBNSjJYY19IVENoejZTY3hVVmFHUTRYa0lJYk14YU9xWm1GR1ZoNjBxN1Q3VnpLX3VWdGZMMGhj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-04-022",
+    "date": "2026-12-04",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Moody's downgrades Nike as China sales tumble, reinforcing pressure on CEO Hill - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1NIRDdZVnRmRFIxcUhwc3AtVzhSNVc0ck41LTNJSExIcTQ2LUtTaGZlLXk0MlZVTVU3LVdOcERtdURsR2Fpem9mZ3BsUklEcjA4cjRsTW9SMTNyUFRIblVtX3BDTXRXN3liV0hjY3",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1NIRDdZVnRmRFIxcUhwc3AtVzhSNVc0ck41LTNJSExIcTQ2LUtTaGZlLXk0MlZVTVU3LVdOcERtdURsR2Fpem9mZ3BsUklEcjA4cjRsTW9SMTNyUFRIblVtX3BDTXRXN3liV0hjY3pjc05WRDdoYk96azMtUF9JN1gwZWxhT09EVmFJX25CZExBbGU2SzcxOElvMk1TNkQ3RDVCZ2lPa2FBeFd1RzBodnIyMmVJQVVfQk5oT3JLN29hLXJNbDM3OTlR?oc=5",
         "type": "rss"
       }
     ]

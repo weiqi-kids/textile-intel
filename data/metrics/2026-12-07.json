@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "total_events": 18,
+  "by_company": {
+    "toray": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "lenzing": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "adidas": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "lululemon": {
+      "count": 4,
+      "sentiment_avg": -0.12
+    },
+    "pvh": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "tapestry": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "nike": {
+      "count": 3,
+      "sentiment_avg": -0.25
+    }
+  },
+  "by_topic": {
+    "supply_chain_shift": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 7,
+      "sentiment_avg": -0.32
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
