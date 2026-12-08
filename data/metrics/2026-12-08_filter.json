@@ -1,0 +1,16 @@
+{
+  "total_raw": 428,
+  "dup_title": 105,
+  "no_date": 0,
+  "too_old": 236,
+  "gate1_fail": 25,
+  "gate2_fail": 37,
+  "passed": 25,
+  "gate2_samples": [
+    "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+    "Toray Industries, Inc. (TRYIY) stock price, news, quote and history - Yahoo Finance UK",
+    "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance Australia",
+    "Lenzing AG (LEN.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "Is Shenzhou International Group Holdings (SEHK:2313) Still A Bargain After A 67% Fall? - Yahoo Finan"
+  ]
+}

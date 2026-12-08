@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:53:20.719558Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-08-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "US' Lands' End sees Q4 profit on stronger holiday demand",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/us-lands-end-sees-q4-profit-on-stronger-holiday-demand-315670-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "lululemon-2026-12-08-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Lululemon Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call - Benzinga",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN2VMUld0RktaNmhfWHloQURCUUYtZEZCQ1c5dm9yaWpDTEtwNExhSzlaWFpoNUdpY1lpQWhtMWNTSkl0R2FlNWxvRmdWMlk2YVZiSlh4Y0lnMG9hNk5oeXIwbWc5NGRBQlFuSlBiX2F3M2JlWGpMMENyS0lZaFpaTWFhaHFSRWtZR1VKSXNLS0o4MGUyZ2VDc19jczg1Q21jTFB5WUM5ZnYxdW80OVRBYmFia2xaR0c0aFJxcUNlWkcySWdGcWprRkp1TkNLNm5aMl92dGtlZENsY2hhbnVmNnlxOHR3bkhOWnY0dl9xTDFiVGwzbWU5RGdXOXI2NmZzZzBkU3U2NDE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "lululemon-2026-12-08-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Lululemon Q3 Earnings Preview: Street Expects Bottom-Line Beat Over Guidance - Benzinga",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEZpWHRUU002ZElDSEFzQ25pVUlzNHRMMWJvWTFKOTgxM1JSaFZrc0QzeW1KLTBKajFteEJncVg2SHJlS1plc2ZjUWw2dmhIcmU2ZjlSUUhiRmNWUGRDUWhHdm5hQVFyUEp4c2NienpPVFpzT3lZMDZ1bWZfUy01ZlFfRlpuejg1azk3MlNvQ1B2ZW1icVFINUpJdkR1OC1LLThCbHhaRHNYLWE3UGlmVGxRYkpvRzJfTVlZQkczZk5fZm9wbFdEMHFrekZHR3J0LVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lululemon-2026-12-08-019",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Lululemon Q3 Earnings Preview: Street Expects Bottom-Line Beat Over Guidance - TradingView",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3I2YV9iNUhfQ29SSmR0QnBRYkFXM0FFSGhKaFZDUWQ0QlBtd3gyLVd0VXlsY2hCSEt4ZTQxazc0VFBJTGpvTkVhTG5Da2xxcXAzUmdHck04V3FhakphMnIwZm1lVVpjS3VKZFkxNGc0blRuejJQallvcURQV09NZFJ3Vm5WMVI5d0FIMER6RFY1T0dRazBhYzZkelJReVVrM1FzcndEQXVTaFk0UFkycERPM0VPcnhfVkphX2dPYmNxM25JNW5sd1RzYzVRd1E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lululemon-2026-12-08-020",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "lululemon athletica Q3 2026 Earnings Date and Estimates - MarketBeat",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjFwck50Qm1jZjAtWXA4OWpqOUI2RnRBUmVhNGQwVWdXS1JHb1l5bkNSMTM3VjcxWXpXeU1mN0IxekFrYjZpWXF5NmJxUW5OZUJVR1FJNDdsam1ydXl4MlB6WWYxMFJ0WjZxZFQ1bHRFNEswTGNKTXk2RERsSVJRNzdRRjJfclU5ZWdLcg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "order_visibility": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.19,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 28,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 24,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "lululemon",
+        "count": 11
+      },
+      {
+        "id": "nike",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 14
+      },
+      {
+        "id": "earnings",
+        "count": 8
+      },
+      {
+        "id": "order_visibility",
+        "count": 1
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 428,
+    "dup_title": 105,
+    "too_old": 236,
+    "gate1_blocked": 25,
+    "gate2_blocked": 37,
+    "passed": 25,
+    "pass_rate": "7.7%",
+    "gate2_block_rate": "11.5%",
+    "gate2_samples": [
+      "Giving Tuesday: Meet the VF Foundation's 2026 Grantees",
+      "Toray Industries, Inc. (TRYIY) stock price, news, quote and history - Yahoo Finance UK",
+      "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance Australia",
+      "Lenzing AG (LEN.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "Is Shenzhou International Group Holdings (SEHK:2313) Still A Bargain After A 67% Fall? - Yahoo Finan"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 28 則事件，焦點為Lululemon、耐吉相關動態：「US' Lands' End sees Q4 profit on stronger holiday demand」。主要關注主題為供應鏈轉移、法說會、訂單能見度，市場情緒中性。",
+    "signals": [
+      {
+        "text": "US' Lands' End sees Q4 profit on stronger holiday demand（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Lululemon Earnings Are Imminent; These Most Accurate Analysts Revise Forecast...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 14 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

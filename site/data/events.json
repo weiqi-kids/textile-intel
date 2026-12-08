@@ -1,5 +1,41 @@
 [
   {
+    "id": "nike-2026-12-09-001",
+    "date": "2026-12-09",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "US' Nike extends Duke University partnership through 2037",
+    "summary": "US sportswear giant Nike has extended its longstanding partnership with Duke University for another 10 years through 2037.\nDuke will join Nike’s Blue Ribbon Elite NIL programme, while a new product an",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/us-nike-extends-duke-university-partnership-through-2037-315742-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-002",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "negative",
+    "title": "Can India’s RMG industry weather RBI’s latest repo rate hike?",
+    "summary": "India’s apparel industry has raised concerns after the RBI raised the repo rate by 50 basis points to 6 per cent, warning dearer credit could squeeze exporters.\nAEPC has sought stronger Interest Equal",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/can-india-s-rmg-industry-weather-rbi-s-latest-repo-rate-hike--315664-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-08-001",
     "date": "2026-12-08",
     "companies": [],
@@ -176,6 +212,346 @@
       {
         "name": "fibre2fashion_apparel",
         "url": "https://www.fibre2fashion.com/news/apparel-news/us-lands-end-sees-q4-profit-on-stronger-holiday-demand-315670-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-011",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon to Exit Footwear in New CEO’s First Major Shift - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1E0TXp6WFVxLW9kNXQ5ajYwZHVUV2dTbUtLb0JlRjNUdFBWVnlpMVZEMi1RLW91N1Y2b3F4S2FZV29YYzAwbHlhbi11emwzdFVRSHE0dExDVk1fUDV0aHprNTh1cFN0VDlLbmF5TU",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX1E0TXp6WFVxLW9kNXQ5ajYwZHVUV2dTbUtLb0JlRjNUdFBWVnlpMVZEMi1RLW91N1Y2b3F4S2FZV29YYzAwbHlhbi11emwzdFVRSHE0dExDVk1fUDV0aHprNTh1cFN0VDlLbmF5TUE4cnE2WWIzby0tS2ZHZmt5d203UXlUNzBzWlhpZWZJY1ZUUjloa1NHTWNpUW9Ia0J4MnB1RFIxR2YtN2JzbGxjNFhpRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-012",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN2VMUld0RktaNmhfWHloQURCUUYtZEZCQ1c5dm9yaWpDTEtwNExhSzlaWFpoNUdpY1lpQWhtMWNTSkl0R2FlNWxvRmdWMlk2YVZiSlh4Y0lnMG9hNk5oeXIwbWc5NGRBQlFuSlBiX2",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN2VMUld0RktaNmhfWHloQURCUUYtZEZCQ1c5dm9yaWpDTEtwNExhSzlaWFpoNUdpY1lpQWhtMWNTSkl0R2FlNWxvRmdWMlk2YVZiSlh4Y0lnMG9hNk5oeXIwbWc5NGRBQlFuSlBiX2F3M2JlWGpMMENyS0lZaFpaTWFhaHFSRWtZR1VKSXNLS0o4MGUyZ2VDc19jczg1Q21jTFB5WUM5ZnYxdW80OVRBYmFia2xaR0c0aFJxcUNlWkcySWdGcWprRkp1TkNLNm5aMl92dGtlZENsY2hhbnVmNnlxOHR3bkhOWnY0dl9xTDFiVGwzbWU5RGdXOXI2NmZzZzBkU3U2NDE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-013",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon is dropping footwear under new CEO Heidi O'Neill - Quartz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE10QW9HTTJpYzIyUElibS1jcVllMHBLSGx2bENiQUFGZ2tWYjlpTmxwVnd5VC1ZWkdJS0llcDFNdmdoOV9kcXNHT2xCbl80SDR0eng3bmNaZjVxRzRpbFJnVDdBaDRMalR2WkJYU0lIUG",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10QW9HTTJpYzIyUElibS1jcVllMHBLSGx2bENiQUFGZ2tWYjlpTmxwVnd5VC1ZWkdJS0llcDFNdmdoOV9kcXNHT2xCbl80SDR0eng3bmNaZjVxRzRpbFJnVDdBaDRMalR2WkJYU0lIUGFCaDFF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-014",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon to phase out footwear in new CEO's first major move, Bloomberg News reports - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFJNUWViV2s3aWx2QWhBVXdZVnlGcVgybHF3aHE1VDdha1I2LU11OEdUb2gxTGRkZ2lxN3NSdEZ2elpGV0d2VWtaNTdvcjFybDJ6NmFEYmswaGFWX09IS1NhdzM5VHlFVlF4UmNkcU",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFJNUWViV2s3aWx2QWhBVXdZVnlGcVgybHF3aHE1VDdha1I2LU11OEdUb2gxTGRkZ2lxN3NSdEZ2elpGV0d2VWtaNTdvcjFybDJ6NmFEYmswaGFWX09IS1NhdzM5VHlFVlF4UmNkcU8ya2lRd2tjOGtPRHREdWJWV1l1dmtHdFM5U3Vhb01yQnd1OWxGcERyLXIwWlRvMjRWcGw4cVI0d0Vsa2JPanFsZE9xN3lEWFVxVUw0MjRFOFRPZG9BN3ZidEk1cERpa0trbWNiVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-015",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Q3 Earnings Preview: Street Expects Bottom-Line Beat Over Guidance - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEZpWHRUU002ZElDSEFzQ25pVUlzNHRMMWJvWTFKOTgxM1JSaFZrc0QzeW1KLTBKajFteEJncVg2SHJlS1plc2ZjUWw2dmhIcmU2ZjlSUUhiRmNWUGRDUWhHdm5hQVFyUEp4c2Nien",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbEZpWHRUU002ZElDSEFzQ25pVUlzNHRMMWJvWTFKOTgxM1JSaFZrc0QzeW1KLTBKajFteEJncVg2SHJlS1plc2ZjUWw2dmhIcmU2ZjlSUUhiRmNWUGRDUWhHdm5hQVFyUEp4c2NienpPVFpzT3lZMDZ1bWZfUy01ZlFfRlpuejg1azk3MlNvQ1B2ZW1icVFINUpJdkR1OC1LLThCbHhaRHNYLWE3UGlmVGxRYkpvRzJfTVlZQkczZk5fZm9wbFdEMHFrekZHR3J0LVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-016",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon retreats from shoes as new CEO refocuses business priorities (LULU:NASDAQ) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1d2bG5ManYtNnhIMlVHeGhqcGJRLTFHSW5Yb0VjVFgyNWFQTW5fbDlmdTJ5cFZRUXRfamdDNURhNUR6NUs2NXBxdy1VaUFQd2ZaRnhIcTN3cERPV05xWHBOU2VnZXNUVWtDNl90U2",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1d2bG5ManYtNnhIMlVHeGhqcGJRLTFHSW5Yb0VjVFgyNWFQTW5fbDlmdTJ5cFZRUXRfamdDNURhNUR6NUs2NXBxdy1VaUFQd2ZaRnhIcTN3cERPV05xWHBOU2VnZXNUVWtDNl90U21XNmx6azA3WUxxUzNDSVlsWUFTUVE1UE5HaWNWMWlGUl8zUmFBcmxjVjB3NGRHMTNMQktCbTZLeV80OGd3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-017",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon to phase out footwear in new CEO’s first major move, Bloomberg News reports - KELO-AM",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPZTQxYkxzNU5LVEdlLUVCSXJUTlIxZF9pN3dSMzB4amZHc0d4bHJvQUtGTHVaNkkwc2huQlYyNjlpRElkODBYRm53LUNjM1V1bk5QRGR3QmZUc1NzMGh6MEcwWVozVDRfc1Z6TFNSd2",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZTQxYkxzNU5LVEdlLUVCSXJUTlIxZF9pN3dSMzB4amZHc0d4bHJvQUtGTHVaNkkwc2huQlYyNjlpRElkODBYRm53LUNjM1V1bk5QRGR3QmZUc1NzMGh6MEcwWVozVDRfc1Z6TFNSd2JZZ01RTmRvWE9mSmkwUU5rVHlzTEVmd0pXQWxQODhUVVU0NVpiZk90RnNqcGRFcUd3YmVYY0ptaGxobzV4aFFEaFhR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-018",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon",
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Zacks Investment Ideas feature highlights: Lululemon and Nike - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYXVLN2ZOaDhFWWN3UDY0TWQ0QmtFYldhNXVlVUxYUXotU25IZmtiSU1takt5dWtfdUxLSGhkQ21xZ1cxb05uNXpyTlR4R2RGa2o1YVdnUE04d1U5eG9VclJ6U3RCNkNoX05NRnRlTF",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYXVLN2ZOaDhFWWN3UDY0TWQ0QmtFYldhNXVlVUxYUXotU25IZmtiSU1takt5dWtfdUxLSGhkQ21xZ1cxb05uNXpyTlR4R2RGa2o1YVdnUE04d1U5eG9VclJ6U3RCNkNoX05NRnRlTFo2T3hpcV9NSzUxTno3QWhrUGxPS091QUpIWnRpR2tDSjIzWDduMWdFWW1fWENSWFB4YW1FVDRHV3NRa3RlNktkY2loMXQ4QkJQaVZFQ2FTX29naUp0dElzc1MyaVg1SnA4SE85a2VrN0hETjVw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-019",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Q3 Earnings Preview: Street Expects Bottom-Line Beat Over Guidance - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3I2YV9iNUhfQ29SSmR0QnBRYkFXM0FFSGhKaFZDUWQ0QlBtd3gyLVd0VXlsY2hCSEt4ZTQxazc0VFBJTGpvTkVhTG5Da2xxcXAzUmdHck04V3FhakphMnIwZm1lVVpjS3VKZFkxNG",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3I2YV9iNUhfQ29SSmR0QnBRYkFXM0FFSGhKaFZDUWQ0QlBtd3gyLVd0VXlsY2hCSEt4ZTQxazc0VFBJTGpvTkVhTG5Da2xxcXAzUmdHck04V3FhakphMnIwZm1lVVpjS3VKZFkxNGc0blRuejJQallvcURQV09NZFJ3Vm5WMVI5d0FIMER6RFY1T0dRazBhYzZkelJReVVrM1FzcndEQXVTaFk0UFkycERPM0VPcnhfVkphX2dPYmNxM25JNW5sd1RzYzVRd1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-020",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "lululemon athletica Q3 2026 Earnings Date and Estimates - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjFwck50Qm1jZjAtWXA4OWpqOUI2RnRBUmVhNGQwVWdXS1JHb1l5bkNSMTM3VjcxWXpXeU1mN0IxekFrYjZpWXF5NmJxUW5OZUJVR1FJNDdsam1ydXl4MlB6WWYxMFJ0WjZxZFQ1bH",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjFwck50Qm1jZjAtWXA4OWpqOUI2RnRBUmVhNGQwVWdXS1JHb1l5bkNSMTM3VjcxWXpXeU1mN0IxekFrYjZpWXF5NmJxUW5OZUJVR1FJNDdsam1ydXl4MlB6WWYxMFJ0WjZxZFQ1bHRFNEswTGNKTXk2RERsSVJRNzdRRjJfclU5ZWdLcg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-021",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Michael Burry Questions Lululemon’s Long-Term Prospects As LULU Heads Into Earnings: ‘Business Is In A Down Cycle’ - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxNc1BWYS1nNHVaOGtSYVNSV3A5YUFuWDk2UldVTnBWN1BqTmRNZ1I3dzZyOUtTMi1rcVdWUUExYlV2SXM3eUlmSDBJSEJ4LXVCMDREa3EtVXNPc1R2dVBsRC16LVdnYXhxNlFYUHdxVm",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc1BWYS1nNHVaOGtSYVNSV3A5YUFuWDk2UldVTnBWN1BqTmRNZ1I3dzZyOUtTMi1rcVdWUUExYlV2SXM3eUlmSDBJSEJ4LXVCMDREa3EtVXNPc1R2dVBsRC16LVdnYXhxNlFYUHdxVmU3QjFvNDNEUFJTbklkVWRKblZ0SzNkUjUwU3cxYm13em5DZkszMXlmb2czUTdQVTFMTVdpb25MaUZqVUdiT0xUbC11dmNzbFFOQTczOHBwSnNBcUI2UnJlNnhrS2ZqV2JEMXM5REYxTFNPR3Y5dWZ6a2hYcXB0S3R1WDltclg1SUhxbTdjcjBzZVMwaVF6eGdrNkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-022",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Bangladesh's CAD nearly doubles to $2 bn in Jul-Oct",
+    "summary": "Bangladesh's current-account deficit nearly doubled to $2.0 billion in July-October of FY27 as import payments rose faster than exports, Bangladesh Bank data showed. \nThe trade gap widened to $10.305 ",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/bangladesh-s-cad-nearly-doubles-to-2-bn-in-jul-oct-315748-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-023",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Indonesia’s economy grows 5.5% in Q3 2026: World Bank",
+    "summary": "Indonesia’s economy grew 5.5 per cent year on year in the third quarter of 2026, supported by investment, household consumption and government spending, according to the World Bank. \nIt identified the",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/indonesia-s-economy-grows-5-5-in-q3-2026-world-bank-315739-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-024",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India's LMW targets spinning efficiency with five-pronged strategy",
+    "summary": "India's LMW Limited showcased spinning technologies at India ITME 2026 in Greater Noida, targeting gains in space, raw material use, energy and automation.\nIts ring frames use 8 per cent less space, d",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-lmw-targets-spinning-efficiency-with-five-pronged-strategy-315741-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-025",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "cotton_price",
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "South Indian cotton yarn gains on strong garment demand",
+    "summary": "South India cotton yarn prices rose ₹3–7 (~$0.03–0.08) per kg in Mumbai, while Tiruppur held steady after earlier gains.\nStrong garment demand, limited Bhiwandi fabric availability after a workers’ st",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/south-indian-cotton-yarn-gains-on-strong-garment-demand-315732-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-026",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India-EU FTA: Can zero duties transform India's 5.2% apparel share?",
+    "summary": "India and the EU are expected to sign an FTA in Brussels on December 16, with duty-free access planned across all textile and clothing tariff lines upon implementation in 2027.\nGains hinge on origin r",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-eu-fta-can-zero-duties-transform-india-s-5-2-apparel-share--315736-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-08-027",
+    "date": "2026-12-08",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Nike Q2 Earnings Preview: Weak China Sales Expected to Weigh on EPS - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVFqLUlJU2FrNHhjVDNFMmdxc0I2ZzJrZUVCRnZtN0pKWHd1ZXFMTm1lSDd1RklRZ0ZuN2MyVGVpenFpTkM0Uzl3T1NQTVBZY0ZaQzVVV2YwRk1RczE2Q21VcGhjOXN3aVZKY2psVE",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSVFqLUlJU2FrNHhjVDNFMmdxc0I2ZzJrZUVCRnZtN0pKWHd1ZXFMTm1lSDd1RklRZ0ZuN2MyVGVpenFpTkM0Uzl3T1NQTVBZY0ZaQzVVV2YwRk1RczE2Q21VcGhjOXN3aVZKY2psVEVDX2dhRWh0aFg0TzlZR1EtVlhwRXZtVnBpQmpwZWI0bF9SampIWW4zdmN3ZzhTeTMyb3V2TmVlUkFfVUd5c2o2NFcxS2hFSjJsanNLdW9BZXVhNkxZWmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-08-028",
+    "date": "2026-12-08",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Investor Day Shows Nike Stock Is A Long-Term Buy Ahead Of Q2 Earnings (NYSE:NKE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNejRHRE9Ia1E4ZEoxdGdFSWNsNl9HaEtCc0JQeE9mNmRwNUZEZ2dvVTd3TWhEaHNRM2Q0MzFoOUk0VmhwdDNTMU52WXdUMEQ0X3BzX0o1aTRjbDlGMnNNcUdNeGhxOUt4eHdWZHpRdn",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejRHRE9Ia1E4ZEoxdGdFSWNsNl9HaEtCc0JQeE9mNmRwNUZEZ2dvVTd3TWhEaHNRM2Q0MzFoOUk0VmhwdDNTMU52WXdUMEQ0X3BzX0o1aTRjbDlGMnNNcUdNeGhxOUt4eHdWZHpRdnUxdXg3cDBFaGg1YlZVd21IOTlvWWxZVFVfU1dITFNNdnZWSGFUbTdpVDlxLTlsZmVlaXRFV1BhSUV2YWY3TF9r?oc=5",
         "type": "rss"
       }
     ]
@@ -521,6 +897,26 @@
     ]
   },
   {
+    "id": "lululemon-2026-12-07-019",
+    "date": "2026-12-07",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Lululemon faces further earnings cuts as weak traffic and markdowns weigh on outlook - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPbENmMjBEVGdqWGJNdm9FZm1YaDRMRnNNb1AwdFE4eHE3RUthMWNBTmlZYlhZdm9DVlJQNnVoRGkwZWo4SmdTWmJlNURqS08ydFdjTk1xMHFFaG1TWkFoa01ENFkwWjFfN05ZWGtZRH",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbENmMjBEVGdqWGJNdm9FZm1YaDRMRnNNb1AwdFE4eHE3RUthMWNBTmlZYlhZdm9DVlJQNnVoRGkwZWo4SmdTWmJlNURqS08ydFdjTk1xMHFFaG1TWkFoa01ENFkwWjFfN05ZWGtZRHB4UFhBekNfdk1BZVpGOE90aloyWXA0SW1fVUN6cnNVRWlLT0NLUEFLOWw2VnRwbVVNc252TA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tapestry-2026-12-06-001",
     "date": "2026-12-06",
     "companies": [
@@ -714,6 +1110,27 @@
       {
         "name": "fibre2fashion_apparel",
         "url": "https://www.fibre2fashion.com/news/apparel-news/buyers-propose-five-steps-to-boost-bangladesh-s-export-competitiveness-315648-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-06-012",
+    "date": "2026-12-06",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "fast_fashion",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Athletica (NASDAQ: LULU) Faces Critical Test As Stock Sits 50% Lower And New CEO Prepares First Earnings Report - Foreign Policy Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQXzluTTVxVGF4UjZFZlhOVGJCT3NGSHEtMG5uVVRDUGVPTEVyR2w1VkREdmpqTHNCYnVoS3pheVl4Z0RhRGN6aV9yN3hTQjVYRWZBSDRfYU92eWRYa2hRYjliUlkyOXNUYWpGSW9KcW",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQXzluTTVxVGF4UjZFZlhOVGJCT3NGSHEtMG5uVVRDUGVPTEVyR2w1VkREdmpqTHNCYnVoS3pheVl4Z0RhRGN6aV9yN3hTQjVYRWZBSDRfYU92eWRYa2hRYjliUlkyOXNUYWpGSW9KcW81em5XLWl5VTBFYjNqTUVacHVFcGxDVnRfS1VxU0J2VDByWUFpSzVIUkdDLUFKODNFbFktN2loQVpPSFRsQnF5LVZMNmJwT0FsZ0R5STZTazFrVVNsNDlXZUtTaG1FUG9SX2dTckRLTFlTRXIyOVpCaEJYR0J3THMySU1rNnN0MEdFc2huYlpqbDd3?oc=5",
         "type": "rss"
       }
     ]
@@ -1441,6 +1858,24 @@
     ]
   },
   {
+    "id": "pvh-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "PVH Corp Price Target Raised to $85.00/Share From $78.00 by Wells Fargo - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1A2X0NUQXNQbmMzNDE3NTFkeWRraHVpaWU5WDczLUhKMEJvbERXT2ZrWVAzRXlNYjVIVGRWUFF5ZERzVGludXBOdk1XclkxU2hESFlfWVQ3bFNhVVhmN1JnU2NNQ1dmRHNlQUZuNl",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1A2X0NUQXNQbmMzNDE3NTFkeWRraHVpaWU5WDczLUhKMEJvbERXT2ZrWVAzRXlNYjVIVGRWUFF5ZERzVGludXBOdk1XclkxU2hESFlfWVQ3bFNhVVhmN1JnU2NNQ1dmRHNlQUZuNl9iaGp4Tmh2eEFjbkhJcnE5NmQwb3k1ODVUMHhoa0Q5Qjk0SlVJTndB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "toray-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -2045,6 +2480,26 @@
       {
         "name": "pvh",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVMwSmV3VkVkS0tHZVpFbHJsZ3pKbms4TndEelRyUW5MMVlVNjIwNkFvNFNpNEhZcmp0NXFIUzBidXlyUVM0SmY4ektwZHVxNEtaVVRyRXdETDdYenNvUWRxZkF6VlY4YnhXNkc2WE1XcVJ6RXJnbmJPT0ZCS1BnMVVWaUZfeC1JRzZramxQMi03QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pvh-2026-12-03-033",
+    "date": "2026-12-03",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "PVH Corp. Updates Earnings Guidance for the Full Year 2026 and Provides Earnings Guidance for the Fourth Quarter 2026 - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdFFsYjloUVhIbXJySjBJVGVTV1F3eXRVVDlwTjI4UFN2UmwtZXFYRDE5Nnh3WEZhUHhEc1dCNlZQdnh2dUl6SE9CMUlGUnh0MFhhWXRDLXJkTTYtVDd2QzlVdnpzTXNsUGhUc1VCYz",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdFFsYjloUVhIbXJySjBJVGVTV1F3eXRVVDlwTjI4UFN2UmwtZXFYRDE5Nnh3WEZhUHhEc1dCNlZQdnh2dUl6SE9CMUlGUnh0MFhhWXRDLXJkTTYtVDd2QzlVdnpzTXNsUGhUc1VCYzNYc0YyeFRVdG1GYmZRdmR6SkIycjdTbzU3RHFMUS1ZVktVS3YwUTZuVk5WNDhuVV9OU2w2Ynd3cEw5OXBDcnd5UlF6YkRLWnFtRjFzTlViWTRQd0w2NHRzYUg0bmtiMTVIc0t6R3ZDWTRBZFJsV0t2QTB3VW9uYVE?oc=5",
         "type": "rss"
       }
     ]
@@ -2727,6 +3182,24 @@
       {
         "name": "shenzhou",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDNzZWlhd1NKeFktYjUyVjVQSHVWeE1YM2VTTVRabHNIclFIWVBnZ2puckxwLWJfRmZVUEVBa2t0a0kxdzNGZmtDWVZsMDJrR2g0RTBfLUt6XzVFZXl4QzNWSUJONC1kRmp6VFNRazI0d2xaNWtOTWo0T3RiVFFGN0hTZzBwU29NeGVEdUFIaG8wQ3V2bU04WHEwTGZDMzd4Y0lIVTJIaGJkdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-01-022",
+    "date": "2026-12-01",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlZnNHdScU5NRmNFaDh2azZOckt2Mmd1bXQ1RGdWY2MzMzd5eGNsaTFoRXpEdGNzdjlJQThCYnFlMUptRVhYYzRGY2d6ZzFHUDg0R0tiM2dvZjRxSFp6c3pyODRmNjU0aEg4NExPRE",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlZnNHdScU5NRmNFaDh2azZOckt2Mmd1bXQ1RGdWY2MzMzd5eGNsaTFoRXpEdGNzdjlJQThCYnFlMUptRVhYYzRGY2d6ZzFHUDg0R0tiM2dvZjRxSFp6c3pyODRmNjU0aEg4NExPRExBM3BzdFl6RDJ4MS05OFpEZEh1S1k1eHV0UzFqbQ?oc=5",
         "type": "rss"
       }
     ]
