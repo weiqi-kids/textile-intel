@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:54:20.679139Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nike-2026-12-09-007",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Lululemon is quitting shoes after five years as its ex-Nike CEO says it ‘failed to innovate swiftly’ and Americas revenue falls 16% - Fortune",
+      "companies": [
+        "nike",
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbzVpUWdFcm5iNnk0bW9tc21kajdaeFFSUkl0Qk94b08yeWI3SWwyV0tXcjhycWh3LVZod19XZnZBRTRWTGtMNHg0SlhodUJWanF4WjhIMW1aeHczZ2xMUncwdm9fOGVJNTBYWkNWdE5Bc0ttdUxfc3JzOTM1LWczaA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "lululemon-2026-12-09-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Lululemon Lowered Guidance Still Not Conservative Enough: Analysts - Benzinga",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTJfZENPc25GWEd3dUxzQkZiYThHaWk3ZmNBSzZlOERiRWxIVU1NZ19DVEJ6Rk9UOG9GckxPZ0VDcFdMWlZOOGQ3QzVCekI5RmRHZG1xbi1IdEhGTTJ2b0VVOFZ5TGU1NGJ5YVhscklFeDUyZVFOR2Q0dm50SkdjSjR0WlRNZWQ4QktJR1FfcUNEbEpNUC11c0ZrQ3ByUklXSmttWlVNZ0FpSEVESnZnMUdxMDNIQTU5LUFZSDRwX3kzYlZuUGd0ZzlyYXVSVFlyU0pTdFdpUQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "lululemon-2026-12-09-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What lululemon athletica (LULU) Said on Its Q3 Earnings Call - Yahoo Finance",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmVtRUtsNEhJcDRlN1ozLTB3VWF4elVNN1NLTHBUX2hicTVRa0NhMUVpOHRIWkJ5eUJwdll6Z00xdkdDdzF3VTZRODJhaGVYVGxUdDB6ajhQRS1fUWNIUG8yc0d3RGJaR3ZoWVE0M2JOS2Rsc1RIeExucjNqV1dvNW5SeGc4MkZ4UFB4OW9Ja3dNTGFDaVhVbUNsX1MtZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nike-2026-12-09-013",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Stock: Why BofA Says to Sell Ahead of Q2 Earnings - TipRanks",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDlCV3RVVUZpNE8zRHBBeks1SDItUHFOTGlQb0s0OFN2YTVsQktPOS12bGRwTnJtNVhiSW5ELTVGSDB2V1hZeHVKNFNYc1BFYkVOWkJndlBZR2lDRGpZZFAtY3hGSEk3YzVZdDZ3TUlXeVQyQ0RHN1NOQXBLdGpBYjZhb3FCTW8tQkd3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nike-2026-12-09-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US' Nike extends Duke University partnership through 2037",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/us-nike-extends-duke-university-partnership-through-2037-315742-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.6,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "fast_fashion": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 13,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "lululemon",
+        "count": 8
+      },
+      {
+        "id": "nike",
+        "count": 5
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "supply_chain_shift",
+        "count": 1
+      },
+      {
+        "id": "fast_fashion",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 426,
+    "dup_title": 101,
+    "too_old": 237,
+    "gate1_blocked": 22,
+    "gate2_blocked": 45,
+    "passed": 21,
+    "pass_rate": "6.5%",
+    "gate2_block_rate": "13.8%",
+    "gate2_samples": [
+      "Toray Industries, Inc. (TRYIY) stock price, news, quote and history - Yahoo Finance UK",
+      "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance Australia",
+      "Lenzing (WBAG:LNZ) - Stock Analysis - Simply Wall St",
+      "Is Shenzhou International Group Holdings (SEHK:2313) Still A Bargain After A 67% Fall? - Yahoo Finan",
+      "Wrapped Shenzhou International Tokenized Stock (xStock): Funding, Investors, Team and Key Events - C"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為Lululemon、耐吉、Coach相關動態：「Lululemon is quitting shoes after five years as its ex-Ni...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Lululemon is quitting shoes after five years as its ex-Nike CEO says it ‘fail...（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Lululemon Lowered Guidance Still Not Conservative Enough: Analysts - Benzinga（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

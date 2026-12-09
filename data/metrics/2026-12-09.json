@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "total_events": 14,
+  "by_company": {
+    "nike": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    },
+    "lululemon": {
+      "count": 8,
+      "sentiment_avg": 0.0
+    },
+    "tapestry": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "supply_chain_shift": {
+      "count": 1,
+      "sentiment_avg": -0.6
+    },
+    "earnings": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "fast_fashion": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
