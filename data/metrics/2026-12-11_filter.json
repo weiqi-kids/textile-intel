@@ -1,0 +1,16 @@
+{
+  "total_raw": 429,
+  "dup_title": 94,
+  "no_date": 0,
+  "too_old": 244,
+  "gate1_fail": 26,
+  "gate2_fail": 41,
+  "passed": 24,
+  "gate2_samples": [
+    "Toray Industries, Inc. (6HK.F) Seasonal returns chart - Yahoo Finance Australia",
+    "Lenzing (WBAG:LNZ) - Stock Analysis - Simply Wall St",
+    "FENC Partners with YZU and Kobe University to Foster International Exchange on Marine Blue Carbon Ec",
+    "Is Shenzhou International Group Holdings (SEHK:2313) Still A Bargain After A 67% Fall? - Yahoo Finan",
+    "S6LA | Shenzhou International Group Holdings Ltd. ADR Stock Overview (Germany: Frankfurt ) - Barron'"
+  ]
+}

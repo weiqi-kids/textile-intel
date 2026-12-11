@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "total_events": 9,
+  "by_company": {
+    "lululemon": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 5,
+      "sentiment_avg": -0.25
+    },
+    "cotton_price": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "supply_chain_shift": {
+      "count": 5,
+      "sentiment_avg": 0.15
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

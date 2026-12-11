@@ -1,5 +1,171 @@
 [
   {
+    "id": "unknown-2026-12-11-001",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "US' Culp expects H2 growth after Q2 return to profit",
+    "summary": "Culp returned to profitability in Q2 FY27 as gross margin expanded and bedding sales rose, although consolidated sales eased 1.3 per cent to $52.5 million. \nNet income was $43,000, against a $4.3 mill",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/us-culp-expects-h2-growth-after-q2-return-to-profit-315810-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-002",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "cotton_price",
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "North India cotton yarn steady; rising cotton prices support sentiment",
+    "summary": "North Indian cotton yarn held steady after gains, supported by firmer cotton and downstream demand.\nSmaller crop expectations aided sentiment, but buyers stayed cautious over steep mill-led price incr",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/north-india-cotton-yarn-steady-rising-cotton-prices-support-sentiment-315808-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-003",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India's 11% cotton duty risk: Will Brazilian cotton stay competitive?",
+    "summary": "India’s raw cotton duty exemption is set to expire on December 31, 2026, with no extension notified by December 10, reinstating the 11 per cent levy.\nDomestic cotton output is forecast to fall 11 per ",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-11-cotton-duty-risk-will-brazilian-cotton-stay-competitive--315807-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-004",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "Vietnamese PM confirms conclusion of US reciprocal trade negotiations",
+    "summary": "Vietnam has concluded negotiations on a reciprocal trade agreement with the US, Prime Minister Le Minh Hung told VBF 2026 in Hanoi yesterday.  \nBoth sides are preparing to announce the outcome, which ",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/vietnamese-pm-confirms-conclusion-of-us-reciprocal-trade-negotiations-315801-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-005",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Bangladesh's RMG exports to US rise 20.18% in October",
+    "summary": "Bangladesh's RMG exports to the US rose 20.18 per cent YoY to $786.74 million in October 2026, the strongest monthly rebound of the year, OTEXA data showed. \nJanuary-October shipments were $6.92 billi",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/bangladesh-s-rmg-exports-to-us-rise-20-18-in-october-315817-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-006",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "US' J.Jill updates FY26 outlook as Q3 sales edge higher",
+    "summary": "J.Jill's Q3 FY26 net sales rose 0.3 per cent year on year to $151.0 million, while gross margin expanded to 71.3 per cent, supported by tariff refunds. \nNet income fell to $8.8 million and adjusted EB",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/us-j-jill-updates-fy26-outlook-as-q3-sales-edge-higher-315806-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-11-007",
+    "date": "2026-12-11",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Canada’s Lululemon revises FY26 outlook, plans footwear exit",
+    "summary": "Lululemon Athletica Inc expects FY26 revenue of $10.26-10.36 billion, a decline of 7-8 per cent, after updating its outlook for softer Cyber Five sales. \nThird-quarter revenue fell 9 per cent to $2.34",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/canada-s-lululemon-revises-fy26-outlook-plans-footwear-exit-315787-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-008",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift",
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Indian RMG makers' margins seen falling 200 bps this fiscal: Crisil",
+    "summary": "India’s readymade garment manufacturers’ operating margins are expected to decline by around 200 basis points to 8.5 per cent this fiscal as rising cotton and polyester costs outpace realisation gains",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/indian-rmg-makers-margins-seen-falling-200-bps-this-fiscal-crisil-315782-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-009",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "US' G-III sees FY27 profit growth as Marc Jacobs lifts sales",
+    "summary": "G-III Apparel expects fiscal 2027 net sales of about $2.85 billion, including Marc Jacobs, and net income of $149 million to $153 million. \nThird-quarter sales declined 5.7 per cent to $932.6 million,",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/us-g-iii-sees-fy27-profit-growth-as-marc-jacobs-lifts-sales-315791-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-10-001",
     "date": "2026-12-10",
     "companies": [],
@@ -158,6 +324,198 @@
       {
         "name": "fibre2fashion_apparel",
         "url": "https://www.fibre2fashion.com/news/apparel-news/bangladesh-s-pmi-falls-to-45-7-in-nov-as-all-sectors-contract-315758-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-10-010",
+    "date": "2026-12-10",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Stocks Fall 4.43% to Cheapest Level Since 2018 After Guidance Cut - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTFLMm5QYURKelgxVGpqU01hLUJ2UDRLTHpEaEdiWFhEdURyV3dldGNIUXlkMTlPQVBYQ0x3clM4Q0dCbEh6bGlzWm1lbnhmYnFTZ3Q3ZWhuM2lWSl8xZ3RPWjhOd2RnY1VFU2I2WF",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTFLMm5QYURKelgxVGpqU01hLUJ2UDRLTHpEaEdiWFhEdURyV3dldGNIUXlkMTlPQVBYQ0x3clM4Q0dCbEh6bGlzWm1lbnhmYnFTZ3Q3ZWhuM2lWSl8xZ3RPWjhOd2RnY1VFU2I2WFRMY05RZFFoUUdEcFRLRHdrZkhUdVBZaXAwV2t6U1ZCU2Q0Z3d3WWdha2pRSDU1MURBQzkzd3d0cjBURTdLU3dldVJGSHBMeG1xNzRjY2xOMnp1VHVWMnc4N1hHeW5TVWM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-10-011",
+    "date": "2026-12-10",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [
+      "fast_fashion"
+    ],
+    "impact": "neutral",
+    "title": "Tapestry (TPR) Upgraded to Strong Buy: What Does It Mean for the Stock? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQbjRmbzJwRkwwbW9wdlFNbXdha0FDb09vNjVRNnlhSms2SkhaSVQ5RldaUTFfXzBybjd1Q3FEWlktZUoyVzREbnlLVlg2NW5qOHJMX3EwZmV3VEdTc1J4bGhDV3psZ0drRllTTFJ0Vz",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbjRmbzJwRkwwbW9wdlFNbXdha0FDb09vNjVRNnlhSms2SkhaSVQ5RldaUTFfXzBybjd1Q3FEWlktZUoyVzREbnlLVlg2NW5qOHJMX3EwZmV3VEdTc1J4bGhDV3psZ0drRllTTFJ0Vzg3OUVkbFFreXhRMmJuM1pxVHNYUDNrdi12emh5eHFKRE0zanlETHJJa24wT0lNUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Make-up brand Zaiie is a vibrant tapestry of Palestinian beauty - Dazed",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHpleXJPQkFUXzBPbDJxUkVtZlFXQjJvSWRYUTBiODRJcVVMdDhNNUtWTEI0SVlKMFV1QWpMa0lzNUdKYk9vTlgyTWdmdUJuRjlhbldYQjl4b1V2NUQzeTEwRTU2ajVOUlhDUm8tbG",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHpleXJPQkFUXzBPbDJxUkVtZlFXQjJvSWRYUTBiODRJcVVMdDhNNUtWTEI0SVlKMFV1QWpMa0lzNUdKYk9vTlgyTWdmdUJuRjlhbldYQjl4b1V2NUQzeTEwRTU2ajVOUlhDUm8tbGNCbFUxTjZ4UHZkVkZVLTNCYVczWHh0eGJmTWE4TjRTNWpLWXNUdF9tamxYSWZRd2VoQk5DMHZHSXBrZ0lrc1hTU0ZEODhkSVZJMkxRY3VhX3B0YWd2Nl9TQXRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-10-013",
+    "date": "2026-12-10",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "We appeal to a broad cross section of consumers, says Tapestry CEO Joanne Crevoiserat - CNBC",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRlVkYlk1cmd0ZkdNWHAyMUY1c2lwbGgydTh3S05wMG5fU21XYkszcjFRMnYzaTI3M3R3and3VUVsNzdhODN5Q1RiTXBqRnlwWG9WQmxLdUI5R1c0ZmhtUjF1UktTZ3d2THhqNDU3Tj",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRlVkYlk1cmd0ZkdNWHAyMUY1c2lwbGgydTh3S05wMG5fU21XYkszcjFRMnYzaTI3M3R3and3VUVsNzdhODN5Q1RiTXBqRnlwWG9WQmxLdUI5R1c0ZmhtUjF1UktTZ3d2THhqNDU3TjljZWptenVxTWRZRlBuXzR3Q1pZYm5kYTdzRHFlSmhjMVI5c25LTDEtN3RrMm9fT1E1Xy1LaTdTYUFJOHhzWU5xczdPbTNnWHNWUzdYNE5iU1RhRUJsMUV0cDJvNm5mdWctNm9GM0lDd0w?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-10-014",
+    "date": "2026-12-10",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tapestry, Inc. (TPR) Stock Forecasts - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHBnMF96ZW82WEVRNVR5Q3FhY0FhZmFtLW1KNDMzV1I3UWEzcWJtR2VwTjFZeFVWVFlacEtxTW0taXZPaFVfT2s1OXhXblQ3d3ZiWUxQM1IyWU0tRjZkaFJVZlY1V0xVQVV6bHc1aH",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHBnMF96ZW82WEVRNVR5Q3FhY0FhZmFtLW1KNDMzV1I3UWEzcWJtR2VwTjFZeFVWVFlacEtxTW0taXZPaFVfT2s1OXhXblQ3d3ZiWUxQM1IyWU0tRjZkaFJVZlY1V0xVQVV6bHc1aHlvYS1IQnRxU3VTR1lZalotXzBkRGtCMlFrQmxCYQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-10-015",
+    "date": "2026-12-10",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tapestry, Inc. (TPR) Stock Forecasts - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNMmZ6eTV5cEZ0NVRXZC1RMVdOYkNiVGs1UjlidzRqRVM2NHd0TlR3MVlET05HZWs2UV9mMzNCeGhTOHE0SThOT3FzWGRSZGtXVkY0emNTT2Z5c24zcG9Ec3hQaTJjTUhtanBrR3lJOV",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMmZ6eTV5cEZ0NVRXZC1RMVdOYkNiVGs1UjlidzRqRVM2NHd0TlR3MVlET05HZWs2UV9mMzNCeGhTOHE0SThOT3FzWGRSZGtXVkY0emNTT2Z5c24zcG9Ec3hQaTJjTUhtanBrR3lJOVZIUHlvQlAtTHZ0elhUczZqTlBKUzFPTUZ5RVNTLXZaVFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-10-016",
+    "date": "2026-12-10",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike options signal 8.1% stock move around Dec. 17 earnings - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQSERBQ3pzbFJEeHVjMmhuTG9NQXl5YVBzYnhZWFFtNFFsbmpsRnktU2JIWkhzQXRUYjFia0llVGFvMUM3eXNVQWlWam1mTmZXb0xieVBZdU1ESzhGOVJDQWhvUnFYaEZYLXlRbzlVeV",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSERBQ3pzbFJEeHVjMmhuTG9NQXl5YVBzYnhZWFFtNFFsbmpsRnktU2JIWkhzQXRUYjFia0llVGFvMUM3eXNVQWlWam1mTmZXb0xieVBZdU1ESzhGOVJDQWhvUnFYaEZYLXlRbzlVeVZzaEJFWWU5aFBJWnNOWDhaZWZ2UkJtZWNUX2hUNHIwSnJicy1EeDZkVm5WVEliRGJTSjZ2c0x3dTliVzlJT28xM0lBOTNQdDZrLUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-10-017",
+    "date": "2026-12-10",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike (NKE) Price Forecast: What Financial Analysts Expect Ahead of Q2 Earnings Next Week - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1Njbk1CZlhmNklFYWNPUk9sOVZ3LVRFNGc5bDhLWFRvY3VqUmtLMEFBaER0WGJYbWxtNXJzRmE0NUV6aTUxYjNJREgtUk5KbmhDYWxsc2hIUVlKSWg5NTlCQnhsWUpsWlNJMDNCUl",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR1Njbk1CZlhmNklFYWNPUk9sOVZ3LVRFNGc5bDhLWFRvY3VqUmtLMEFBaER0WGJYbWxtNXJzRmE0NUV6aTUxYjNJREgtUk5KbmhDYWxsc2hIUVlKSWg5NTlCQnhsWUpsWlNJMDNCUlJ4Q0RQN28xc1cycTdwWmIyTUFmT3E0SGRuSDF0THFkbGRfWmJBOEtGd3RjQ2F6eE4tTndkbUZWM2l2UXZCQUJpYW5FTE9Ddw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-10-018",
+    "date": "2026-12-10",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike options signal 8.1% stock move around Dec. 17 earnings By Investing.com - Investing.com Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1BlVld1dDBWajJlaFB5T0RyNjA5WFRTSFJ4a0FXTjh1cGI5WmVvOXliLUkxOWx6bWpEMkRvRlVfVlNpdGhZRU5WdnhueFhycFVyZ29NTjdIY3NsRkZtTWJ3UnNQa1NJa0xBWnRiNm",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1BlVld1dDBWajJlaFB5T0RyNjA5WFRTSFJ4a0FXTjh1cGI5WmVvOXliLUkxOWx6bWpEMkRvRlVfVlNpdGhZRU5WdnhueFhycFVyZ29NTjdIY3NsRkZtTWJ3UnNQa1NJa0xBWnRiNmxKbzQ2cFE2b2ZfaHpjTjZqbWdFU0VxX01pb3pDdjRLQnMyMEVtOW5MNi1QSlh2WTBtd3hBS0ZCLXJKQ2pMTENzaDNDQ3dGTlRP?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-10-019",
+    "date": "2026-12-10",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike options signal 8.1% stock move around Dec. 17 earnings By Investing.com - Investing.com South Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVl3cTNKSVBKc0VLZE9PbHVTcTFJNEZQZ2tnN3BjOUVQcFhwZUlZS3Rnb3NGZVVVczJBTFBWaVpYZkFQZmswUVQ3Q3F1SDZqVE5QR2ItMmVBLThlX1QxVERreWxEM0pvaXV3c2VzeU",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVl3cTNKSVBKc0VLZE9PbHVTcTFJNEZQZ2tnN3BjOUVQcFhwZUlZS3Rnb3NGZVVVczJBTFBWaVpYZkFQZmswUVQ3Q3F1SDZqVE5QR2ItMmVBLThlX1QxVERreWxEM0pvaXV3c2VzeUVMNmZySURKdllRbm5MOWVoR0FxZDhTUHlzcW5Id3lCaTJjLVVqUUJoc1hwREx6LUxXQWF4eTNUc2xBWDhaVDk2Yk1sTWtiNXVH?oc=5",
         "type": "rss"
       }
     ]
@@ -421,6 +779,44 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZTU5V05nbGVXakJ1VE9peGhtQTVxWjBpRG9oc25feDZaYWJ4cEFETkwwTktCTUd3WWVmaW10VDRpLV83amF4UjBRR1l4M29qUllEUjI1Skd6N3BKa1pBZ1NiaWUzaVpOdko5ZXU5MWpqWTZUdW5Xa3ZrR09Rc0hVTG1ZQ1ZxN3Z1VHBYZFdZNlFrMVZxcWJZOHJCNWNzckQ5Ry04VmNSVzkzYklTQVNCSnpaU1BIMHl4aFBFeDZfcmxvR1phLWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-09-015",
+    "date": "2026-12-09",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon athletica inc. Reports Third Quarter Fiscal 2026 Results; Announces Plan to Exit Footwear Category - Lululemon",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0hkazFOakM1MXdUQVhZekUyS2hibWEwd05saUJxT0N2M282ZjN0V0JiaUVacXoyNDJrN3d1QlVDTFhodnp6a2pxZFJVY2N6SWpmVUs5bU5vOXhwcG90NldjN3NIMzNGVn",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb0hkazFOakM1MXdUQVhZekUyS2hibWEwd05saUJxT0N2M282ZjN0V0JiaUVacXoyNDJrN3d1QlVDTFhodnp6a2pxZFJVY2N6SWpmVUs5bU5vOXhwcG90NldjN3NIMzNGVnlzaUN3aU1keHE3T3A5YzZxMHpjdUo2RkpCNVUtbUVM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-09-016",
+    "date": "2026-12-09",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Athletica Inc. Q3 2026 Earnings Call Summary - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXJua2dXQTFYMGdiZ2IzVjhPQUl6QlQyaFlhYjRHZ1FvcVVJUUc3a1hIZDRFWXNDS0NtTUpwZ2dYQktZY21sdHB6ZWhGOEQydXhYWlo5X3BLeHdDS0FGX1lQZklPRFRyaVUtVlZ4Ql",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXJua2dXQTFYMGdiZ2IzVjhPQUl6QlQyaFlhYjRHZ1FvcVVJUUc3a1hIZDRFWXNDS0NtTUpwZ2dYQktZY21sdHB6ZWhGOEQydXhYWlo5X3BLeHdDS0FGX1lQZklPRFRyaVUtVlZ4QlpHak15b2NTZHkwcmtBYm9MdmpCck82ZGJDSGY1LVhYLVEtdUhyWjYyOWpqZDc?oc=5",
         "type": "rss"
       }
     ]
@@ -942,6 +1338,62 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejRHRE9Ia1E4ZEoxdGdFSWNsNl9HaEtCc0JQeE9mNmRwNUZEZ2dvVTd3TWhEaHNRM2Q0MzFoOUk0VmhwdDNTMU52WXdUMEQ0X3BzX0o1aTRjbDlGMnNNcUdNeGhxOUt4eHdWZHpRdnUxdXg3cDBFaGg1YlZVd21IOTlvWWxZVFVfU1dITFNNdnZWSGFUbTdpVDlxLTlsZmVlaXRFV1BhSUV2YWY3TF9r?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-029",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon athletica inc. Reports Third Quarter Fiscal 2026 Results and Announces Plan to Exit Footwear Category - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1AxcE5tN3FtUkhDNU1SdVJlMjZZZXFPWGpJWWpIdk0xQ1hVbFpRM1YyejlQcUppdnkwSWgxek1obmEzRThnN0Y1dV84R2gzWmhOcl84V2YxSzNIQUpNdlVwYU9Jc2UwQklHV0MyRz",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1AxcE5tN3FtUkhDNU1SdVJlMjZZZXFPWGpJWWpIdk0xQ1hVbFpRM1YyejlQcUppdnkwSWgxek1obmEzRThnN0Y1dV84R2gzWmhOcl84V2YxSzNIQUpNdlVwYU9Jc2UwQklHV0MyRzhacm5GbWZtcTIxVWZfd0JtalJwMDItWkQ2OF85aXZFUDVMcjBlRkVyUTFlWG9vMTdWYlNWdWUyU0dXVlZJU1dsVFhQTmdVOVNlam5NdWF3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-030",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Lululemon Exits Footwear, Cuts Outlook Amid Sluggish Holiday Sales - WSJ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVJIenhiTlB0amowN2ZUa2VNUi1rdHZ4enYtRHNVWlNndzRkVVBJT1pSNGVSX096SzFUZl83M3dydVVsRzc4NEwwZWdSMkdMVUJNUVlWVk9VMkxXZFVUa1EwMmp4Nm1GN0h0SGI1MT",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVJIenhiTlB0amowN2ZUa2VNUi1rdHZ4enYtRHNVWlNndzRkVVBJT1pSNGVSX096SzFUZl83M3dydVVsRzc4NEwwZWdSMkdMVUJNUVlWVk9VMkxXZFVUa1EwMmp4Nm1GN0h0SGI1MTdmSVRFV244Vi1RaTBtZWpsM24tcm5EeDhVZ1FMYmZLMk1GN3hOT1VySW9pMEVfakJFbkh3aHcxckYxR3lLSmVCaTNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-08-031",
+    "date": "2026-12-08",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "New Lululemon boss cuts footwear, braces for underwhelming holiday sales - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTz",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTzllZFBsS2NJT2VRa3F3amtEbk1XcENLdGhIMU1vWHBqaDRjaXdRODFURmkyU2dsUVdNLU9GUzgzLWFDRGlLekY2TWg0OGgweld2b3RydjMwVQ?oc=5",
         "type": "rss"
       }
     ]
