@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "total_events": 11,
+  "total_events": 16,
   "by_company": {
     "tapestry": {
       "count": 1,
@@ -11,7 +11,7 @@
       "sentiment_avg": 0.0
     },
     "nike": {
-      "count": 1,
+      "count": 6,
       "sentiment_avg": 0.0
     }
   },
@@ -21,8 +21,8 @@
       "sentiment_avg": 0.08
     },
     "earnings": {
-      "count": 2,
-      "sentiment_avg": -0.12
+      "count": 6,
+      "sentiment_avg": -0.04
     }
   },
   "baselines_used": {

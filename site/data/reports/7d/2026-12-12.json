@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T00:57:38.188885Z",
+  "generated_at": "2026-12-12T23:29:47.008899Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,9 +18,9 @@
       "type": "sentiment_reversal",
       "subject": "earnings",
       "subject_type": "topic",
-      "this_week_sentiment": -0.2,
+      "this_week_sentiment": -0.17,
       "last_week_sentiment": 0.26,
-      "delta": -0.46,
+      "delta": -0.44,
       "rank": 2
     }
   ],
@@ -33,10 +33,10 @@
       "sentiment_this_week": 0.03
     },
     "earnings": {
-      "this_week": 26,
+      "this_week": 30,
       "last_week": 10,
-      "week_over_week_change": "+160%",
-      "sentiment_this_week": -0.2
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": -0.17
     },
     "order_visibility": {
       "this_week": 1,
@@ -89,8 +89,8 @@
       "rank": 7
     },
     "nike": {
-      "event_count": 12,
-      "sentiment_avg": -0.1,
+      "event_count": 17,
+      "sentiment_avg": -0.07,
       "rank": 2
     },
     "hm": {
@@ -102,9 +102,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 131,
+        "this": 136,
         "last": 119,
-        "change_pct": 10.1
+        "change_pct": 14.3
       }
     }
   },
@@ -141,12 +141,12 @@
     },
     {
       "date": "2026-12-12",
-      "event_count": 11,
-      "sentiment_avg": 0.04
+      "event_count": 16,
+      "sentiment_avg": 0.03
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 131 則事件，重點為「Lululemon is quitting shoes after five years as...」。供應鏈轉移、法說會、棉花價格為本週焦點話題。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 136 則事件，重點為「Lululemon is quitting shoes after five years as...」。供應鏈轉移、法說會、棉花價格為本週焦點話題。",
     "watchlist": [
       {
         "company": "Coach",
