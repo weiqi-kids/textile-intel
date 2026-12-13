@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:18:51.324277Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nike-2026-12-13-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Has Become a Fallen Angel: Will Its Earnings Boost the Stock? - Benzinga",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUsydmRzbWR2elBmcWg4aU1UZTBkNE9QRmotTnhTU0czdzAza2VHNHcycHgzOWhNMmM4eTg1YVRpY0paOW4xYkxxa1ZLTmhPWEpQNlNrUnVUTzdoeUo5b3ROZXpDWXZRdzRpMWhWRENReUtESTFyNEZuSDlxbmhuX0lHdEdWaG1EZ0p3SDJrYkJfNlJOdTZWYVY5cmNXRWxlS1FmalZmRmpLYnRhekFSZUl6alFqTHRLQXY2Qndn?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nike-2026-12-13-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Faces Its First Earnings Test Post-Investor Day - The Business of Fashion",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM09fT3dvSkRfRmliZVhtWkg5OFhIb3VHS1JBMGFVSTluOGg4anczYWRLazNFc3ZhUzg1cG9LVEdTVk5Qblk0eml5dTFPTGlpd2RadW5yXzZCc21vUVVyOEMtRXc1bk5IYmRuaU43cG5nR3NvbVJJRUM3ZnVwSUpTX19EVDdSZ09Kd041czU1OEE4aWt6Yms3Z0lZQWVOVmZCcTZsRTItTQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-13-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tariffs, tensions and trade: India’s T&A industry fights back",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/tariffs-tensions-and-trade-india-s-t-a-industry-fights-back-315859-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-13-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Cambodia's GDP growth to slow to 3.5% in 2026: World Bank",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/cambodia-s-gdp-growth-to-slow-to-3-5-in-2026-world-bank-315842-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-13-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Cambodia’s goods trade rises 20.3% to $69.54 bn in Jan-Nov 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/cambodia-s-goods-trade-rises-20-3-to-69-54-bn-in-jan-nov-2026-315819-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 3
+      },
+      {
+        "id": "tapestry",
+        "count": 2
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "lenzing",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 7
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 429,
+    "dup_title": 115,
+    "too_old": 242,
+    "gate1_blocked": 25,
+    "gate2_blocked": 34,
+    "passed": 13,
+    "pass_rate": "4.1%",
+    "gate2_block_rate": "10.8%",
+    "gate2_samples": [
+      "Toray Industries, Inc. (3402.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+      "FENC Partners with YZU and Kobe University to Foster International Exchange on Marine Blue Carbon Ec",
+      "Is Shenzhou International Group Holdings (SEHK:2313) Still A Bargain After A 67% Fall? - Yahoo Finan",
+      "adidas Completes Divestiture of CCM Hockey - adidas Group"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為耐吉、Coach、東麗相關動態：「Nike Has Become a Fallen Angel: Will Its Earnings Boost t...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Nike Has Become a Fallen Angel: Will Its Earnings Boost the Stock? - Benzinga（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nike Faces Its First Earnings Test Post-Investor Day - The Business of Fashion（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 7 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

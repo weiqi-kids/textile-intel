@@ -1,5 +1,23 @@
 [
   {
+    "id": "unknown-2026-12-14-001",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "India, Canada conclude CEPA talks, target $50.2 bn trade by 2030",
+    "summary": "India and Canada have concluded negotiations for the Comprehensive Economic Partnership Agreement after seven rounds, with signing planned in 2027. \nThe pact aims to expand bilateral trade to CAD 70 b",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-canada-conclude-cepa-talks-target-50-2-bn-trade-by-2030-315866-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-13-001",
     "date": "2026-12-13",
     "companies": [],
@@ -49,6 +67,176 @@
       {
         "name": "fibre2fashion_textile",
         "url": "https://www.fibre2fashion.com/news/textile-news/cambodia-s-goods-trade-rises-20-3-to-69-54-bn-in-jan-nov-2026-315819-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toray-2026-12-13-004",
+    "date": "2026-12-13",
+    "companies": [
+      "toray"
+    ],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Toray develops high-damping PBT resin with 10 fold better vibration control - Indian Chemical News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm9rZEFyMmdIU2xyV3FzTmNXMkZrYzVLWWd0cEZTcUpqNm1pVUNyQmZnc3M1VGlxWkNNLXZrS1kxbzNDejQwdEw1QjBkMXRVZmhseVpocUxBYUhtRjZjOUYzWXpYWWhzcS1vaUxVdW",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm9rZEFyMmdIU2xyV3FzTmNXMkZrYzVLWWd0cEZTcUpqNm1pVUNyQmZnc3M1VGlxWkNNLXZrS1kxbzNDejQwdEw1QjBkMXRVZmhseVpocUxBYUhtRjZjOUYzWXpYWWhzcS1vaUxVdWtZVTAyUGdaNGFTWlpsM3N4X1lSekxib2VFdUZZT09wS29WZmhmbC0wNW9sVnpyT2VGelJTV3R2U0V0QnJEVXl1MmlhOTlQbkhpc3lkY250bmw3QdIByAFBVV95cUxNNVlZQ3V5ZzlEYWZfNmphV3NISE9UYWpGT21MOHhwR1RHT1o1R0ZDbnhya1BYLUQ0QVdIYjlEYklHOUY5YTBqZ29mZXZkaG5OalZkWU44d3VzcHRLQ3FHSTh4NHhqYkN3YnhBU3F6QV9BNUdFNThsYUUyUkxMYjdRUVNjYU1OVjJzLW4ySmxxZlZVZzZka1Y3am1zVXJIeGdWTm1qa1pYSjFjTGpNSXZqelNHcXdLaVJTbWRmdDNLQnhCckNUOTgzSw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-13-005",
+    "date": "2026-12-13",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "A Tudor tapestry left a Norfolk estate in a 1924 auction and vanished from view; 102 years later, a Natio - The Times of India",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AJBVV95cUxPcEM5NjBhb0JUaFlsZzhFNnpfajQtMkN3c2IzU3M4VHlRM0xERWlUVU82VmlaNEltbjc4aFJPc1VJNXAwMVpSUzJPaG80S3MwV2dCZHNOSWxwdzhOWXh2eEpXcnpTT0pRS0wzZVNTdz",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPcEM5NjBhb0JUaFlsZzhFNnpfajQtMkN3c2IzU3M4VHlRM0xERWlUVU82VmlaNEltbjc4aFJPc1VJNXAwMVpSUzJPaG80S3MwV2dCZHNOSWxwdzhOWXh2eEpXcnpTT0pRS0wzZVNTdzFJdEt6WGdMTTkyWDRGZEItcndxaVdqeVd3TGlpcDRWa2VVN2FPbzRpR18wZGt4U2pvN1NRNUVwUlpVamdPMFpGaFFPRUk1ZnVqWFgyR2ZvVmFQMjB0UWEyZURqWmFtcmtzTUFzU0pPcmJhSHpWYVgyNmI3WEhVZnNFTzhDS1FNWHp6MnBydElwSE5NVzJqamFvaFBYVjNEdGdRVTBNbUxXZExld0xFNmZBUFVWbXY2Y2xlZGlNSFVUT0luRHlldVRxd3BMT3pDUGgxQXFHeHlUNW1tVk83MHVzU0U0RzJLcXVhQTM0ODE0dtIB3gJBVV95cUxOTEFpM2dwOGZwemFGTFVKd2phdjRGV2dVaG90NHhBbDB5SmdaMEZxbzNMSzNmNnQ1RXBrN2VUZGdZWk9yUzBNaUhISFlYM19mZEVDSHlMUXFFc3Ftd191ZzdEdmxLVkVCU0d5QXFKUmlWemowOTA1Z0hJVjZFMVFhNTgyWi14NXN1SUU3Mlc1V3ExQUpSbDNiSGx6NllVRE4xX2dLXzBHT3VKdmlhZko4eVk1RXNMR2I1V1FMYVpuYngycERiUFdtNVltRllOeUJ5NEFCX3B6UGtjYlQwWU9BNWJrc3VpUVNrWWZsbGVnRWVDek9NZ2I4Q1pwaEcxOEsxUXlqTUEwZkQ5bHBub2RCaWhkNjJrbjJlSmRSM1BQLVNJaHNNdERWd1ZxZGFINWVsMUN3aWRBR1lQZmYxdW5wU1NPM3BhTERDYVR5a2NVYm9tU09xb013QWtXd3I4Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-13-006",
+    "date": "2026-12-13",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Precision Trading with Tapestry Inc. (TPR) Risk Zones - Stock Traders Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNcnlOVnVSZVUtRFhzZnRWRWZIa1ZsRnMwdjMxNFBpY3l1S0Rkc1JFOFIzV181eGNNSlc2Mk5HRlNXOHNiX1hCOG40V0I5RlFYRmo4b09BNVFBTi1xMXB5UjV4N3dOZTJ3OC1iOHRkaW",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcnlOVnVSZVUtRFhzZnRWRWZIa1ZsRnMwdjMxNFBpY3l1S0Rkc1JFOFIzV181eGNNSlc2Mk5HRlNXOHNiX1hCOG40V0I5RlFYRmo4b09BNVFBTi1xMXB5UjV4N3dOZTJ3OC1iOHRkaW1tbWl0bDlYaW9BN0hsOU1peFgzTENUNTFaTW45MzhSMmE5WjRUOXFLQjFGdFhuZS11ZTNtN0ttS09LTnQ3VFRRTVRVeUptR09uY0lhWWtURW8zMjU4eGJRLUIzZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-13-007",
+    "date": "2026-12-13",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike Has Become a Fallen Angel: Will Its Earnings Boost the Stock? - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUsydmRzbWR2elBmcWg4aU1UZTBkNE9QRmotTnhTU0czdzAza2VHNHcycHgzOWhNMmM4eTg1YVRpY0paOW4xYkxxa1ZLTmhPWEpQNlNrUnVUTzdoeUo5b3ROZXpDWXZRdzRpMWhWRE",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUsydmRzbWR2elBmcWg4aU1UZTBkNE9QRmotTnhTU0czdzAza2VHNHcycHgzOWhNMmM4eTg1YVRpY0paOW4xYkxxa1ZLTmhPWEpQNlNrUnVUTzdoeUo5b3ROZXpDWXZRdzRpMWhWRENReUtESTFyNEZuSDlxbmhuX0lHdEdWaG1EZ0p3SDJrYkJfNlJOdTZWYVY5cmNXRWxlS1FmalZmRmpLYnRhekFSZUl6alFqTHRLQXY2Qndn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-13-008",
+    "date": "2026-12-13",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike Faces Its First Earnings Test Post-Investor Day - The Business of Fashion",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPM09fT3dvSkRfRmliZVhtWkg5OFhIb3VHS1JBMGFVSTluOGg4anczYWRLazNFc3ZhUzg1cG9LVEdTVk5Qblk0eml5dTFPTGlpd2RadW5yXzZCc21vUVVyOEMtRXc1bk5IYmRuaU43cG",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM09fT3dvSkRfRmliZVhtWkg5OFhIb3VHS1JBMGFVSTluOGg4anczYWRLazNFc3ZhUzg1cG9LVEdTVk5Qblk0eml5dTFPTGlpd2RadW5yXzZCc21vUVVyOEMtRXc1bk5IYmRuaU43cG5nR3NvbVJJRUM3ZnVwSUpTX19EVDdSZ09Kd041czU1OEE4aWt6Yms3Z0lZQWVOVmZCcTZsRTItTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-009",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Indiana Knitwear Acquires Guatemala Fabric Maker TEXPASA",
+    "summary": "Carmel, Ind.-based Indiana Knitwear, an affiliate of Schwarz Partners, has acquired TEXPASA, a Guatemala-based provider of circular knit fabrics. The deal advances Indiana Knitwear’s strategy to build",
+    "sources": [
+      {
+        "name": "textile_world",
+        "url": "https://www.textileworld.com/textile-world/textile-news/2026/12/indiana-knitwear-acquires-guatemala-fabric-maker-texpasa/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-010",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Reshoring Textiles Acquires Sans Technical Fibers",
+    "summary": "Reshoring Textiles has acquired Stoneville, N.C.-based Sans Technical Fibers, a U.S. producer of high-tenacity LDI nylon 6.6 and polyester yarns. Sans will operate alongside Spinnere as a sister compa",
+    "sources": [
+      {
+        "name": "textile_world",
+        "url": "https://www.textileworld.com/textile-world/textile-news/2026/12/reshoring-textiles-acquires-sans-technical-fibers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lenzing-2026-12-13-011",
+    "date": "2026-12-13",
+    "companies": [
+      "lenzing"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Lenzing Boosts Nonwovens Fiber Capabilities In Alabama",
+    "summary": "Austria-based Lenzing Group is investing 27 million euros ($31 million) to expand specialty fiber capabilities at its production site in Mobile, Ala. The investment is in line with the company’s “Grow",
+    "sources": [
+      {
+        "name": "textile_world",
+        "url": "https://www.textileworld.com/textile-world/textile-news/2026/12/lenzing-boosts-nonwovens-fiber-capabilities-in-alabama/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-13-012",
+    "date": "2026-12-13",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "People 2026 Quarterly Volume 4",
+    "summary": "unspun Names Chuck Shehadi CEO Emeryville, Calif.-based unspun, developer of OneWeave™ 3D weaving technology, has named Chuck Shehadi CEO. Shehadi brings more than two decades of manufacturing and sup",
+    "sources": [
+      {
+        "name": "textile_world",
+        "url": "https://www.textileworld.com/textile-world/people/2026/12/people-2026-quarterly-volume-4/",
         "type": "rss"
       }
     ]
@@ -1068,6 +1256,26 @@
     ]
   },
   {
+    "id": "nike-2026-12-10-021",
+    "date": "2026-12-10",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Will Nike (NKE) Beat Estimates Again in Its Next Earnings Report? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxORkxTYVJ5WUdNUXdlem9VajF6LTVrY2VXMmRaVWtNd2RHMnlnUWNCZndYTkE1NnJhRUZkeTFWbzVPN1lPazNodUhIWG5DbjZzUHN5SzJTYjJfYVkzRkhQa3V6UHBnWkZObHRxZzgwX2",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkxTYVJ5WUdNUXdlem9VajF6LTVrY2VXMmRaVWtNd2RHMnlnUWNCZndYTkE1NnJhRUZkeTFWbzVPN1lPazNodUhIWG5DbjZzUHN5SzJTYjJfYVkzRkhQa3V6UHBnWkZObHRxZzgwX2tTU3BxVnhxajdWRlNVcmxWRHp5WkMyOTJGclNQaFJRbGFSUzFHYjlsSDVn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nike-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [
@@ -1364,6 +1572,42 @@
       {
         "name": "lululemon",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXJua2dXQTFYMGdiZ2IzVjhPQUl6QlQyaFlhYjRHZ1FvcVVJUUc3a1hIZDRFWXNDS0NtTUpwZ2dYQktZY21sdHB6ZWhGOEQydXhYWlo5X3BLeHdDS0FGX1lQZklPRFRyaVUtVlZ4QlpHak15b2NTZHkwcmtBYm9MdmpCck82ZGJDSGY1LVhYLVEtdUhyWjYyOWpqZDc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-09-017",
+    "date": "2026-12-09",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Kraft Heinz vs. lululemon athletica: Which Stock Is a Better Buy for 2027? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjNPc3pCNklXR1ZKM2FKUEF1MjhzLUVBekVkaHk1ME5CNUxxM1h6NkY0VTl6TDVzdFNGMnEtTFBPUy16QS1EMlZ3bGdKbjI4NjJvSFB3akZyazNzRmZqb005UUdOWWI4V3ctTHQyck",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcjNPc3pCNklXR1ZKM2FKUEF1MjhzLUVBekVkaHk1ME5CNUxxM1h6NkY0VTl6TDVzdFNGMnEtTFBPUy16QS1EMlZ3bGdKbjI4NjJvSFB3akZyazNzRmZqb005UUdOWWI4V3ctTHQyckhmMVBQRlJjVUhzYU1HV0JpZkZuRF9hYkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-09-018",
+    "date": "2026-12-09",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon athletica inc. Stock 12‑Month Price Target Cut to $93.98, Implies 2% Downside - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTdoMVozR1VJWVJLTDg0aXNiZEgtYkllaWRjM29kTnlXNnlJMEltYjVtM0g1YWdFbzhNYjlsb0xoWnF1RGhyalNBd2xOTlowdWVRNUN0RzdNVUVZS3RPem9XdWktSDBFRDEtS05GTD",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTdoMVozR1VJWVJLTDg0aXNiZEgtYkllaWRjM29kTnlXNnlJMEltYjVtM0g1YWdFbzhNYjlsb0xoWnF1RGhyalNBd2xOTlowdWVRNUN0RzdNVUVZS3RPem9XdWktSDBFRDEtS05GTDI3RmQzNW9jNWFPS19tcmVSX01jLU8tVmQ3cU1jeXQxQWFRcjljaEhNcnFucERKa1ZqX0Ixejd0bjlNQTFlRzFleHZVS09hVU8wNm9fUVVxWkIwWWhqa3Iwd19vTW8tQTUzQ2daWEthWDc1U0ZvcEE?oc=5",
         "type": "rss"
       }
     ]
