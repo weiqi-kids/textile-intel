@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:13:04.893149Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-15-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Germany's Puma flags $32.37 mn impairment, warns of 2027 impact",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/germany-s-puma-flags-32-37-mn-impairment-warns-of-2027-impact-315883-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "lululemon-2026-12-15-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit - PR Newswire",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRkdfNmlBbWFYNWVJX09Db1RwQ2FNRXdtY0FmRXBYLVR0SFdMbDA4WjZIeG1JSzdxc2NoX0hLV3hVV0NGVm1fN3JqUWYzaWwxVWw0TnlMTkpZMWFNRjYzTmdoZ3hHeHlmbjBSeGZ5MklZUFJKbUh0ZndFZlgxMVpWRzU5SGxaQlF1N05PNi1KeWhXV2xtZ3BuUlNPSmtPU0Fac0lpRzVZelpLMlRTeEhrQnRNTDVuZTZDcml1OW5wd2E2YTBvRHdRVGVrZWllRUdLM0N2Z2djcTVtM29yajJiWVQyRnIyaHl1SFUwSGdyYw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India-US conclude interim trade deal with gains for textile sector",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-us-conclude-interim-trade-deal-with-gains-for-textile-sector-315902-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India's total exports rise 15.26% to $645.07 bn in Apr-Nov",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-total-exports-rise-15-26-to-645-07-bn-in-apr-nov-315899-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-15-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "UK launches 5-year TRANSFORM finance project in Bangladesh",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/uk-launches-5-year-transform-finance-project-in-bangladesh-315897-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "fast_fashion": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 10,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 7,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "lululemon",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 7
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      },
+      {
+        "id": "fast_fashion",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 427,
+    "dup_title": 105,
+    "too_old": 237,
+    "gate1_blocked": 26,
+    "gate2_blocked": 36,
+    "passed": 23,
+    "pass_rate": "7.1%",
+    "gate2_block_rate": "11.2%",
+    "gate2_samples": [
+      "Toray Industries, Inc. (3402.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Japan's Toray develops high-damping PBT resin for automotive use - Fibre2Fashion",
+      "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+      "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+      "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 10 則事件，焦點為Lululemon相關動態：「Germany's Puma flags $32.37 mn impairment, warns of 2027 ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Germany's Puma flags $32.37 mn impairment, warns of 2027 impact（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica in...",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 7 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

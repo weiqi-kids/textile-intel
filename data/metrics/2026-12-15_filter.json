@@ -1,0 +1,16 @@
+{
+  "total_raw": 427,
+  "dup_title": 105,
+  "no_date": 0,
+  "too_old": 237,
+  "gate1_fail": 26,
+  "gate2_fail": 36,
+  "passed": 23,
+  "gate2_samples": [
+    "Toray Industries, Inc. (3402.T) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Japan's Toray develops high-damping PBT resin for automotive use - Fibre2Fashion",
+    "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+    "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+    "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+  ]
+}
