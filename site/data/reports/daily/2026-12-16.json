@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:19:29.908370Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-16-012",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Japan's Mizuno targets $2.04 bn sales by FY28",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/japan-s-mizuno-targets-2-04-bn-sales-by-fy28-315914-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "lululemon-2026-12-16-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Lululemon (NASDAQ: LULU) Faces Brand Crisis As Americas Sales Crater 19% And Earnings Power Collapses - Foreign Policy Journal",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYXM2VGxmTnFUdmJOTXY1dEticjRMcmZXWTVPVTVEcTNMNExsWkozUFRGdzNxTlVscW1RdWtpa1BNQjU4ZEZxNlBQUUt3cnRRRWpHc3lNR053Zi1QTXpDZGNGUEQ0Tm9fU3pyNWVkN3JWYklQbExmLU1oLVNIcWJMWDI1QjNkSF9TQ1J4R2tsUmtUX0lqTWJKcXByaHpSZEZkREY2RVN2dURMWXNOdWtHcEVXSWNXVU1LT3U1dTlsU1NRQ0VHVEl1eE1Uei1yM3Myc0hfYjkzYnNhYXZsampR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tapestry-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Did the Bayeux Tapestry show that Harold II was killed by an arrow in the eye? - Britannica",
+      "companies": [
+        "tapestry"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDUySXlPZlgwUW5ycGFSWG83QmZ4RjVsNVVIUVJWVDIyOHF6TkNyaGlMSF9neGo3TExYVUxIQXlDME4zbHlia3BsbWZ6RUc0cUV6eXNFZ2xEMTZQVlpqc1ZYaTR1SHJHZk9jNkltUmluX1RJVWVVcmM0TUE2WTNreGpzY2VWUE02UFA1WlE4ck1wd3ptNG5NLXRPaVkyZ01GNFJ0Sms2cFlNemNVM2Zv?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India's CII proposes 4% fiscal deficit in Budget 2027-28",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-cii-proposes-4-fiscal-deficit-in-budget-2027-28-315935-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Caprolactam up 3.1%, Yarn down 0.3%: Who absorbs the cost squeeze?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "cotton_price"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/caprolactam-up-3-1-yarn-down-0-3-who-absorbs-the-cost-squeeze--315930-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "supply_chain_shift": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.14,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 9,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lululemon",
+        "count": 1
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      },
+      {
+        "id": "adidas",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 7
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "cotton_price",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 407,
+    "dup_title": 89,
+    "too_old": 223,
+    "gate1_blocked": 27,
+    "gate2_blocked": 33,
+    "passed": 35,
+    "pass_rate": "11.0%",
+    "gate2_block_rate": "10.4%",
+    "gate2_samples": [
+      "Toray Industries, Inc. (3402.T) stock price, news, quote and history - Yahoo Finance Australia",
+      "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+      "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView",
+      "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為Lululemon、Coach、愛迪達相關動態：「Japan's Mizuno targets $2.04 bn sales by FY28」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Japan's Mizuno targets $2.04 bn sales by FY28（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Lululemon (NASDAQ: LULU) Faces Brand Crisis As Americas Sales Crater 19% And ...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 7 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

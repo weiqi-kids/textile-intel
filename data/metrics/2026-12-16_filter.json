@@ -1,0 +1,16 @@
+{
+  "total_raw": 407,
+  "dup_title": 89,
+  "no_date": 0,
+  "too_old": 223,
+  "gate1_fail": 27,
+  "gate2_fail": 33,
+  "passed": 35,
+  "gate2_samples": [
+    "Toray Industries, Inc. (3402.T) stock price, news, quote and history - Yahoo Finance Australia",
+    "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+    "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+    "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView",
+    "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+  ]
+}
