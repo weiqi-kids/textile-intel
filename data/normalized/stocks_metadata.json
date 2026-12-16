@@ -7,8 +7,8 @@
   },
   "lenzing": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6817,
+    "latest": "2026-12-16",
+    "count": 6818,
     "history_complete": true
   },
   "far_eastern": {
@@ -49,38 +49,38 @@
   },
   "nike": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "adidas": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6889,
+    "latest": "2026-12-16",
+    "count": 6890,
     "history_complete": true
   },
   "inditex": {
     "earliest": "2001-05-24",
-    "latest": "2026-12-15",
-    "count": 6558,
+    "latest": "2026-12-16",
+    "count": 6559,
     "history_complete": true
   },
   "hm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6840,
+    "latest": "2026-12-16",
+    "count": 6841,
     "history_complete": true
   },
   "lululemon": {
     "earliest": "2007-07-27",
-    "latest": "2026-12-15",
-    "count": 4878,
+    "latest": "2026-12-16",
+    "count": 4879,
     "history_complete": true
   },
   "vf_corp": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "fast_retailing": {
@@ -91,20 +91,20 @@
   },
   "pvh": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "tapestry": {
     "earliest": "2000-10-06",
-    "latest": "2026-12-15",
-    "count": 6586,
+    "latest": "2026-12-16",
+    "count": 6587,
     "history_complete": true
   },
   "etf_xrt": {
     "earliest": "2006-06-22",
-    "latest": "2026-12-15",
-    "count": 5153,
+    "latest": "2026-12-16",
+    "count": 5154,
     "history_complete": true
   }
 }

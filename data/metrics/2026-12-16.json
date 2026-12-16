@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "total_events": 12,
+  "total_events": 21,
   "by_company": {
     "lululemon": {
       "count": 1,
@@ -13,6 +13,10 @@
     "adidas": {
       "count": 1,
       "sentiment_avg": 0.0
+    },
+    "lenzing": {
+      "count": 1,
+      "sentiment_avg": 0.0
     }
   },
   "by_topic": {
@@ -21,12 +25,12 @@
       "sentiment_avg": 0.5
     },
     "supply_chain_shift": {
-      "count": 7,
-      "sentiment_avg": 0.14
+      "count": 15,
+      "sentiment_avg": 0.1
     },
     "cotton_price": {
-      "count": 2,
-      "sentiment_avg": 0.25
+      "count": 3,
+      "sentiment_avg": 0.0
     }
   },
   "baselines_used": {

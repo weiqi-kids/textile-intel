@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:19:30.042504Z",
+  "generated_at": "2026-12-16T18:31:43.162701Z",
   "highlights": [
     {
       "rank": 1,
@@ -24,15 +24,15 @@
       "sentiment_this_week": -0.03
     },
     "cotton_price": {
-      "this_week": 4,
+      "this_week": 5,
       "last_week": 3,
-      "week_over_week_change": "+33%",
-      "sentiment_this_week": 0.29
+      "week_over_week_change": "+67%",
+      "sentiment_this_week": 0.13
     },
     "supply_chain_shift": {
-      "this_week": 34,
+      "this_week": 42,
       "last_week": 48,
-      "week_over_week_change": "-29%",
+      "week_over_week_change": "-12%",
       "sentiment_this_week": 0.06
     },
     "fast_fashion": {
@@ -56,7 +56,7 @@
     "hm": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 4
+      "rank": 5
     },
     "nike": {
       "event_count": 9,
@@ -66,12 +66,12 @@
     "toray": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 5
+      "rank": 6
     },
     "lenzing": {
-      "event_count": 1,
-      "sentiment_avg": 0.5,
-      "rank": 6
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 4
     },
     "adidas": {
       "event_count": 1,
@@ -82,9 +82,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 126,
+        "this": 136,
         "last": 157,
-        "change_pct": -19.7
+        "change_pct": -13.4
       }
     }
   },
@@ -116,17 +116,17 @@
     },
     {
       "date": "2026-12-15",
-      "event_count": 28,
+      "event_count": 29,
       "sentiment_avg": -0.01
     },
     {
       "date": "2026-12-16",
-      "event_count": 12,
-      "sentiment_avg": 0.17
+      "event_count": 21,
+      "sentiment_avg": 0.12
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 126 則事件，重點為「Canada’s Lululemon revises FY26 outlook, plans ...」。Lululemon情緒偏負面，建議留意相關風險。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 136 則事件，重點為「Canada’s Lululemon revises FY26 outlook, plans ...」。Lululemon情緒偏負面，建議留意相關風險。",
     "watchlist": [
       {
         "company": "Lululemon",
