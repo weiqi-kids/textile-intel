@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:45:01.737127Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-17-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "US' McRae Industries lifts Q1 profit on boot sales growth",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/us-mcrae-industries-lifts-q1-profit-on-boot-sales-growth-315991-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "nike-2026-12-17-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Investors Aren’t Expecting a Merry Earnings Report - Barron's",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVTVlOUZZU09xZ0NySEtyWWhwM2JkajlmZjlMRXg1TzdVckhkeVVKUnR6STdWX0RNQ181ZVpTRFlHZndURmc5dVRQa1hhVlBvako5S1cwbEc5dmU3U3BvaW0yX3FiVU9NVDZCRF9Da2s2cVUwMmc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nike-2026-12-17-013",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Can Thursday’s Earnings Turn Nike Stock Around? - 24/7 Wall St.",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYlB0N1h5TEgwWWFCb2Z0VWwxOVVjcTdEbWhabjBqM1ltTlRWOHM2SUlMWmZLbmRQWWU5d2J6M09PQVptRFk5ZnN2NUtzNXVHUHpnSVVFQm03OEZ1aHJJUkZNbDk4ZFlQY0VTaEZaT3RRd1I2WWNZQ2k4NGs4RkVpemI5QWx0cU45VVByOVdKR3laWVU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nike-2026-12-17-014",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call - Benzinga",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUZrNUdtaHJqZWZVcGY2VkpvZ25ZaDh5VFBVSkJyZldTY3RIUFJHUnAtNktRR0t1d0pra3NheUxxaDV1ZXRnejdCLVdtdXNnR1J6R1JtRzltLXN3ZGxQdVdRVWtWcjgtT1ljOFFsckpaN2FkSUs4NHpxWUpkSUZPcE1uZTFmYURBTW9WdzNqakgxVURZUWg0S3RlTHlxM3dDdENaWG8tZ2FseHdfMklZdEFaYkQ3WFFCalg5Z3dzQU1rMTFSZm9NcFBCYllhbFpZZ0p0ZEF0OW1rbzhuNmJ5SGNQbU15R05KVU9Namc5TXRmZGlQaEQ2R2wwZm5yZkJjcXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nike-2026-12-17-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Earnings Imminent as Greater China Revenue Deterioration in Focus - NewsBreak: Local News & Alerts",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa00wSk1lWWlkZmdadTVRVG1leGZqTXRUbXJWNUxjXzFfM1I1aVRYcXRRMG1DOERPT0FtM2pqSHFuTWVQRnFUUjA5T2FjWHhTNGtzY1l2V010VVpROUZNc1Z0OE4xdlBycDh2MzI4TVBUc3dDUXlHVlVETG12N21iRThyODlkZ1k3WmlmQkJBSUplNGthU3JZdzZiZmR0SHZLeXJYSHU4djdQX2RjTnE4b1RDZkdyVEZZWGY5SXVtdVpfd0JQS3B1OGx0aw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.29,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 12,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 6
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 7
+      },
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 428,
+    "dup_title": 98,
+    "too_old": 234,
+    "gate1_blocked": 30,
+    "gate2_blocked": 36,
+    "passed": 30,
+    "pass_rate": "9.1%",
+    "gate2_block_rate": "10.9%",
+    "gate2_samples": [
+      "Toray Industries, Inc. (3402.T) stock price, news, quote and history - Yahoo Finance Australia",
+      "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+      "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView",
+      "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為耐吉、東麗、Coach相關動態：「US' McRae Industries lifts Q1 profit on boot sales growth」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "US' McRae Industries lifts Q1 profit on boot sales growth（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nike Investors Aren’t Expecting a Merry Earnings Report - Barron's（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 7 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
