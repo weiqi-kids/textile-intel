@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:30:38.946347Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-18-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Japan's Mizuno keeps FY26 outlook after record H1 profit",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.25
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/japan-s-mizuno-keeps-fy26-outlook-after-record-h1-profit-316023-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "nike-2026-12-18-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further - Yahoo Finance",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkR3VlYwTk1wbkpJR19qWFlNUHE0NkUzVkxYU0NacVlrdWJJV2hIUlNGamNCWmEzZFNKMGd5T3dIcGVXSVJOWlZjeEhLa21LMjZObFB0V3NsZmczQTBJQUJXUkFnT1Ywd1N2YWxIWjZkc3A0Yl9jZXpSOUNKVW9XNXJZcmJCNE53aThXR3F2Tm4zZFo2ZGZ0ZURNcWRxeENEQmRrdThvTko2MFBIWHY3bm81TlR5SGVxZWtXNUQ4eVRaVXN1TWJ6cGJJX0VjOV8zbVFoRUN3NGtxUjNwVWo4VGYzaw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nike-2026-12-18-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Earnings: The SportsVerse Verdict - SportsVerse | Daniel-Yaw Miller",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xQkZrdlV0X0pVak4wbHRIMzBYejBWSU9wQUU3eEtrM1ZLaU45RU1nRGNNcy10d3NUT1NwRDlmcnBEeGhJQ0RBWVNXU0VFX002aDNrenlldjVGZWowaDJaRldVZE93YVNfUm9Ga0laNF9wdENPTmdGc0wzMjI?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nike-2026-12-18-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike: Pulling Out All Stops, But Still A Sell At 27x Earnings (NYSE:NKE) - Seeking Alpha",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNTVVVpMVlKTUZvcDdKRlo1LTNFUEVXRW5PakQzQ2VZeU95TnZaVTA1ZGFTbTZBb3JaRy1kVjNpZnpQSHZ6c2FWbHU0LU9vaGE5a3NnZHBEamJvNGJhN3FwSUNMOVRLZ3dlM04wOXU0SXNBcVF3TGpCRVpRdnFlWnM3aHQ1S1VXTUNYaVVmOUVXZnhwNGtlSndDNFhnejljWWc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nike-2026-12-18-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike CEO Elliott Hill Sees ‘Achievable Plan’ But Faces Pressure After Earnings Miss — Stephanie Link Asks - Benzinga",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeVZ5YVZ1cW00R1pheFpFU196MzZkb2NDZDFCcXUxRm9rZHhRZkZLWlhGUnZsSjJ1bmtMVzBqN01PdjF1bEZ5akp6QnBFSmMzR0VLU3hyemY5cXd4WVk5dnRYR1ViUVBENllUOUg1dGRtR2dsN3VvZWVoRjJWRnBWb1o1ckZITG9KdXFzanZReXF3bklNd1VubGN2UU5QQ1pmOGhEMjB6dnBmT1FqNlAzMmk3RjlTTWRHWEJaV2ZYSzVaLXZYTnhBTnlvWGo2dzRJSnRsb0JweG5hcDFOVTJVQ0tMOTZJMTU2UG9NOG1zT0prVGZPMTRsOFMtYl9oT2loX3ROTEVvek84blBZMEUxV01R?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.19,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 10,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 9
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 10
+      },
+      {
+        "id": "supply_chain_shift",
+        "count": 4
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 428,
+    "dup_title": 91,
+    "too_old": 231,
+    "gate1_blocked": 32,
+    "gate2_blocked": 42,
+    "passed": 32,
+    "pass_rate": "9.5%",
+    "gate2_block_rate": "12.5%",
+    "gate2_samples": [
+      "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+      "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+      "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為耐吉、Coach相關動態：「Japan's Mizuno keeps FY26 outlook after record H1 profit」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Japan's Mizuno keeps FY26 outlook after record H1 profit（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sink...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 4 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

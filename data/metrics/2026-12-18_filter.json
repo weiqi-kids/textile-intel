@@ -1,0 +1,16 @@
+{
+  "total_raw": 428,
+  "dup_title": 91,
+  "no_date": 0,
+  "too_old": 231,
+  "gate1_fail": 32,
+  "gate2_fail": 42,
+  "passed": 32,
+  "gate2_samples": [
+    "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+    "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+    "Toray (TSE:3402) Stock Still Looks Cheap As Its 122% Run Continues - Yahoo Finance",
+    "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+  ]
+}

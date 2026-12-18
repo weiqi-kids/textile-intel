@@ -1,50 +1,50 @@
 {
   "toray": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6724,
+    "latest": "2026-12-18",
+    "count": 6725,
     "history_complete": true
   },
   "lenzing": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6819,
+    "latest": "2026-12-18",
+    "count": 6820,
     "history_complete": true
   },
   "far_eastern": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "formosa_taffeta": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "lealea": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "shenzhou": {
     "earliest": "2005-11-24",
-    "latest": "2026-12-17",
-    "count": 5194,
+    "latest": "2026-12-18",
+    "count": 5195,
     "history_complete": true
   },
   "eclat": {
     "earliest": "2001-04-18",
-    "latest": "2026-12-17",
-    "count": 6368,
+    "latest": "2026-12-18",
+    "count": 6369,
     "history_complete": true
   },
   "makalot": {
     "earliest": "2003-01-22",
-    "latest": "2026-12-17",
-    "count": 5908,
+    "latest": "2026-12-18",
+    "count": 5909,
     "history_complete": true
   },
   "nike": {
@@ -55,20 +55,20 @@
   },
   "adidas": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6891,
+    "latest": "2026-12-18",
+    "count": 6892,
     "history_complete": true
   },
   "inditex": {
     "earliest": "2001-05-24",
-    "latest": "2026-12-17",
-    "count": 6560,
+    "latest": "2026-12-18",
+    "count": 6561,
     "history_complete": true
   },
   "hm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6842,
+    "latest": "2026-12-18",
+    "count": 6843,
     "history_complete": true
   },
   "lululemon": {
@@ -85,8 +85,8 @@
   },
   "fast_retailing": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6724,
+    "latest": "2026-12-18",
+    "count": 6725,
     "history_complete": true
   },
   "pvh": {
