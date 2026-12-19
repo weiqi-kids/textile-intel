@@ -1,5 +1,79 @@
 [
   {
+    "id": "unknown-2026-12-19-001",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "order_visibility"
+    ],
+    "impact": "positive",
+    "title": "Germany's manufacturing order stocks rise 0.4% in October: Destatis",
+    "summary": "Germany’s real stock of orders in manufacturing rose 0.4 per cent month on month in October 2026 after seasonal and calendar adjustment, while increasing 10.8 per cent year on year, according to provi",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/germany-s-manufacturing-order-stocks-rise-0-4-in-october-destatis-316012-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-002",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "Bangladesh's RMG exports rise 4.61% in Jul-Nov, led by basic garments",
+    "summary": "Bangladesh’s readymade garment (RMG) exports rose 4.61 per cent year on year to $16.87 billion in July-November of FY2026-27, up from $16.13 billion a year earlier.  \nBasic garments led the growth, in",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/bangladesh-s-rmg-exports-rise-4-61-in-jul-nov-led-by-basic-garments-316028-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-19-003",
+    "date": "2026-12-19",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike's $1.64 Annual Dividend Exceeds Its Full-Year Earnings Forecast. Can Investors Count on the 4.9% Yield in 2027? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMi1kcWlwanlILTA3UEtRTW1tMlE4b2huSWM2SXhvVm04Q2EwcEFRa2hTUEhzcndBVFJRd3ZNVk9tQmZrcFFkeFo3VjFtSkJKbzRVU2RPOXFMVTV1dmFNVVl4aWpMYVh5WG5XQkdGdV",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMi1kcWlwanlILTA3UEtRTW1tMlE4b2huSWM2SXhvVm04Q2EwcEFRa2hTUEhzcndBVFJRd3ZNVk9tQmZrcFFkeFo3VjFtSkJKbzRVU2RPOXFMVTV1dmFNVVl4aWpMYVh5WG5XQkdGdVVJV0hVTTBHZDRaYnBMNFFyOFR1NXIySkY3ckJhYUFVM1hjMjdJdjc5WTY0dUFhMkNTcDl4b2RRcllaNjJEM2VZZlZ0QXBNQU53VV9IdW1QTWhwcmZ6X09Gc2tMcmprX1lxaVJ6TTFMZzhaWURhSFRXcWxwdklrOFlVWjhtbE9UTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-19-004",
+    "date": "2026-12-19",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Nike's CEO is flailing as consumers yawn at its products - Fortune",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9icnIxejB5dm5wa2ZJVWJSQVE2YVBDbmpRTWU4c0dBZzVESHd0emMzYlo2cVo0bVhVT2tYdy1DTHRnU1ZOS1NKa3RxbEMtNXZFR2hCTGhJXzl2ZXdBZWdfUmJuUFFIVlJPS2hVeTVPel",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9icnIxejB5dm5wa2ZJVWJSQVE2YVBDbmpRTWU4c0dBZzVESHd0emMzYlo2cVo0bVhVT2tYdy1DTHRnU1ZOS1NKa3RxbEMtNXZFR2hCTGhJXzl2ZXdBZWdfUmJuUFFIVlJPS2hVeTVPelFEelo1?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tapestry-2026-12-18-001",
     "date": "2026-12-18",
     "companies": [
@@ -284,6 +358,282 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbG5iVkg4ZlY1U2FzMFJlcjE2MDI3SGpZb2ZTQVNPSHh1c0lzallkc0hRcy1FWkhoZ3BySFRzQVZJV1I2aFRfRVllaW1VUm1tQjQ4c3F2NHdXSjIycExVdEdUMzQyN3ExZHhNT0NoYXNxdzBwb2FWdi1VeFRSUmhCZXhxYTZDQVBEQ1c4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adidas-2026-12-18-016",
+    "date": "2026-12-18",
+    "companies": [
+      "adidas"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "adidas AG (ADS0.F) analyst ratings, estimates and forecasts - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aWnBIMXNFcFloTEN1aXRVTFZubl80QzdsZXFZNnVNamNwSVd2eWNiaU5XUEdqcloxLWtmSFlmRURTT0F5RUwtRVVrbk5GenhVMVE2Y3R2WHQtRDdlVEV4MQ?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aWnBIMXNFcFloTEN1aXRVTFZubl80QzdsZXFZNnVNamNwSVd2eWNiaU5XUEdqcloxLWtmSFlmRURTT0F5RUwtRVVrbk5GenhVMVE2Y3R2WHQtRDdlVEV4MQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adidas-2026-12-18-017",
+    "date": "2026-12-18",
+    "companies": [
+      "adidas"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "adidas AG N (ADS0.F) Q1 FY2026 earnings call transcript - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnZ6aWRsUzlCSkF5ZF93U0pGSkZwX1lCakY0Z0dMaGZ4dU83U0djWGVWQ2ZOcFlRRS1Ia05BRldpVjBfNGEtWm5DWndEalpldnNocUxPR1RyWTlZWVhRa0tDZEdBN3lEV1J4LWxITW",
+    "sources": [
+      {
+        "name": "adidas",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnZ6aWRsUzlCSkF5ZF93U0pGSkZwX1lCakY0Z0dMaGZ4dU83U0djWGVWQ2ZOcFlRRS1Ia05BRldpVjBfNGEtWm5DWndEalpldnNocUxPR1RyWTlZWVhRa0tDZEdBN3lEV1J4LWxITWtRUnlEUWszcnQzWEJlUTRmR0stZHlweUw2NkpDQzhOZXNTZkU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-18-018",
+    "date": "2026-12-18",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Can Lululemon Athletica Stock Jump 50%? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVNvZ0NYQUVJMnB2dVRnN1pUTEJHcWh0dHFoVlFwMmpVOHdMa28yeTRJZG54UElZM09jcWRia054STV6RnIxM3d1VlFPVlNLc3lVNGRhdjF6V3kySFdBcjViOXNoY0pWRVlDZ2dhdD",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVNvZ0NYQUVJMnB2dVRnN1pUTEJHcWh0dHFoVlFwMmpVOHdMa28yeTRJZG54UElZM09jcWRia054STV6RnIxM3d1VlFPVlNLc3lVNGRhdjF6V3kySFdBcjViOXNoY0pWRVlDZ2dhdDU4WW9mY0M3SkNGWWViLW1kSG5Ib09PaUF5TE1EaHVBTE9QUkx3aXVRdmx3U1hNMDg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-019",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "3 Things Investors Should Know About Nike's Earnings - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWZxYS1zaGJZUVctY2FwUzJnY0YzakM5LTZaazZyZXlnQUZsU2xfcGZRejJWbHlISzhwbGw2RkRSdmxVc1JtZGx3ckZIN0lKendrOW5WYkViQ2tWUm9WTGRwMU9rMUoyQnRzSXU0TX",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWZxYS1zaGJZUVctY2FwUzJnY0YzakM5LTZaazZyZXlnQUZsU2xfcGZRejJWbHlISzhwbGw2RkRSdmxVc1JtZGx3ckZIN0lKendrOW5WYkViQ2tWUm9WTGRwMU9rMUoyQnRzSXU0TXBDT2FlaVVVTW1QSFBhdmdOYjJYaklWbGRYTjRV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-020",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike Stock Tumbles After Earnings. Could It Get Booted From the Dow? - Barron's",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVTVlOUZZU09xZ0NySEtyWWhwM2JkajlmZjlMRXg1TzdVckhkeVVKUnR6STdWX0RNQ181ZVpTRFlHZndURmc5dVRQa1hhVlBvako5S1cwbEc5dmU3U3BvaW0yX3FiVU9NVDZCRF9Da2",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVTVlOUZZU09xZ0NySEtyWWhwM2JkajlmZjlMRXg1TzdVckhkeVVKUnR6STdWX0RNQ181ZVpTRFlHZndURmc5dVRQa1hhVlBvako5S1cwbEc5dmU3U3BvaW0yX3FiVU9NVDZCRF9Da2s2cVUwMmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-021",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike Earnings: China Sales Fell Off a Cliff in Its Fiscal Second Quarter - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPcFZEaDBoMThscVl4Q2gtakVFM3dGUk8zckxLSTMxUDRKV2ZaaVJvYW1ob1BBcWNQckQ3U2xNcnhURm9yZWc5bXdpQ0ZLMDQydm50eDlYZ09vdC1HbHpLa0h4Ylg5bFRfRDBrdDdzLU",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcFZEaDBoMThscVl4Q2gtakVFM3dGUk8zckxLSTMxUDRKV2ZaaVJvYW1ob1BBcWNQckQ3U2xNcnhURm9yZWc5bXdpQ0ZLMDQydm50eDlYZ09vdC1HbHpLa0h4Ylg5bFRfRDBrdDdzLU5uRUtJWmdqS3Myc096R2ZrN0xIMEN5MEh3N1ZUbnBQak5nNGF6U2NEZHpDZFdneTl5ZnJqei15M09GX1hQRDdFaHRYcHppZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-022",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike earnings analysis: questions answered and next catalysts - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNb01aMG9IM2hWcW1qczhVVklHUGFFRTFMUDNLeEpGTFIwOXZBQ0xCc2w5MFNLZi1zWFM4S0FvUU9nT0tTNmJtRGRfaHNpekl4Y2xyVzA5SFVtR3RiT040MXZ4Nk5fajdRTFJkVHhRLU",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb01aMG9IM2hWcW1qczhVVklHUGFFRTFMUDNLeEpGTFIwOXZBQ0xCc2w5MFNLZi1zWFM4S0FvUU9nT0tTNmJtRGRfaHNpekl4Y2xyVzA5SFVtR3RiT040MXZ4Nk5fajdRTFJkVHhRLUdVc0k5UjlrYW5NdnNTVDVhWlZZRmYzVFhLZXNJQk96T3ZTRDd6UEh0VEV6VWRtd2ktRDBuMU9UNVZvSnhVQVl1NzRlZmhHWDg4ODNJdTBKQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-023",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Boise State announces Nike contract extension with new revenue incentives - KTVB",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa2tIanlpY1F2UlBQMWJLR1JMZ1ZNeDFOZHNLR2pBdzQ1dWdQUVEzZ3B6NTU4YVJHSklsQXVrRkRBU00xN2dydmYwSHdiNHNHRjVUcmFrR09kYVVNUUN2VWxZdTlMMmZDd2VGUnphZF",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa2tIanlpY1F2UlBQMWJLR1JMZ1ZNeDFOZHNLR2pBdzQ1dWdQUVEzZ3B6NTU4YVJHSklsQXVrRkRBU00xN2dydmYwSHdiNHNHRjVUcmFrR09kYVVNUUN2VWxZdTlMMmZDd2VGUnphZFhjbjNZYzEzM3BzWUZvV1d6Q3JBZFZDd1J3RGFScTdLOVRfM3VQS1JFZUpETTJCQ01BUkxqbUhGVUMzVUdJOE1SZml2SlREVnIwVVVQTXlOVlYtcTJoalRfQ1haQnFEUG5UeDd0SUxwQlVBUHpJeUlUVVZ3c2ZpbWs1WndUdEZmN283WkxITHU0a1pWUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-024",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Nike to freeze hiring, limit corporate travel to offset revenue loss -- Bloomberg (NKE) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWsxUXpxTnNiQ1RnSE05VzVqVU9VUTdBbWJ4VEs1SWVjZ3RaeHRRZGVhMThJZzBLbk1UWFctWmtETndFQmpGc2NOTGQ1eWpESktNWFFTSXlucUhMQUNqY2NOcnBkTmdJRGRFbk5rb2",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWsxUXpxTnNiQ1RnSE05VzVqVU9VUTdBbWJ4VEs1SWVjZ3RaeHRRZGVhMThJZzBLbk1UWFctWmtETndFQmpGc2NOTGQ1eWpESktNWFFTSXlucUhMQUNqY2NOcnBkTmdJRGRFbk5rb2J5MGVZTk0zbmtDR1liOEVLaFZfR0UxVzlJTFN5REdFemZmODBSc1VORGxLdGJ1MEdXQnBxNVBhd21Xd1hmTVZfa0xpbTg3Qllz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-025",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Stock Market Today, Dec. 18: Nike Falls as Revenue and EPS Continue to Slide - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGJhLUlhZTBmRENqYTE3aVJ1WDVmeG1NUXhfRUFmdFNBbjRxOFRscGJvSHBqcWVvZDZud1hMRUE0dnlaeVRnb2gtV3ZhanZSMFRnVW1NcEpzcTIyN0dEQWtXbDlFRjBFWkRGTzZYQW",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGJhLUlhZTBmRENqYTE3aVJ1WDVmeG1NUXhfRUFmdFNBbjRxOFRscGJvSHBqcWVvZDZud1hMRUE0dnlaeVRnb2gtV3ZhanZSMFRnVW1NcEpzcTIyN0dEQWtXbDlFRjBFWkRGTzZYQWZGYzVxMFRrVEdDVkgxRVJ3RXBlS005Q2xDZWRiSDhvOE5HWm5abS1nV25aRUkxT2pxR1lzcWZJVHFPSUJMSHJJZE50XzJjZWRvVHhkYXdkU0lSU2Y1czMwS05GMTRUeVk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-026",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "3 Things Investors Should Know About Nike's Earnings - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzdIbjBVN3JxRnlvdnBYLV9hMFVZbHlZeE50di1SNjduTnFkZzNDN3Rtb0d2Z2MyYnE2cWJLT1JRR3FaaFF5T1owN0Z1eXlDS1NBZEVFRXRCa2ZLSkZRYlVVVlpETGF6X2dwUEpiNz",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzdIbjBVN3JxRnlvdnBYLV9hMFVZbHlZeE50di1SNjduTnFkZzNDN3Rtb0d2Z2MyYnE2cWJLT1JRR3FaaFF5T1owN0Z1eXlDS1NBZEVFRXRCa2ZLSkZRYlVVVlpETGF6X2dwUEpiNzFNZHg4NWdhSWpndGZRb0E3UDZDdHZyN1ctRDVtUXJSNDlSb2lSX0JOel9BZzdmTU84QlJUdjBzTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-027",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike Just Didn’t Do It in Latest Earnings - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPQzliTW9qNnJlN1lNYzk4Z0Y5Q0t5SWhxZ1hOTHVTNzFRNHk1LXpzZXRWbjVVeXQzOGRFRDVCVXhpa21TZXBCeWg1eDBEd0swSXpyOTIwNFZrbzRmbzJzd0ZJeGZ2N3BjTWpsLVpzUm",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQzliTW9qNnJlN1lNYzk4Z0Y5Q0t5SWhxZ1hOTHVTNzFRNHk1LXpzZXRWbjVVeXQzOGRFRDVCVXhpa21TZXBCeWg1eDBEd0swSXpyOTIwNFZrbzRmbzJzd0ZJeGZ2N3BjTWpsLVpzUm1waUsxNjdnT2NUWVA3ZkVqVWxzV2NfQzh5dHZsbVB0M2t6QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-028",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "NIKE (NKE) Q2 2027 Earnings Call Transcript - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxORC13WXlJdTI0cFJSdEVQWGhrRFQxX1R2Q0VyMW9OU2pyNnhZZ1pobnpQOVFuaWExTUNGWm0wN0IwSkdBSHhCcVlCSVoyZ0cyalpvQ3dBMVBNeGhtTWo4SUxBaS1oOHRZN1NRYlpTd1",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORC13WXlJdTI0cFJSdEVQWGhrRFQxX1R2Q0VyMW9OU2pyNnhZZ1pobnpQOVFuaWExTUNGWm0wN0IwSkdBSHhCcVlCSVoyZ0cyalpvQ3dBMVBNeGhtTWo4SUxBaS1oOHRZN1NRYlpTd1hPR3VfTWlOY09TQWRnb3VIaTRxZEVLNHp5U1NvTlJ2X3pkTU9LeUE3djRDNG1EaUxPQWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-18-029",
+    "date": "2026-12-18",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nike earnings: Q2 revenue falls 11% as turnaround continues - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3RjalZUaVJUUndkUnU5UWxOcm9ZMTRaX3FIZTlKUW1tMGxMMFJNMnN2N053MEF2OENjMDQwSEJXb3VmU0pZMTRsQWZueUpIbmoxRmM1RzEyeWlSRWw0QnRFQmVPeHBnZXpKWXVyN2",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3RjalZUaVJUUndkUnU5UWxOcm9ZMTRaX3FIZTlKUW1tMGxMMFJNMnN2N053MEF2OENjMDQwSEJXb3VmU0pZMTRsQWZueUpIbmoxRmM1RzEyeWlSRWw0QnRFQmVPeHBnZXpKWXVyN2VWeG9lQjBMNE5pV2tRaGt0bTlaRi1DdDc4bEhhTW5sVmRXZ0IwVV9wVWF5SGNsWkpYZDhaX3M0bw?oc=5",
         "type": "rss"
       }
     ]
@@ -928,6 +1278,24 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3RjWjNrVkNCbzBMNnp2RnRRcUNRa013X09LUXdDUlJwR2hpbU0wSjJmOC1YeENIOWNnZk9PcVhLWTN0SHJpVnNmMmZpaWFZWG1LbnljUkc3VFNOeTQ0aVktV1ViTnBFbXdxZTVDQ1pBckpZbVF2cS1xYWZHM2ROWTc0UnJZSnAybGNZRWhUaVV6S1g3bWdGUHZuVExyd2F0QmIzYTJSbTQxckJFZG5tSm1LQl9aMDY3eGhsSFRsUlhHZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pvh-2026-12-17-035",
+    "date": "2026-12-17",
+    "companies": [
+      "pvh"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Ralph Lauren vs. PVH Corp.: Which Stock is the Better Investment Bet? - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFA0Rlp6SnFEc0x3X0hfcG51RkkwMHFoSjNTVU1HVVlsNkJxZ282eWxzRnJVQ0NiZkNjZFlqd2VKTi1jc0lqUzFONGxkNVpKVVpBYkNYaUFGd0gxQjlNeXQxR2FiX1duamJLbmt2Vy",
+    "sources": [
+      {
+        "name": "pvh",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFA0Rlp6SnFEc0x3X0hfcG51RkkwMHFoSjNTVU1HVVlsNkJxZ282eWxzRnJVQ0NiZkNjZFlqd2VKTi1jc0lqUzFONGxkNVpKVVpBYkNYaUFGd0gxQjlNeXQxR2FiX1duamJLbmt2Vy1sWG96ZlZZNmZweU50ZlhFclctQlpQTzRrcFQ0UW5xSzRuR095M3E4UmE2VlV6WWVVcGRVejZQMUxoQ0FNVVdueVllUWxsOTlPcm1kR2dn?oc=5",
         "type": "rss"
       }
     ]

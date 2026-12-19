@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:42:36.771809Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nike-2026-12-19-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike's $1.64 Annual Dividend Exceeds Its Full-Year Earnings Forecast. Can Investors Count on the 4.9% Yield in 2027? - The Motley Fool",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMi1kcWlwanlILTA3UEtRTW1tMlE4b2huSWM2SXhvVm04Q2EwcEFRa2hTUEhzcndBVFJRd3ZNVk9tQmZrcFFkeFo3VjFtSkJKbzRVU2RPOXFMVTV1dmFNVVl4aWpMYVh5WG5XQkdGdVVJV0hVTTBHZDRaYnBMNFFyOFR1NXIySkY3ckJhYUFVM1hjMjdJdjc5WTY0dUFhMkNTcDl4b2RRcllaNjJEM2VZZlZ0QXBNQU53VV9IdW1QTWhwcmZ6X09Gc2tMcmprX1lxaVJ6TTFMZzhaWURhSFRXcWxwdklrOFlVWjhtbE9UTQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Germany's manufacturing order stocks rise 0.4% in October: Destatis",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "order_visibility"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/germany-s-manufacturing-order-stocks-rise-0-4-in-october-destatis-316012-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bangladesh's RMG exports rise 4.61% in Jul-Nov, led by basic garments",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/bangladesh-s-rmg-exports-rise-4-61-in-jul-nov-led-by-basic-garments-316028-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "nike-2026-12-19-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Nike's CEO is flailing as consumers yawn at its products - Fortune",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9icnIxejB5dm5wa2ZJVWJSQVE2YVBDbmpRTWU4c0dBZzVESHd0emMzYlo2cVo0bVhVT2tYdy1DTHRnU1ZOS1NKa3RxbEMtNXZFR2hCTGhJXzl2ZXdBZWdfUmJuUFFIVlJPS2hVeTVPelFEelo1?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "order_visibility": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "supply_chain_shift": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "order_visibility",
+        "count": 1
+      },
+      {
+        "id": "supply_chain_shift",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 426,
+    "dup_title": 95,
+    "too_old": 225,
+    "gate1_blocked": 38,
+    "gate2_blocked": 49,
+    "passed": 19,
+    "pass_rate": "5.7%",
+    "gate2_block_rate": "14.8%",
+    "gate2_samples": [
+      "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+      "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Toray Develops High-Damping PBT Resin for Vehicle Parts - Autocar Professional",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為耐吉相關動態：「Nike's $1.64 Annual Dividend Exceeds Its Full-Year Earnin...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Nike's $1.64 Annual Dividend Exceeds Its Full-Year Earnings Forecast. Can Inv...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Germany's manufacturing order stocks rise 0.4% in October: Destatis（訂單能見度）",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
