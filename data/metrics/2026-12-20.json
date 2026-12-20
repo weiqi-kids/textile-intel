@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "total_events": 3,
+  "by_company": {
+    "pvh": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "nike": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    }
+  },
+  "by_topic": {
+    "supply_chain_shift": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    },
+    "earnings": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

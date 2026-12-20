@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:56:04.914046Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nike-2026-12-20-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace - WSJ",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnZ2bVp6OEFWZGQ5SXZFUXE5enE1cFVVYTFlQ0RZTVJROHlKYm5hcHg4WlV5VTNfRmFRZmlzMmtjcm5kcDVCVGsza0I2T0xmdHVkVEl5MFpydW40U0R5dERiRjBuS1N0RjVFYlZyRkUzS3YteXdXX0pUUmJMRU5hMlQzNzM5ZnJlYVQ4cFpYUkVVdHc4MnV4SW5CWmdEN0ROU0h3aEdEd2pUZw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-20-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Bangladesh leads EU denim market with 29.78% import share in Jan-Oct",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/bangladesh-leads-eu-denim-market-with-29-78-import-share-in-jan-oct-316055-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "pvh-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "PVH Breaks Above $90.26 Resistance - Stock Traders Daily",
+      "companies": [
+        "pvh"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDRjZ2pRVzM5bXV3dEc5X0JHMGRZVFdMbWtocktjNFFzVFJZS0M0amhySnRIamFpMzVCTTlRRGc3aXJ3eW1WOUJpNVJ2cTRIbFpwMnJfYzVFcTdUN1Vfd0pVRGZHbWlERmJCQlU0UVl1d21DWmR0bDFkWEtTVlZkYmEtZWJVdHB5NzR5WWExakE1bEQwRmdWLVRnejR4Q2d6b3ptWVFERzROeGl5QTJ6WEViQi1oVmVYMjBNd3JhZWRsQUhvNHc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -1.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "pvh",
+        "count": 1
+      },
+      {
+        "id": "nike",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 427,
+    "dup_title": 110,
+    "too_old": 225,
+    "gate1_blocked": 37,
+    "gate2_blocked": 47,
+    "passed": 8,
+    "pass_rate": "2.5%",
+    "gate2_block_rate": "14.8%",
+    "gate2_samples": [
+      "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+      "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView",
+      "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為PVH、耐吉相關動態：「Nike Sales, Profit Fall as Turnaround Continues at Slow P...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace - WSJ（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Bangladesh leads EU denim market with 29.78% import share in Jan-Oct（供應鏈轉移）",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

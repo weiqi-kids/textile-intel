@@ -1,0 +1,16 @@
+{
+  "total_raw": 427,
+  "dup_title": 110,
+  "no_date": 0,
+  "too_old": 225,
+  "gate1_fail": 37,
+  "gate2_fail": 47,
+  "passed": 8,
+  "gate2_samples": [
+    "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+    "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView",
+    "Lenzing AG (LNZ) Related Party Acquires 47,604 Shares at €10.6832 Each - TradingView"
+  ]
+}
