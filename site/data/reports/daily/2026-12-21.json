@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:23:14.592368Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lululemon-2026-12-21-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Weekly Recap: lululemon revenue falls 8.7% and Citigroup cuts target to $110 - TradingView",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYnFPV2lMWHJwVkpWMFhsSFJVbF9QdUlmU1M2c3BUck5DWUdkLVU2dDJOa0toNUppaURVc3dWMV9lVzJkMnJBTGVOdGZpb25GT0RWMnVQMkswWHRBa1Axa2Y1SkNGMVFWUTBkMUYySnN6U0xuNkEyZ0pBczJZN2QtU0x2QkxkYW5LRDBaZFlqV2FvVmNvaUFEZURkRDdIT0RsUVg4UDJYUWw3dHBkdUt3d2FuemllaHpaUnVwcl9fNTg3LUpqaTlOdjhwVTlEcl9m?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-21-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Japan's Goldwin cuts FY27 outlook, withdraws 2029 targets",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/japan-s-goldwin-cuts-fy27-outlook-withdraws-2029-targets-316090-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "nike-2026-12-21-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike Earnings Summary: Avoid The Stock For Now - A Look At Dividend And Cash Flow - Seeking Alpha",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzM0Q3RFLWRqbDBQSDRZbVNMaWViV3QtNmRPblBCQnhBRWVKVWNVTm1TWVVQdzJ1RVZYZkZVX09yZUNwcm8tcTRSUmx6ZmljeTR4a1poMjBwMzZza0pLalZXM0wyRkZycmF4c0dBRWQzRUFkWVljZ1NlRFVINy1CY25JVjJIR3V3bXZMWVRNazlGTmlLQWpzLUhCdUtKSHRWN1MyZQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "nike-2026-12-21-013",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss - Digiday",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlZpRWlRRHI3SWpXZVh5dHBnX2IzSlF6VGJCUHluOC1uelFPUXV3dWV6UGl5aEgwWDB5UkJ2dUFDX0FmaFFCZUlCem5TdFVrVW9kenhRUDhMSG8zekV1WHpSN1Ntdkw4dXQzdTM1TEowaGpjOHF3MzJDM05veDdoTHpFYzk0aFZKYWpzTGJ6WXk1bXBYZVo5b2ZZWExaei0xWkYyRy1TRkU?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "nike-2026-12-21-014",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "NIKE, Inc. Reports 11% Revenue Drop to $11 Billion USD in Fiscal Q2 2027 - Hypebeast",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZG5aXzdHZWFPS1l4eGpiV0RlSG1yekpFREhiRnl3SG1lMWI5enctdHpiZk0yV3VQMHFxaXdiNUN4cm9RekE2b0FacGZTelZWVGMtNUxwWVhKYXRBeVd0R2JfdEl0NFFRNS1HVkFhd1VhWXVzTFZFdEFraGp2TDdyTks5Y0ZRbktaZFFPbUpBU1kyYndoSzMw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "supply_chain_shift": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.21,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 12,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 4
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "lululemon",
+        "count": 1
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "supply_chain_shift",
+        "count": 7
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 426,
+    "dup_title": 98,
+    "too_old": 227,
+    "gate1_blocked": 32,
+    "gate2_blocked": 47,
+    "passed": 22,
+    "pass_rate": "6.7%",
+    "gate2_block_rate": "14.3%",
+    "gate2_samples": [
+      "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+      "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+      "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為耐吉、東麗、Lululemon相關動態：「Weekly Recap: lululemon revenue falls 8.7% and Citigroup ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Weekly Recap: lululemon revenue falls 8.7% and Citigroup cuts target to $110 ...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Japan's Goldwin cuts FY27 outlook, withdraws 2029 targets（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 7 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

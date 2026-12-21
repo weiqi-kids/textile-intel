@@ -1,0 +1,16 @@
+{
+  "total_raw": 426,
+  "dup_title": 98,
+  "no_date": 0,
+  "too_old": 227,
+  "gate1_fail": 32,
+  "gate2_fail": 47,
+  "passed": 22,
+  "gate2_samples": [
+    "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+    "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+    "Toray Industries Inc (TOR1.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+  ]
+}
