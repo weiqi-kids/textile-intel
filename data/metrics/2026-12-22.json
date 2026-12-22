@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "total_events": 15,
+  "by_company": {
+    "toray": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "lenzing": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "shenzhou": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "lululemon": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "tapestry": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "nike": {
+      "count": 2,
+      "sentiment_avg": -0.5
+    }
+  },
+  "by_topic": {
+    "supply_chain_shift": {
+      "count": 8,
+      "sentiment_avg": -0.16
+    },
+    "fast_fashion": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "sustainable_textile": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "cotton_price": {
+      "count": 2,
+      "sentiment_avg": -0.5
+    },
+    "order_visibility": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "earnings": {
+      "count": 3,
+      "sentiment_avg": -0.33
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

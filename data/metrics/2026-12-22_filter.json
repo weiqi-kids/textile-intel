@@ -1,0 +1,16 @@
+{
+  "total_raw": 425,
+  "dup_title": 103,
+  "no_date": 0,
+  "too_old": 215,
+  "gate1_fail": 36,
+  "gate2_fail": 44,
+  "passed": 27,
+  "gate2_samples": [
+    "Toray Industries, Inc. Market Cap – DUS:TOR1 - TradingView",
+    "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+    "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+    "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:24:58.060949Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nike-2026-12-22-014",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Watch Nike terminates Kevin Durant's lifetime deal amid accelerating revenue losses - Big Money in the Morning - FOX One",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUlxYk5VeWFKZENWcWlWb2pmblhwMVFVQkhpT2prWm9ES1YtTHdEdWpsWUZsMmlLRUh4M3lHNXJqQll5WXc4SkFCVUdCcEFYMkFvVkcyMnd6WWdSRmY5YVFXYzNqZDdmaHp3MEs0aWFueERhRy1uTkpmSU4ya3FuTXhHRGRRcDI1WnpNTElKaDVfbHpMRGpzZDVsN2pnRjZkLVA5aG15dl93YTZGV0IxcldjZUV6QXRqYzFNZzhVSjRHRDJPX2c5bg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-22-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Arvind’s US nonwovens: Can pricing power sustain a 16% EBITDA margin?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/arvind-s-us-nonwovens-can-pricing-power-sustain-a-16-ebitda-margin--316109-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "nike-2026-12-22-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Key facts: Nike revenue fell 11%; analysts cut or set targets; Nike ended Durant deal - TradingView",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejhtWGlEdDN3Nlk4VFI2a0g1dWFSb2ZPTlF3V0Rxa09mUXpzc2xtd080dFBNRGFndUlwcjFQOVVHZnVIUzBjVG5BNzE1Y1BtVG5lRnZjT19sbEFxa3MtOUJnQTUtYlRIYm9Bc0VTN0tWNS1Pb0o5Y19xcnpvQnUtUFRVWXZxbEYwdHJ4NE1OUWxiU25ubzE5cndMSFFqS0oydm5KNjVBRUhFU3VXYjViaU5yMy1fMV9odU05ZVR4V2VZaHZiVzhLWDdWSXhHcW9TdFVDZHNkVFJrTFU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "toray-2026-12-22-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Toray and AEMC join hands to establish Taiwan JV for semiconductor polyimide materials - Indian Chemical News",
+      "companies": [
+        "toray"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU1lOVjBPSlgzSHUyYnFsVzhjQV9RQVQzTDNST2xkeFkwRTh2SmswZ19nVXFzNVNfUFg4cEs2c3ZiT3ZfTEkyLUUyU3QzdFBMbGFISkNfRHhVWGZVdHc0N0s2d2RHX3BreGRQTVhNa3NCZlptN1hWcUhfbGRVQlc2VnJXNGQzMkhDUnhQaW1ZRTUyYVhtbEhXY2xxa3l2azBUS1VNc3JnU0xabm5tel9SZnR1b1VPalRpcVZOMmtSSXI2SEdnTTJCQWhKWmNLTzFkTGNIQjEteHDSAd8BQVVfeXFMT2N6NjRZV093YURTRFdEUVFKdjlUTEpwWHUwMy1wYUs5SUNYT0tvT0NucnpQbFhLMGtWcS1tbFNFNzdQaWdKbnlFVWkwWTNtMmw4QVR3RXVuZkNEeTJDRkVPa1dGTGt3bDRoRlR1dVNpWXRVSXlQcVVGOFBiY0ViMUJBakpUaGNrZDk1WGNnTXU2OHJtNmYtTVZnWDBBS0llZ185eGlGSE1EOXZTYTFmUmJWU3VSdDVyaVpLUjg4NXRnNk8zUThfTWU4M0ZobGpnR0FUNHBjeERsRG9uRktzcw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lenzing-2026-12-22-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Lenzing AG Market Cap – VIE:LNZ - TradingView",
+      "companies": [
+        "lenzing"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41SkNOSTFrcTVkMjVmTjFaTkxZTFFwX3VOazNYckNIak1DWHQ3SWZPMWFld1h0VmNNRkdqdmFGaldraWVKVk50aHA0QW9iQl9fUEpGampRWjlJOWJtenhPRW5oRTdRclp0NkJEYml5dFVkcnBT?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.16,
+      "sentiment_7d_avg": null
+    },
+    "fast_fashion": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "sustainable_textile": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "order_visibility": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.33,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 9,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "tapestry",
+        "count": 2
+      },
+      {
+        "id": "nike",
+        "count": 2
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "lenzing",
+        "count": 1
+      },
+      {
+        "id": "shenzhou",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 8
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "fast_fashion",
+        "count": 2
+      },
+      {
+        "id": "cotton_price",
+        "count": 2
+      },
+      {
+        "id": "sustainable_textile",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 425,
+    "dup_title": 103,
+    "too_old": 215,
+    "gate1_blocked": 36,
+    "gate2_blocked": 44,
+    "passed": 27,
+    "pass_rate": "8.4%",
+    "gate2_block_rate": "13.7%",
+    "gate2_samples": [
+      "Toray Industries, Inc. Market Cap – DUS:TOR1 - TradingView",
+      "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+      "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Intel Reportedly Partners with Toray to Overcome Packaging Bottlenecks; Equipment Market Expected to",
+      "Lenzing AG (LNZ) PDMR-Associated Entity Buys 12,121 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為Coach、耐吉、東麗相關動態：「Watch Nike terminates Kevin Durant's lifetime deal amid a...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Watch Nike terminates Kevin Durant's lifetime deal amid accelerating revenue ...（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "Arvind’s US nonwovens: Can pricing power sustain a 16% EBITDA margin?（供應鏈轉移、法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 8 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
