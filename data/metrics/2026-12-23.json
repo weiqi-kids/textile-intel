@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "total_events": 20,
+  "by_company": {
+    "toray": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "lenzing": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "lululemon": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "nike": {
+      "count": 5,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 5,
+      "sentiment_avg": 0.2
+    },
+    "sustainable_textile": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "supply_chain_shift": {
+      "count": 9,
+      "sentiment_avg": 0.11
+    },
+    "cotton_price": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

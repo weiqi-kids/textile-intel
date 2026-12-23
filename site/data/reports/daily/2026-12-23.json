@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:20:41.164072Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lululemon-2026-12-23-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lululemon Faces a Major Reset. Which Stock Wins in 2027? - The Motley Fool",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSFFta0hySmYtaTZJWkVlaGZEOVRFYlRNOEFJZ3Ftb1B6ajBrSnVJM2F1VHJTUnJDM1RQVmRGS3FtWlNIS192ZUV2UVh0akdTVElDRnpZY2pCS2lwNUFPRl84cVB0TEpqcTM4STAxNXUtNUdfUTNFUVdidVBIeHNLX3oxYU8zRVFMWVRCZURTVWloTlk0Y3p2ZENLYkZURTB3STZVSmZQMnExMlJKbld5M0R3WnRvbF9BbW9uYzZZcw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-23-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "India's home textile capex to double to $700 mn over two years: Crisil",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-home-textile-capex-to-double-to-700-mn-over-two-years-crisil-316155-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-23-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "China drives 99% of key Indian yarn export gains but at what cost?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/china-drives-99-of-key-indian-yarn-export-gains-but-at-what-cost--316160-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-23-013",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Fibre2Fashion releases Global Textile Industry Investment Outlook 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/fibre2fashion-releases-global-textile-industry-investment-outlook-2027-316144-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "nike-2026-12-23-016",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Weekly Recap: Nike revenue and EPS miss estimates and Moody’s cuts its debt rating to A3 - TradingView",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM3ExM3lMR1p3R0ZrOF91WUowaFlKSHNWRV9QOEEtekRrbEo2V3hGWHpfWksyb2VoTkgzYkU0azN1OHlCWVVJanVPaVN5QlBYb0JGX1EyWkFWV3haVzhCTjZUWVo5SUEtMnNrTk5BLVhaOVQ2Z083OHZ2NUpBWXkyYXY1b05hc1lsSU1BLXR6LURvSG5BOFMwcFhicXVxQjZWaXZuOXFRM0hFcTA5Vk5CWGZDQzRfM29PN2pkeTdSUUo2QWRfYlFLUkZncEFxbE1XanJZNEJ0T3V4RWlCeUZpU2ZwVQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.2,
+      "sentiment_7d_avg": null
+    },
+    "sustainable_textile": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "supply_chain_shift": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 20,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 14,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 5
+      },
+      {
+        "id": "lululemon",
+        "count": 3
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "lenzing",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 9
+      },
+      {
+        "id": "earnings",
+        "count": 5
+      },
+      {
+        "id": "sustainable_textile",
+        "count": 2
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 426,
+    "dup_title": 100,
+    "too_old": 222,
+    "gate1_blocked": 35,
+    "gate2_blocked": 46,
+    "passed": 23,
+    "pass_rate": "7.1%",
+    "gate2_block_rate": "14.1%",
+    "gate2_samples": [
+      "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+      "Toray Industries, Inc. Market Cap – DUS:TOR1 - TradingView",
+      "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Lenzing AG (LNZ) Associate Acquires 7,974 Shares at €10.3991 - TradingView",
+      "Lenzing AG (LNZ) Associate Acquires 5,982 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 20 則事件，焦點為耐吉、Lululemon、東麗相關動態：「Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Coca-Cola vs. Lululemon: Coca-Cola Is Raising Its Profit Outlook While Lulule...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "India's home textile capex to double to $700 mn over two years: Crisil（供應鏈轉移、法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "供應鏈轉移話題出現 9 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

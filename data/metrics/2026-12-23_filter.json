@@ -1,0 +1,16 @@
+{
+  "total_raw": 426,
+  "dup_title": 100,
+  "no_date": 0,
+  "too_old": 222,
+  "gate1_fail": 35,
+  "gate2_fail": 46,
+  "passed": 23,
+  "gate2_samples": [
+    "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+    "Toray Industries, Inc. Market Cap – DUS:TOR1 - TradingView",
+    "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Lenzing AG (LNZ) Associate Acquires 7,974 Shares at €10.3991 - TradingView",
+    "Lenzing AG (LNZ) Associate Acquires 5,982 Shares - TradingView"
+  ]
+}
