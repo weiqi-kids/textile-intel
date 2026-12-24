@@ -1,5 +1,222 @@
 [
   {
+    "id": "toray-2026-12-24-001",
+    "date": "2026-12-24",
+    "companies": [
+      "toray"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "Sumitomo Chemical to buy Toray's loss-making Korean separator maker - Tokyo Brief",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkNLQ1VSOU1ad1BrR2FuRmVWd2YwTDJvNWt1X0VORWxjUWJ6RlhzVy1iN29QdGpWQlBEYzRUWjZOR1AxdU05cEZZVHRoSkg2TmdRQXhuM1A1dV96VWlESmx6dk9Edm1TNWFrc1JFel",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkNLQ1VSOU1ad1BrR2FuRmVWd2YwTDJvNWt1X0VORWxjUWJ6RlhzVy1iN29QdGpWQlBEYzRUWjZOR1AxdU05cEZZVHRoSkg2TmdRQXhuM1A1dV96VWlESmx6dk9Edm1TNWFrc1JFelBwRkx2eDFIaldteWdGQkhoZGNYVUNMaGg0bzFwaldOdzlzd01K?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-24-002",
+    "date": "2026-12-24",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tracing Xinjiang's role in the tapestry of Chinese history - China Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9jVy1sNzNFNDcyVHRGQVRyczFQNFpKcWZQYmJsRGFUY1V0M2k3cXg1QnlQNnZOWU52YnltN1VndHhtQl9CdVUxazhDekpjeHlWN3RnblRrdURyQjZZdm1RT3FYaUtFdVpUdmNWUjdnaH",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jVy1sNzNFNDcyVHRGQVRyczFQNFpKcWZQYmJsRGFUY1V0M2k3cXg1QnlQNnZOWU52YnltN1VndHhtQl9CdVUxazhDekpjeHlWN3RnblRrdURyQjZZdm1RT3FYaUtFdVpUdmNWUjdnaHh5c2FkMmw2eVJQTlkwdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-003",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India-EU FTA to boost India’s export competitiveness, says FICCI",
+    "summary": "India and the 27-member EU have signed an FTA that FICCI says deepens economic integration, market access and cross-sector cooperation. \nThe EU has committed to liberalise tariffs on about 97 per cent",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-eu-fta-to-boost-india-s-export-competitiveness-says-ficci-316201-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-004",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Tapstitch raises $42 mn: Is on-demand production fashion’s future?",
+    "summary": "US-headquartered Tapstitch has announced $42 million in Series A funding, with company-reported annualised revenue above $150 million.\nFunds will support AI, data analytics, software, infrastructure e",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/tapstitch-raises-42-mn-is-on-demand-production-fashion-s-future--316192-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-005",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "cotton_price",
+      "supply_chain_shift"
+    ],
+    "impact": "negative",
+    "title": "North India cotton yarn prices rise in Ludhiana, steady in Delhi",
+    "summary": "North India cotton yarn was mixed: Ludhiana gained ₹2 (~$0.02) per kg on higher mill rates and pre-summer garment buying, while Delhi stayed steady on weak demand.\nPanipat recycled yarn was stable, th",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/north-india-cotton-yarn-prices-rise-in-ludhiana-steady-in-delhi-316189-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-006",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India’s 1-point tariff edge has a $236 mn catch by Dec 31",
+    "summary": "India’s proposed US tariff advantage over Bangladesh could disappear if RoDTEP and RoSCTL refunds lapse on December 31, and exporters may have to absorb taxes or raise prices.\nTexPro shows US imports ",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-1-point-tariff-edge-has-a-236-mn-catch-by-dec-31-316188-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-007",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Around 53% of India's US exports may face additional 17% tariff: GTRI",
+    "summary": "India’s exports of textiles, garments, leather goods, gems and jewellery, and most chemicals could face an additional 17 per cent US tariff under new Section 301 measures, according to GTRI estimates.",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/around-53-of-india-s-us-exports-may-face-additional-17-tariff-gtri-316173-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-008",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "US upland cotton export sales fall 26%, Pima sales surge",
+    "summary": "US upland cotton export sales fell 26 per cent week on week to 55,700 RB in the week ending December 17, 2026, as overseas demand stayed subdued.\nPima cotton sales surged 150 per cent to 32,500 RB, le",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/us-upland-cotton-export-sales-fall-26-pima-sales-surge-316182-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-009",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Bangladesh Bank offers 7% loans to RMG factories for workers' wages",
+    "summary": "Bangladesh Bank has introduced a 7 per cent loan facility for operational export-oriented garment factories to cover two months of workers' wages and allowances. \nFinanced through an existing Tk20,000",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/bangladesh-bank-offers-7-loans-to-rmg-factories-for-workers-wages-316187-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-010",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "Germany’s babywear imports fall 12.40% in Jan–Sep 2026",
+    "summary": "Germany’s babywear imports fell 12.40 per cent year on year to $475.308 million in January–September 2026, with all five leading suppliers shipping less.\nBangladesh remained the top supplier with a 28",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/germany-s-babywear-imports-fall-12-40-in-jan-sep-2026-316151-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-24-011",
+    "date": "2026-12-24",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LeBron James Announces He's Staying With Nike Despite Rumors - The Spun",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPSndaYkRMVnZlWVUtRUtsY0t6bVlhYXo5WjNrOG9fUlhyUVJjOEpRcUJDSTR1QkVoN282bG5zY1hqd3pFR1ViOXpSbHotVnMxeFVzSG9JWGxLU29fVzAxWTJ1eTVvMFFrMF96S3dGUm",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSndaYkRMVnZlWVUtRUtsY0t6bVlhYXo5WjNrOG9fUlhyUVJjOEpRcUJDSTR1QkVoN282bG5zY1hqd3pFR1ViOXpSbHotVnMxeFVzSG9JWGxLU29fVzAxWTJ1eTVvMFFrMF96S3dGUmVNVHJhalh0dVVvYjduZ2drSjNKMDE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-24-012",
+    "date": "2026-12-24",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LeBron James Makes Major Nike Announcement Amid Investment Controversy - Heavy.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmJ4STBsUmY4WWtWUU82TzVDVFh6LV9hcm0xZlJqQ2NPNlpudjJNUUFWWlAtMko4NVVXc1lJRkd4NjlCeXJubV92LTlwRU5IR2gzeUljMTZzYV9LV1ZoV2hSZFZVa2x0R3A1YWlfc2",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmJ4STBsUmY4WWtWUU82TzVDVFh6LV9hcm0xZlJqQ2NPNlpudjJNUUFWWlAtMko4NVVXc1lJRkd4NjlCeXJubV92LTlwRU5IR2gzeUljMTZzYV9LV1ZoV2hSZFZVa2x0R3A1YWlfc29sRDd4VGNyRHlkV2F6WExYUmtXN3BwTDZMOHluZHlka2tmMEJk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "toray-2026-12-23-001",
     "date": "2026-12-23",
     "companies": [
@@ -369,6 +586,44 @@
     ]
   },
   {
+    "id": "tapestry-2026-12-23-021",
+    "date": "2026-12-23",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Market Harborough joinery firm plays part in historic Bayeux Tapestry exhibition - Harborough Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2ZlVUZhRXp5ekhCRm1CT2VscjRKbnFPMFhPYWdFUEZMSnlJc0dSdjBza2xJRTZSY3UtZDJvRnBqVnNrOW9WNUV6VVRnQUhLMkt3aWJlLW96LVdZMVFFVHlFRndrZ2pWTlg5MndTTX",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2ZlVUZhRXp5ekhCRm1CT2VscjRKbnFPMFhPYWdFUEZMSnlJc0dSdjBza2xJRTZSY3UtZDJvRnBqVnNrOW9WNUV6VVRnQUhLMkt3aWJlLW96LVdZMVFFVHlFRndrZ2pWTlg5MndTTXBYN3dBUDA2anNJby1COWtLTkFnamx6azR0NFU3ZUhnTnBvOVNvOVJTNlNheWdnc05fNm9iWXQwRHI2Y0FNLXpWVklxWlZQTGJfVlRObVdNOUN4dW40d2JRSE5R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-23-022",
+    "date": "2026-12-23",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "LeBron James’ Nike Earnings Revealed After Sixers Star Chooses Contract Over Basketball Project - BasketballNews.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxPTENDNWhWVmtVY1hua1A2VUJaMnAwSTZ3azh2TmtFc09VTUtiOGl3Z0ttTTR2S3h0TXZxV3JLWXlFMUI3X2RoZ01mb1VVRUdFM25yZm4zbk1ZbEtQdU81cWJZZ1FNN1hvYmRmZUpaLS",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTENDNWhWVmtVY1hua1A2VUJaMnAwSTZ3azh2TmtFc09VTUtiOGl3Z0ttTTR2S3h0TXZxV3JLWXlFMUI3X2RoZ01mb1VVRUdFM25yZm4zbk1ZbEtQdU81cWJZZ1FNN1hvYmRmZUpaLS1aeEdHZ29SNWN4REZOQ1V6QmN1SXF4cFRPeGFMYV9fQ1lqb3R6dDB1amZOaGdYeUZXNmxmYkFOd05pbGoteUpSVFgwZEtmLVltYXp2YW5QUGt5SHE2SkJNcVRaekxXVWdubnozZWNyZmE0bXE3ZjBnMkRJOTctaGVnZVpZOW9wYmhCdllvTmwzLURBbjdFYnNrcGRjcTRn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "toray-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -686,6 +941,26 @@
       {
         "name": "adidas",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZR0dzUFlhR0R2OXlEZVZFV0FKWTgyMHNRU3VEckZNcUZPMHBONktMQ0NwSmxGNXVyRmlFdHhpYXZEaUhPWkFTWlV4OFVIZEJDTzlrbHA3Mmd1ZjVKRnZBUjAxVzFKT2tYMkNrS0pnd3h0OEhy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-22-018",
+    "date": "2026-12-22",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [
+      "fast_fashion"
+    ],
+    "impact": "neutral",
+    "title": "Tapestry's DTC Momentum Builds on Strong Customer Acquisition - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTI5WlZIb0FHNHNPVzNhSUs5Z2JYRDgyaW1Qb0V6MGV1Rkg0SGY2OHZjdm0taWx1Ml9aSWlLdmw0bGQ0dUl1SmlkX3BCNU9UTjhmRDZIQmNQUk5DSENoMldEYlZmRVF5NDFiaS1XRF",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTI5WlZIb0FHNHNPVzNhSUs5Z2JYRDgyaW1Qb0V6MGV1Rkg0SGY2OHZjdm0taWx1Ml9aSWlLdmw0bGQ0dUl1SmlkX3BCNU9UTjhmRDZIQmNQUk5DSENoMldEYlZmRVF5NDFiaS1XRFZyNlhzZklvdkpra2xtRk1sVTNkRm1YV0M3Ql90QVNDSDJ4NHc?oc=5",
         "type": "rss"
       }
     ]
@@ -1114,6 +1389,26 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ0xhelJWazIzVTZnYlFubzFJTnJEVmFNTGV5Q3YyT283SzExRFFxS2FRRm10Y2FGdDFybVNLQ0JCQ1MtR2xNdmRUZ2xIQm1GTkdrd3ljVWVGVEJHc3UwdUNXWFFtbTV3TmZrZWZJQjVoTG5TZ1FqU1Fib0xvOHNKalc4Zm5qTUpuQmFzdFV5YkZTbGd5ekpaWjUtbkptUkhUb0JYR1NtenFHaWZhaWg2dVc2THJtdGhLUExOREczQW9fX1ZEX3VValN1Zk56dmxxU0QtVA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-21-024",
+    "date": "2026-12-21",
+    "companies": [
+      "nike"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "NIKE, Inc. (NYSE:NKE) Just Released Its Second-Quarter Earnings: Here's What Analysts Think - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ba2VRal9HLTZ5SVUybzk5SWk2c3o4S1d4TjBhSzZCWXZLWE02QzZtT2UzODhPUEFnMmdXaFh0R3dpTkFaX09LR0Nuak13MGpMRFQ3Vk00dkw?oc=5\" target=\"_blank\">NIKE, In",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ba2VRal9HLTZ5SVUybzk5SWk2c3o4S1d4TjBhSzZCWXZLWE02QzZtT2UzODhPUEFnMmdXaFh0R3dpTkFaX09LR0Nuak13MGpMRFQ3Vk00dkw?oc=5",
         "type": "rss"
       }
     ]

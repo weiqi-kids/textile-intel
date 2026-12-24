@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:13:39.494181Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-24-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tapstitch raises $42 mn: Is on-demand production fashion’s future?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/tapstitch-raises-42-mn-is-on-demand-production-fashion-s-future--316192-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "toray-2026-12-24-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Sumitomo Chemical to buy Toray's loss-making Korean separator maker - Tokyo Brief",
+      "companies": [
+        "toray"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkNLQ1VSOU1ad1BrR2FuRmVWd2YwTDJvNWt1X0VORWxjUWJ6RlhzVy1iN29QdGpWQlBEYzRUWjZOR1AxdU05cEZZVHRoSkg2TmdRQXhuM1A1dV96VWlESmx6dk9Edm1TNWFrc1JFelBwRkx2eDFIaldteWdGQkhoZGNYVUNMaGg0bzFwaldOdzlzd01K?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-24-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Germany’s babywear imports fall 12.40% in Jan–Sep 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/apparel-news/germany-s-babywear-imports-fall-12-40-in-jan-sep-2026-316151-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "tapestry-2026-12-24-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tracing Xinjiang's role in the tapestry of Chinese history - China Daily",
+      "companies": [
+        "tapestry"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jVy1sNzNFNDcyVHRGQVRyczFQNFpKcWZQYmJsRGFUY1V0M2k3cXg1QnlQNnZOWU52YnltN1VndHhtQl9CdVUxazhDekpjeHlWN3RnblRrdURyQjZZdm1RT3FYaUtFdVpUdmNWUjdnaHh5c2FkMmw2eVJQTlkwdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-24-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India-EU FTA to boost India’s export competitiveness, says FICCI",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-eu-fta-to-boost-india-s-export-competitiveness-says-ficci-316201-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "cotton_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 9,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 2
+      },
+      {
+        "id": "toray",
+        "count": 1
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 7
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "cotton_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 357,
+    "dup_title": 93,
+    "too_old": 188,
+    "gate1_blocked": 22,
+    "gate2_blocked": 38,
+    "passed": 16,
+    "pass_rate": "6.1%",
+    "gate2_block_rate": "14.4%",
+    "gate2_samples": [
+      "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+      "Toray Industries, Inc. Market Cap – DUS:TOR1 - TradingView",
+      "Toray Industries, Inc. (TOR1.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Lenzing AG (LEN.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Lenzing AG (LNZ) Associate Acquires 5,982 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為耐吉、東麗、Coach相關動態：「Tapstitch raises $42 mn: Is on-demand production fashion’...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Tapstitch raises $42 mn: Is on-demand production fashion’s future?（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Sumitomo Chemical to buy Toray's loss-making Korean separator maker - Tokyo B...",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 7 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
