@@ -1,5 +1,97 @@
 [
   {
+    "id": "nike-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "| 3 Asian countries made 95% of Nike's shoes: Could orders slow in 2027? - Fibre2Fashion",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTVR3MFRjRGhSREdxV01PeTBaY3ZoQnJHR3hMY1VIS0paOXpuTjhlZGdxdG1hWDlvYjNrRGFZbHdtZjM2YVFSWGUyX29FZExLNGhtbm9JeVd3M1FWZFZxQkNjQUthX2NGYnB6Z0FESE",
+    "sources": [
+      {
+        "name": "nike",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTVR3MFRjRGhSREdxV01PeTBaY3ZoQnJHR3hMY1VIS0paOXpuTjhlZGdxdG1hWDlvYjNrRGFZbHdtZjM2YVFSWGUyX29FZExLNGhtbm9JeVd3M1FWZFZxQkNjQUthX2NGYnB6Z0FESEI1LVpJcU0zdVhZSG5EbkJCQlpvblBhclE5SndJSEJWckxOaWctN25ybXBSNEs3dkVKUnpuZFFJa1NudTV0SkpPSjFfZkdJRGtkc3p4MnQwNGV0enVkdkRSWFIwNkRQMXY4S3BSeTI5QThDNk5lcEdsanBRQnFfSGp0R2E0WGNJNjNydm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-25-002",
+    "date": "2026-12-25",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "The Many Bells of December: India’s Centuries-Old Christmas Tapestry - India Narrative",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2pjMHFuTzM1aUhucjNHdml2ZDFrNjRjYl9jY1ZjejVMTnppWWgwbm91bXRJRUJwX3d0ODhub3RkRFZ3NXRZMTBXQlpFQW5YVS10MHplN253c19jNU1UUFhsbVZtVUVZS3l1eVo0bm",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2pjMHFuTzM1aUhucjNHdml2ZDFrNjRjYl9jY1ZjejVMTnppWWgwbm91bXRJRUJwX3d0ODhub3RkRFZ3NXRZMTBXQlpFQW5YVS10MHplN253c19jNU1UUFhsbVZtVUVZS3l1eVo0bmlkTnhRUDU0SWx1SFNfcXk1N2UzeTJ0Xy1sdUoxMTE0XzVSMTMxRFVwTng2UVlGOXlyMHduNXVrZVp1Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-003",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "Cambodia 2026 year-end review: What held T&A export growth back at 6%?",
+    "summary": "Cambodia’s textile and apparel exports grew 6.0 per cent to $16.80 billion in January-September 2026, down from 25.0 per cent a year earlier as Q3 growth slowed.\nUS tariff risk increased as the US Tra",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/cambodia-2026-year-end-review-what-held-t-a-export-growth-back-at-6--316114-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-004",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "India’s DPIIT: Year-end review 2026",
+    "summary": "India’s DPIIT says PLI schemes for 14 sectors have drawn over ₹2.82 lakh crore (~$30.5 billion) in actual investment, alongside ₹24.77 lakh crore (~$267.8 billion) in production/sales. \nThe 2026 revie",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-dpiit-year-end-review-2026-316126-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-005",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "US buyers bore 64 cents per tariff dollar, paper says",
+    "summary": "US buyers bore 64 cents of every dollar raised by the 2018-19 tariffs, while foreign exporters absorbed the remaining 36 cents, according to a Federal Reserve discussion paper. \nSmaller orders reduced",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/us-buyers-bore-64-cents-per-tariff-dollar-paper-says-316136-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "toray-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [
@@ -212,6 +304,42 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmJ4STBsUmY4WWtWUU82TzVDVFh6LV9hcm0xZlJqQ2NPNlpudjJNUUFWWlAtMko4NVVXc1lJRkd4NjlCeXJubV92LTlwRU5IR2gzeUljMTZzYV9LV1ZoV2hSZFZVa2x0R3A1YWlfc29sRDd4VGNyRHlkV2F6WExYUmtXN3BwTDZMOHluZHlka2tmMEJk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-24-013",
+    "date": "2026-12-24",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon athletica inc. Tokenized Stock (Coinbase): Funding, Investors, Team and Key Events - CryptoRank",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnZRQUpIMEY0NHpCWHdEaVYzdlh5NHYyZk00YkhXT19yRS1ydWZwckw0cHRMckJvaE5DOUhibW52Y2ZrSGpDZFVPU09ZNnVxUnZPZEJvWkF5anNpYVVkYVdQMGM4MHd6OUtkYTluWF",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnZRQUpIMEY0NHpCWHdEaVYzdlh5NHYyZk00YkhXT19yRS1ydWZwckw0cHRMckJvaE5DOUhibW52Y2ZrSGpDZFVPU09ZNnVxUnZPZEJvWkF5anNpYVVkYVdQMGM4MHd6OUtkYTluWFdPSnFTdUstUUxVNFIyVWFMaFBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-24-014",
+    "date": "2026-12-24",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LeBron James Makes Major Nike Announcement Amid Investment Controversy - Yahoo Sports",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3VmZXpfdjBGVHd2Ulo1RWQ0clpGejBkOFJpNFhId3hnRWFnQlYzb3ZoM01EM2JTWjhEMnlJUE1zUlBOYU9vN2w1dFBFX3NDTVhMcFJ3OHNZdDV6SEFHRG1Nei1wX19uQnBtOWJaUj",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3VmZXpfdjBGVHd2Ulo1RWQ0clpGejBkOFJpNFhId3hnRWFnQlYzb3ZoM01EM2JTWjhEMnlJUE1zUlBOYU9vN2w1dFBFX3NDTVhMcFJ3OHNZdDV6SEFHRG1Nei1wX19uQnBtOWJaUjNuTTR3RVNMQ2I0dGtBVFJKV1VXWlE4UkFoSWc?oc=5",
         "type": "rss"
       }
     ]
@@ -619,6 +747,24 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTENDNWhWVmtVY1hua1A2VUJaMnAwSTZ3azh2TmtFc09VTUtiOGl3Z0ttTTR2S3h0TXZxV3JLWXlFMUI3X2RoZ01mb1VVRUdFM25yZm4zbk1ZbEtQdU81cWJZZ1FNN1hvYmRmZUpaLS1aeEdHZ29SNWN4REZOQ1V6QmN1SXF4cFRPeGFMYV9fQ1lqb3R6dDB1amZOaGdYeUZXNmxmYkFOd05pbGoteUpSVFgwZEtmLVltYXp2YW5QUGt5SHE2SkJNcVRaekxXVWdubnozZWNyZmE0bXE3ZjBnMkRJOTctaGVnZVpZOW9wYmhCdllvTmwzLURBbjdFYnNrcGRjcTRn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vf_corp-2026-12-23-023",
+    "date": "2026-12-23",
+    "companies": [
+      "vf_corp"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Who Owns Vans? VF, the Company Behind The North Face - Digital Boom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkekdTRzcwTFFFS0tIMXVYaGhzMjBHNDFUNUYyZ1lQRVVvc3BmQjVwMGFIQy05OGZ4MVBLY3hBLTFiUDM5YzV5WHFqdVFJT1pJcVN4WFhYY0l4U29Z?oc=5\" target=\"_blank\">Who",
+    "sources": [
+      {
+        "name": "vf_corp",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkekdTRzcwTFFFS0tIMXVYaGhzMjBHNDFUNUYyZ1lQRVVvc3BmQjVwMGFIQy05OGZ4MVBLY3hBLTFiUDM5YzV5WHFqdVFJT1pJcVN4WFhYY0l4U29Z?oc=5",
         "type": "rss"
       }
     ]

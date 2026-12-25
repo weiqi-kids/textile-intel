@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:19:21.021939Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-25-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "US buyers bore 64 cents per tariff dollar, paper says",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/us-buyers-bore-64-cents-per-tariff-dollar-paper-says-316136-newsdetails.htm"
+    },
+    {
+      "rank": 2,
+      "event_id": "nike-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "| 3 Asian countries made 95% of Nike's shoes: Could orders slow in 2027? - Fibre2Fashion",
+      "companies": [
+        "nike"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTVR3MFRjRGhSREdxV01PeTBaY3ZoQnJHR3hMY1VIS0paOXpuTjhlZGdxdG1hWDlvYjNrRGFZbHdtZjM2YVFSWGUyX29FZExLNGhtbm9JeVd3M1FWZFZxQkNjQUthX2NGYnB6Z0FESEI1LVpJcU0zdVhZSG5EbkJCQlpvblBhclE5SndJSEJWckxOaWctN25ybXBSNEs3dkVKUnpuZFFJa1NudTV0SkpPSjFfZkdJRGtkc3p4MnQwNGV0enVkdkRSWFIwNkRQMXY4S3BSeTI5QThDNk5lcEdsanBRQnFfSGp0R2E0WGNJNjNydm8?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tapestry-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "The Many Bells of December: India’s Centuries-Old Christmas Tapestry - India Narrative",
+      "companies": [
+        "tapestry"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2pjMHFuTzM1aUhucjNHdml2ZDFrNjRjYl9jY1ZjejVMTnppWWgwbm91bXRJRUJwX3d0ODhub3RkRFZ3NXRZMTBXQlpFQW5YVS10MHplN253c19jNU1UUFhsbVZtVUVZS3l1eVo0bmlkTnhRUDU0SWx1SFNfcXk1N2UzeTJ0Xy1sdUoxMTE0XzVSMTMxRFVwTng2UVlGOXlyMHduNXVrZVp1Zw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Cambodia 2026 year-end review: What held T&A export growth back at 6%?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/cambodia-2026-year-end-review-what-held-t-a-export-growth-back-at-6--316114-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-25-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India’s DPIIT: Year-end review 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-dpiit-year-end-review-2026-316126-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "nike",
+        "count": 1
+      },
+      {
+        "id": "tapestry",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 369,
+    "dup_title": 96,
+    "too_old": 196,
+    "gate1_blocked": 31,
+    "gate2_blocked": 38,
+    "passed": 8,
+    "pass_rate": "2.9%",
+    "gate2_block_rate": "13.9%",
+    "gate2_samples": [
+      "TORAY INDUSTRIES INC. R (TOR1.MU) Analyst insights, Price targets and Recommendations - Yahoo Financ",
+      "Toray Industries, Inc. Market Cap – DUS:TOR1 - TradingView",
+      "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+      "Lenzing AG (LEN.HM) Seasonal returns chart - Yahoo Finance UK",
+      "Lenzing AG (LNZ) Associate Acquires 5,982 Shares - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為耐吉、Coach相關動態：「US buyers bore 64 cents per tariff dollar, paper says」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "US buyers bore 64 cents per tariff dollar, paper says（法說會）",
+        "level": "red"
+      },
+      {
+        "text": "| 3 Asian countries made 95% of Nike's shoes: Could orders slow in 2027? - Fi...",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
