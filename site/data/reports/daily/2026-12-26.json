@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:33:22.505470Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lululemon-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "lululemon athletica inc. (LULU) Stock Forecasts - Yahoo! Finance Canada",
+      "companies": [
+        "lululemon"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVJtMEJyakVPTS15NkgwdnYwZzhqRHNSeTd5REFqUlIxQmtSNmlpU01GUnJnblZfelUtLTFYaGVXOEt3dDh6QW5VZlZNZ2xfWnNUSVdXQ1piaElOTEFXc01XemxPTGRmYTZtSVNuZXV6TlVTWHBMNFhXRUtzWjN3bHhHbXdYMFVYZGVSOQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Africa 2026 year-end review: What drove a 23.6% export surge to Asia?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.25
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/africa-2026-year-end-review-what-drove-a-23-6-export-surge-to-asia--316111-newsdetails.htm"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-26-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US fabric imports rise but exports fall in Jan–Oct 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/us-fabric-imports-rise-but-exports-fall-in-jan-oct-2026-316176-newsdetails.htm"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-26-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India trade pacts may add $6.6 bn in exports by FY31: ICRA",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-trade-pacts-may-add-6-6-bn-in-exports-by-fy31-icra-316165-newsdetails.htm"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-26-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "India’s Ministry of Commerce and Industry: Year-end review 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "supply_chain_shift"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.fibre2fashion.com/news/textile-news/india-s-ministry-of-commerce-and-industry-year-end-review-2026-316161-newsdetails.htm"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "supply_chain_shift": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "lululemon",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "supply_chain_shift",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 427,
+    "dup_title": 112,
+    "too_old": 232,
+    "gate1_blocked": 26,
+    "gate2_blocked": 44,
+    "passed": 13,
+    "pass_rate": "4.1%",
+    "gate2_block_rate": "14.0%",
+    "gate2_samples": [
+      "Toray Industries, Inc. Market Cap – MUN:TOR1 - TradingView",
+      "TORAY INDUSTRIES INC. R (TOR1.MU) Analyst insights, Price targets and Recommendations - Yahoo Financ",
+      "TORAY INDUSTRIES,INC. (3402) News & Filings - Tokyo Brief",
+      "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+      "Lenzing AG (LEN.HM) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為Lululemon相關動態：「lululemon athletica inc. (LULU) Stock Forecasts - Yahoo! ...」。主要關注主題為供應鏈轉移，市場情緒中性。",
+    "signals": [
+      {
+        "text": "lululemon athletica inc. (LULU) Stock Forecasts - Yahoo! Finance Canada",
+        "level": "green"
+      },
+      {
+        "text": "Africa 2026 year-end review: What drove a 23.6% export surge to Asia?（供應鏈轉移）",
+        "level": "green"
+      },
+      {
+        "text": "供應鏈轉移話題出現 5 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

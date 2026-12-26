@@ -1,0 +1,16 @@
+{
+  "total_raw": 427,
+  "dup_title": 112,
+  "no_date": 0,
+  "too_old": 232,
+  "gate1_fail": 26,
+  "gate2_fail": 44,
+  "passed": 13,
+  "gate2_samples": [
+    "Toray Industries, Inc. Market Cap – MUN:TOR1 - TradingView",
+    "TORAY INDUSTRIES INC. R (TOR1.MU) Analyst insights, Price targets and Recommendations - Yahoo Financ",
+    "TORAY INDUSTRIES,INC. (3402) News & Filings - Tokyo Brief",
+    "TORAY INDUSTRIES INC. R (TOR1.MU) stock price, news, quote and history - Yahoo Finance Australia",
+    "Lenzing AG (LEN.HM) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

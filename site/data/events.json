@@ -1,5 +1,113 @@
 [
   {
+    "id": "lululemon-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon athletica inc. (LULU) Stock Forecasts - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVJtMEJyakVPTS15NkgwdnYwZzhqRHNSeTd5REFqUlIxQmtSNmlpU01GUnJnblZfelUtLTFYaGVXOEt3dDh6QW5VZlZNZ2xfWnNUSVdXQ1piaElOTEFXc01XemxPTGRmYTZtSVNuZX",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVJtMEJyakVPTS15NkgwdnYwZzhqRHNSeTd5REFqUlIxQmtSNmlpU01GUnJnblZfelUtLTFYaGVXOEt3dDh6QW5VZlZNZ2xfWnNUSVdXQ1piaElOTEFXc01XemxPTGRmYTZtSVNuZXV6TlVTWHBMNFhXRUtzWjN3bHhHbXdYMFVYZGVSOQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-002",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "negative",
+    "title": "Africa 2026 year-end review: What drove a 23.6% export surge to Asia?",
+    "summary": "Asia drove Africa’s textile and apparel export growth in January-July 2026, with shipments to the region up 23.6 per cent as total exports rose 2.9 per cent to $10.98 billion.\nDemand from China and In",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/africa-2026-year-end-review-what-drove-a-23-6-export-surge-to-asia--316111-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-003",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "US fabric imports rise but exports fall in Jan–Oct 2026",
+    "summary": "US fabric imports rose 2.21 per cent YoY to $2.771 billion in January–October 2026, while exports fell 9.12 per cent to $1.625 billion and the deficit widened to $1.146 billion.\nChina overtook India a",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/us-fabric-imports-rise-but-exports-fall-in-jan-oct-2026-316176-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-004",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India trade pacts may add $6.6 bn in exports by FY31: ICRA",
+    "summary": "India’s textile and apparel exports to the EU, US, UK and Canada could reach $27.6 billion by FY31, up from $20.6 billion in FY26, according to ICRA. \nTrade agreements could generate additional export",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-trade-pacts-may-add-6-6-bn-in-exports-by-fy31-icra-316165-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-005",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "neutral",
+    "title": "India’s Ministry of Commerce and Industry: Year-end review 2026",
+    "summary": "India’s exports to FTA partner countries rose nearly 89 per cent, from $65.17 billion in April-September FY18 to $123.10 billion in April-September FY27, the Commerce Ministry said. \nShipments to thos",
+    "sources": [
+      {
+        "name": "fibre2fashion_textile",
+        "url": "https://www.fibre2fashion.com/news/textile-news/india-s-ministry-of-commerce-and-industry-year-end-review-2026-316161-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-26-006",
+    "date": "2026-12-26",
+    "companies": [],
+    "topics": [
+      "supply_chain_shift"
+    ],
+    "impact": "positive",
+    "title": "Bangladesh apparel exporters seek green financing, policy reforms",
+    "summary": "Bangladesh’s apparel and textile exporters have urged policy reforms, affordable green financing and greater buyer support to accelerate industrial decarbonisation. \nRecommendations include a $400 mil",
+    "sources": [
+      {
+        "name": "fibre2fashion_apparel",
+        "url": "https://www.fibre2fashion.com/news/apparel-news/bangladesh-apparel-exporters-seek-green-financing-policy-reforms-316169-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nike-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -87,6 +195,42 @@
       {
         "name": "fibre2fashion_textile",
         "url": "https://www.fibre2fashion.com/news/textile-news/us-buyers-bore-64-cents-per-tariff-dollar-paper-says-316136-newsdetails.htm",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "lululemon-2026-12-25-006",
+    "date": "2026-12-25",
+    "companies": [
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "lululemon athletica inc. (LULU) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNZkJmYWF5eVA5cGNEMEZ4Y0ZWZTNnaGZZSTl5OFVtRF95TC1UN2NkWjVOSEV3UWhXXzdweXZXb3NDTFRoVGc4UGhlWm5vUksxZ0daV1ltNmVmUUZDOTB0anRuZGkyMEdCX0RseExvQm",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZkJmYWF5eVA5cGNEMEZ4Y0ZWZTNnaGZZSTl5OFVtRF95TC1UN2NkWjVOSEV3UWhXXzdweXZXb3NDTFRoVGc4UGhlWm5vUksxZ0daV1ltNmVmUUZDOTB0anRuZGkyMEdCX0RseExvQm5RWkpFSUhGTEtlY0l4NVFhMUUzR3pmSlV5U0dnZV9GQlRhdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tapestry-2026-12-25-007",
+    "date": "2026-12-25",
+    "companies": [
+      "tapestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYlFISmUtX2Z4S3JHcTA2RWRpRDBjR2pzYzZKOEtXZXJrandLbjNZQ1JGbFR1WmJDYkxxMWJBSXpKRkh2cWRqNmVnQ1F2Z3BnMzRSako5aTdfOG1vMkdFMXBXVzJ3RnRUbGFuQnVQQl",
+    "sources": [
+      {
+        "name": "tapestry",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYlFISmUtX2Z4S3JHcTA2RWRpRDBjR2pzYzZKOEtXZXJrandLbjNZQ1JGbFR1WmJDYkxxMWJBSXpKRkh2cWRqNmVnQ1F2Z3BnMzRSako5aTdfOG1vMkdFMXBXVzJ3RnRUbGFuQnVQQlYxMzhaeHZLOU1mRGhzNnMxcTVOeXAySjRZVXRKVFQ4bjh6S0t2X3BDZ2VwNHFINkpTR2ZSenJKd2tfQQ?oc=5",
         "type": "rss"
       }
     ]
@@ -340,6 +484,24 @@
       {
         "name": "nike_news",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3VmZXpfdjBGVHd2Ulo1RWQ0clpGejBkOFJpNFhId3hnRWFnQlYzb3ZoM01EM2JTWjhEMnlJUE1zUlBOYU9vN2w1dFBFX3NDTVhMcFJ3OHNZdDV6SEFHRG1Nei1wX19uQnBtOWJaUjNuTTR3RVNMQ2I0dGtBVFJKV1VXWlE4UkFoSWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "formosa_taffeta-2026-12-24-015",
+    "date": "2026-12-24",
+    "companies": [
+      "formosa_taffeta"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Formosa Taffeta Co., Ltd. Market Cap – TWSE:1434 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRm9BUkwwYWlNcmRyd2t6RENtUXRwTDItSkVUVVk3bExmWWhjLXBNdG1hdDVianF4NHo5SmMyMTZpcFoyeFJiZHJpOXJHZTJQakhvRUpITjBSUDBoZ1VidnJvSUozZXd2WE9BRFgzM3",
+    "sources": [
+      {
+        "name": "formosa_taffeta",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRm9BUkwwYWlNcmRyd2t6RENtUXRwTDItSkVUVVk3bExmWWhjLXBNdG1hdDVianF4NHo5SmMyMTZpcFoyeFJiZHJpOXJHZTJQakhvRUpITjBSUDBoZ1VidnJvSUozZXd2WE9BRFgzM3U3bl9kM1lr?oc=5",
         "type": "rss"
       }
     ]
@@ -770,6 +932,43 @@
     ]
   },
   {
+    "id": "toray-2026-12-23-024",
+    "date": "2026-12-23",
+    "companies": [
+      "toray"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Toray and AEMC form polyimide JV in Taiwan for semiconductor manufacturing - ChemEngOnline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdktZaklmU055Q2lpajUyU2t0TTlhdXljck00SnpEU0ZJYUFMdlRyXy05Y1lOcjB4WFpBVnhWWC1MUWp4YVZ0M29KcGh1ZHlxWFhmVDVKTF9jTWtDSXoxOUUwTmY0QmJWbXJqek1kMj",
+    "sources": [
+      {
+        "name": "toray",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdktZaklmU055Q2lpajUyU2t0TTlhdXljck00SnpEU0ZJYUFMdlRyXy05Y1lOcjB4WFpBVnhWWC1MUWp4YVZ0M29KcGh1ZHlxWFhmVDVKTF9jTWtDSXoxOUUwTmY0QmJWbXJqek1kMjgxbnBjV04wVExnNjd0X1VwUFY0YjVScnBCWmVMQ1FvUi02TTRZVDQ0X3o4d0lIUE1zdTAzcW1pZC0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "hm-2026-12-23-025",
+    "date": "2026-12-23",
+    "companies": [
+      "hm",
+      "lululemon"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Lululemon Athletica Inc (33L.HM) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMFdpR1Vvd214RUlnVHBMOTBDVVAzMXVONkdtdm9FS2JadmV6STk0UnNfY0JvM1BPRGVYSjd3Mkg1dGU0YW93OC1pdklvcDJzcnFLOUplV1BoSWFvZG1sWDFGY3JnMnRYVnlR?oc=5\"",
+    "sources": [
+      {
+        "name": "lululemon",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMFdpR1Vvd214RUlnVHBMOTBDVVAzMXVONkdtdm9FS2JadmV6STk0UnNfY0JvM1BPRGVYSjd3Mkg1dGU0YW93OC1pdklvcDJzcnFLOUplV1BoSWFvZG1sWDFGY3JnMnRYVnlR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "toray-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -1107,6 +1306,42 @@
       {
         "name": "tapestry",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTI5WlZIb0FHNHNPVzNhSUs5Z2JYRDgyaW1Qb0V6MGV1Rkg0SGY2OHZjdm0taWx1Ml9aSWlLdmw0bGQ0dUl1SmlkX3BCNU9UTjhmRDZIQmNQUk5DSENoMldEYlZmRVF5NDFiaS1XRFZyNlhzZklvdkpra2xtRk1sVTNkRm1YV0M3Ql90QVNDSDJ4NHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "shenzhou-2026-12-22-019",
+    "date": "2026-12-22",
+    "companies": [
+      "shenzhou"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Shenzhou International Group Holdings Limited Market Cap – HKEX:2313 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9BTlR1aG5MZXhZRTdfQnBXdE1IR1JNeUw3T2M5MlcyX1Z4QXZpZURnRHF5R2dMVGhqVHJJQTEtZjVLVTJQNGJqOHp1YzB1akdRUzFrZlZ5MDQ2VVJDQURfdXFTazlUVXk0ckxSRTZnem",
+    "sources": [
+      {
+        "name": "shenzhou",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BTlR1aG5MZXhZRTdfQnBXdE1IR1JNeUw3T2M5MlcyX1Z4QXZpZURnRHF5R2dMVGhqVHJJQTEtZjVLVTJQNGJqOHp1YzB1akdRUzFrZlZ5MDQ2VVJDQURfdXFTazlUVXk0ckxSRTZnem5qS2ZRTlc4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nike-2026-12-22-020",
+    "date": "2026-12-22",
+    "companies": [
+      "nike"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Here’s how much money Kevin Durant will lose after Nike terminated contract with NBA star - Yahoo Sports",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxONFhzSVJNZWFZMkZaV3V6OFpLUWg4VjNWMnowTVg5aXh1YVAyb2NvOHRLQm5GZWs0OElmczZyQll6U0hVckpCZzhVQ3k0VDNEY0RCRUdSNF9tY1YxQ2tQZjNyVXg2NXFQQV8tbU4za0",
+    "sources": [
+      {
+        "name": "nike_news",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFhzSVJNZWFZMkZaV3V6OFpLUWg4VjNWMnowTVg5aXh1YVAyb2NvOHRLQm5GZWs0OElmczZyQll6U0hVckpCZzhVQ3k0VDNEY0RCRUdSNF9tY1YxQ2tQZjNyVXg2NXFQQV8tbU4za0tDV21wZWVpRlF6Z2psYWNFd2F6SVRBdDFxS1VEcmNWd09YWUJRbDRfQg?oc=5",
         "type": "rss"
       }
     ]
